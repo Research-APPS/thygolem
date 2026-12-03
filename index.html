@@ -16,26 +16,34 @@
   <header class="site-header">
     <a class="brand" href="#top">ThyGolem</a>
     <nav class="nav" aria-label="Principal">
+      <a href="#constellation">Constelación</a>
       <a href="#cv">CV</a>
       <a href="#atlas">Workflows</a>
-      <a href="#inventory">Proyectos</a>
       <a href="#repos">Repos</a>
     </nav>
   </header>
 
   <main id="top">
-    <section class="hero">
-      <p class="hero-kicker">Formación Profesional · Datos · Escena</p>
-      <h1 class="hero-brand">ThyGolem</h1>
-      <p class="hero-lead">Iván Simó — técnico superior en sistemas industriales y datos, con línea artístico-técnica en Radio Micelio.</p>
-      <div class="hero-cta">
-        <a class="btn primary" href="#cv">Ver formación BOE</a>
-        <a class="btn ghost" href="#atlas">Workflows</a>
+    <section class="hero hero-constellation" id="constellation">
+      <div class="hero-copy">
+        <p class="hero-kicker">Curriculum interactivo · Mapa de nodos</p>
+        <h1 class="hero-brand">ThyGolem</h1>
+        <p class="hero-lead">Iván Simó — trayectoria FP, datos y escena. Explora los proyectos como una constelación: cada nodo es una pieza del mismo ciclo de información.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#cv">Ver formación BOE</a>
+          <a class="btn ghost" href="#atlas">Workflows</a>
+        </div>
       </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="orbit orbit-a"></div>
-        <div class="orbit orbit-b"></div>
-        <div class="grid-fade"></div>
+
+      <div class="constellation-shell">
+        <p class="constellation-hint" id="constellation-hint">Pulsa un nodo para abrir el proyecto y oír a AIRAM.</p>
+        <div class="constellation-stage" id="constellation-stage">
+          <svg id="constellation-svg" class="constellation-svg" role="img" aria-label="Constelación de proyectos ThyGolem"></svg>
+        </div>
+        <div class="constellation-panel">
+          <div id="constellation-focus" class="constellation-focus" hidden></div>
+          <aside id="constellation-airam" class="airam-panel constellation-airam" hidden aria-live="polite"></aside>
+        </div>
       </div>
     </section>
 
@@ -85,14 +93,6 @@
       </div>
     </section>
 
-    <section class="atlas inventory-section" id="inventory">
-      <div class="section-head">
-        <h2>Proyectos de investigación</h2>
-        <p>Cada tarjeta abre una demo estática del proyecto. Cuando existe sitio vivo (jazz21, Radio Micelio, Comedia Pages), también se enlaza desde la demo.</p>
-      </div>
-      <div class="atlas-grid" id="inventory-grid"></div>
-    </section>
-
     <section class="projects" id="repos">
       <div class="section-head">
         <h2>Repositorios</h2>
@@ -128,6 +128,7 @@
   </footer>
 
   <script src="profile.js" type="module"></script>
+  <script src="constellation.js" type="module"></script>
   <script src="app.js" type="module"></script>
   <script src="atlas.js" type="module"></script>
 </body>

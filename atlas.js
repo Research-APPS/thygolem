@@ -12,7 +12,6 @@ const els = {
   stage: document.getElementById("workflow-stage"),
   status: document.getElementById("workflow-status"),
   airamRoot: document.getElementById("airam-guide"),
-  inventory: document.getElementById("inventory-grid"),
 };
 
 const state = {
@@ -138,26 +137,6 @@ function demoHref(id) {
   return `./demo.html?id=${encodeURIComponent(id)}`;
 }
 
-function renderInventory() {
-  if (!els.inventory) return;
-  const projects = state.ontology.entities || [];
-  els.inventory.innerHTML = projects
-    .map((p) => {
-      const inst = (p.institution || []).join(" · ");
-      return `
-        <a class="atlas-card atlas-card-link" href="${demoHref(p.id)}">
-          <span class="atlas-card-kicker">demo</span>
-          <strong>${p.label}</strong>
-          <span class="atlas-card-copy">${p.does}</span>
-          <span class="meta">
-            ${inst ? `<span class="tag">${inst}</span>` : ""}
-            <span class="tag">Abrir demo</span>
-          </span>
-        </a>`;
-    })
-    .join("");
-}
-
 function setWorkflow(workflowId) {
   state.workflowId = workflowId;
   const wf = findWorkflow(state.workflows, workflowId);
@@ -207,7 +186,6 @@ async function initAtlas() {
   });
 
   setWorkflow(state.workflowId);
-  renderInventory();
   state.guide.render();
 
   document.getElementById("atlas")?.addEventListener("click", (event) => {
