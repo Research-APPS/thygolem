@@ -2,58 +2,81 @@
   "meta": {
     "id": "profile:ivan-simo",
     "generatedAt": "2026-12-03",
-    "source": "AIRAM terminologia_app boe_curriculos DE_PARTIDA + portfolio ThyGolem",
+    "source": "IvanSimoCvEng2.pdf + cv-form.md + portfolio ThyGolem",
     "tone": "técnico · artístico (Radio Micelio)",
-    "note": "Fuente editable: cv-form.md. Los ids BOE quedan en datos internos; la web muestra formación y experiencia en lenguaje claro."
+    "note": "Fuente editable: cv-form.md. Datos de contacto del PDF; la web pública muestra email y GitHub, no el teléfono."
   },
   "person": {
     "name": "Iván Simó",
-    "brands": ["ThyGolem", "Sísmico"],
-    "headline": "Técnico superior en sistemas industriales, datos y experiencias interactivas",
-    "tagline": "De la señal al conocimiento — y del conocimiento a la escena.",
-    "summary": "Formación profesional en automatización, Big Data y entornos interactivos (Unity), aplicada a investigación, industria cultural y al proyecto transmedia Radio Micelio. Producción artística y software demostrable."
+    "brands": ["ThyGolem", "Sísmico", "Alter Sim"],
+    "headline": "IoT & Big Data · Backend developer",
+    "tagline": "Diseñar, desarrollar y compartir tecnologías que rehagan el mundo de forma fiable y respetuosa.",
+    "summary": "Backend e IoT con Python, datos distribuidos y Unity. Experiencia en industria 4.0, gobierno de datos y producto propio (Alter Sim). Formación en Automoción, Automatización y Robótica, Big Data y sistemas interactivos. También compositor; línea artístico-técnica en Radio Micelio.",
+    "location": "Madrid, 28014",
+    "email": "isimosanchez@gmail.com",
+    "phone": "+34 634 72 64 91",
+    "links": {
+      "github": "https://github.com/thygolem",
+      "linkedin": ""
+    },
+    "languages": [
+      "Español nativo",
+      "Inglés profesional",
+      "Francés básico"
+    ]
   },
-  "experience": [],
-
-  "formation": [
+  "experience": [
     {
-      "id": "edu:automocion",
-      "type": "TituloFP",
-      "level": "Técnico Superior",
-      "officialName": "Técnico Superior en Automoción",
-      "family": "transporte",
-      "familyLabel": "Transporte y Mantenimiento de Vehículos",
-      "boeId": "BOE-A-2008-18991",
-      "norm": "Real Decreto 1796/2008",
-      "curriculumBoeId": "BOE-A-2009-13289",
-      "curriculumNorm": "Orden EDU/2199/2009",
-      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-18991",
-      "airamImport": "BOE-A-2008-18991:transporte",
-      "competencyFocus": [
-        "Diagnóstico y mantenimiento de sistemas",
-        "Electrónica y control embebido en vehículo",
-        "Procedimientos técnicos y calidad"
-      ],
-      "portfolioEvidence": ["thygolem:ESP_Listener", "thygolem:ESP_transmitter", "thygolem:BLE", "thygolem:IoT"]
+      "id": "exp:alter-sim",
+      "role": "Fullstack & data governance (proyecto propio)",
+      "organization": "Alter Sim, Madrid",
+      "period": "May 2022 – actualidad",
+      "summary": "Diseño y desarrollo de una red social con mapas y chats temporales por proximidad geográfica. UI/UX, app y despliegue multiplataforma con Unity; datos con Python, HDFS, MongoDB y Redis. Enfoque digital twin, edge sync y estudio experimental artístico.",
+      "technologies": ["Unity", "Python", "HDFS", "MongoDB", "Redis"],
+      "projects": ["Alter Sim"],
+      "results": "Producto propio en curso: app + gobierno de datos + edge."
     },
     {
-      "id": "edu:ari",
-      "type": "TituloFP",
-      "level": "Técnico Superior",
-      "officialName": "Técnico Superior en Automatización y Robótica Industrial",
-      "family": "electricidad",
-      "familyLabel": "Electricidad y Electrónica",
-      "boeId": "BOE-A-2011-19530",
-      "norm": "Real Decreto 1581/2011",
-      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19530",
-      "airamImport": "BOE-A-2011-19530:electricidad",
+      "id": "exp:3r",
+      "role": "IoT and Backend programmer",
+      "organization": "3R Industria 4.0, Madrid",
+      "period": "Abr 2018 – Nov 2021",
+      "summary": "Prototipado IoT para seguridad de trabajadores; posicionamiento indoor para robótica y tareas; SPA outdoor (UI/UX) y Agile con Git. Tutor de compañero en prácticas (programa Ametic).",
+      "technologies": ["IoT", "Indoor positioning", "SPA", "Git", "Agile"],
+      "projects": ["Worker security IoT", "Indoor positioning"],
+      "results": "Prototipos IoT y mentoría Ametic."
+    },
+    {
+      "id": "exp:renfe",
+      "role": "Electromecánico",
+      "organization": "Renfe, Madrid",
+      "period": "Jun 2016 – Sept 2016",
+      "summary": "Experiencia electromecánica en entorno ferroviario.",
+      "technologies": [],
+      "projects": [],
+      "results": ""
+    }
+  ],
+  "formation": [
+    {
+      "id": "edu:videojuegos-rv",
+      "type": "CursoEspecializacionFP",
+      "level": "Curso de especialización",
+      "officialName": "Videojuegos y Realidad Virtual / Unity (C#)",
+      "family": "informatica",
+      "familyLabel": "Informática y Comunicaciones",
+      "center": "Red.es",
+      "years": "Oct 2022 · 230 h",
+      "boeId": "BOE-A-2021-7555",
+      "norm": "Real Decreto 261/2021",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-7555",
+      "airamImport": "BOE-A-2021-7555:informatica",
       "competencyFocus": [
-        "Sistemas de control y automatización",
-        "Integración de sensores y actuadores",
-        "Comunicaciones industriales / IoT",
-        "Programación de sistemas"
+        "Programación interactiva Unity / C#",
+        "Sistemas 3D en tiempo real",
+        "Experiencias inmersivas y despliegue"
       ],
-      "portfolioEvidence": ["thygolem:UNITY_MQTT", "thygolem:indoorQt", "thygolem:full-taskS", "thygolem:MIDI", "wf:ops"]
+      "portfolioEvidence": ["thygolem:Unity3D_2022", "thygolem:UNITY_MQTT", "thygolem:unityScripting", "proj:comic_stage", "proj:suit_fx", "proj:rm_web"]
     },
     {
       "id": "edu:bigdata",
@@ -62,46 +85,88 @@
       "officialName": "Inteligencia Artificial y Big Data",
       "family": "informatica",
       "familyLabel": "Informática y Comunicaciones",
+      "center": "IES Clara del Rey",
+      "years": "Feb 2022 · 360 h",
       "boeId": "BOE-A-2021-7686",
       "norm": "Real Decreto 279/2021",
       "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-7686",
       "airamImport": "BOE-A-2021-7686:informatica",
       "competencyFocus": [
-        "Ingeniería de datos e ETL",
-        "Almacenamiento y consulta a escala",
-        "Aplicación de IA a procesos de información",
-        "Visualización y explotación de datos"
+        "Sistemas distribuidos y procesamiento de datos",
+        "ETL y explotación de datos",
+        "Stack Big Data / Apache"
       ],
-      "portfolioEvidence": ["thygolem:big_data_project", "thygolem:GIS_H3_system", "thygolem:fastAPI", "proj:leximus_app", "proj:iccmu_core", "wf:fair-core", "wf:documentary"]
+      "portfolioEvidence": ["thygolem:big_data_project", "thygolem:GIS_H3_system", "thygolem:fastAPI", "proj:leximus_app", "proj:iccmu_core"]
     },
     {
-      "id": "edu:videojuegos-rv",
-      "type": "CursoEspecializacionFP",
-      "level": "Curso de especialización",
-      "officialName": "Videojuegos y Realidad Virtual",
-      "family": "informatica",
-      "familyLabel": "Informática y Comunicaciones",
-      "boeId": "BOE-A-2021-7555",
-      "norm": "Real Decreto 261/2021",
-      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-7555",
-      "airamImport": "BOE-A-2021-7555:informatica",
+      "id": "edu:ari",
+      "type": "TituloFP",
+      "level": "Técnico Superior",
+      "officialName": "Técnico Superior en Automatización y Robótica Industrial",
+      "family": "electricidad",
+      "familyLabel": "Electricidad y Electrónica",
+      "center": "IES Juan de la Cierva / IES Carlos María Rodríguez de Valcárcel",
+      "years": "Sept 2016 – Jun 2018",
+      "boeId": "BOE-A-2011-19530",
+      "norm": "Real Decreto 1581/2011",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19530",
+      "airamImport": "BOE-A-2011-19530:electricidad",
       "competencyFocus": [
-        "Desarrollo interactivo (Unity)",
-        "Tiempo real, escenas y assets",
-        "Integración de sistemas (MQTT, APIs)",
-        "Experiencias inmersivas / transmedia"
+        "Automatización y control",
+        "Integración de sensores / actuadores",
+        "Programación de sistemas industriales / IoT"
       ],
-      "portfolioEvidence": ["thygolem:Unity3D_2022", "thygolem:UNITY_MQTT", "thygolem:unityScripting", "thygolem:UnityAPIGet", "proj:comic_stage", "proj:suit_fx", "proj:rm_web"]
+      "portfolioEvidence": ["thygolem:UNITY_MQTT", "thygolem:indoorQt", "thygolem:full-taskS", "thygolem:MIDI"]
+    },
+    {
+      "id": "edu:automocion",
+      "type": "TituloFP",
+      "level": "Técnico Superior",
+      "officialName": "Técnico Superior en Automoción",
+      "family": "transporte",
+      "familyLabel": "Transporte y Mantenimiento de Vehículos",
+      "center": "",
+      "years": "Sept 2014 – Jun 2016",
+      "boeId": "BOE-A-2008-18991",
+      "norm": "Real Decreto 1796/2008",
+      "curriculumBoeId": "BOE-A-2009-13289",
+      "curriculumNorm": "Orden EDU/2199/2009",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-18991",
+      "airamImport": "BOE-A-2008-18991:transporte",
+      "competencyFocus": [
+        "Sistemas del vehículo",
+        "Diagnóstico y mantenimiento",
+        "Electrónica aplicada"
+      ],
+      "portfolioEvidence": ["thygolem:ESP_Listener", "thygolem:ESP_transmitter", "thygolem:BLE", "thygolem:IoT"]
     }
   ],
+  "skills": {
+    "hard": [
+      "Python (FastAPI, pandas, OpenCV)",
+      "Unity & C#",
+      "MongoDB, Redis, Cassandra, PostgreSQL",
+      "ETL, HDFS, Apache, Zeppelin",
+      "Django, Qt",
+      "MQTT, Kafka",
+      "Linux, Docker, VirtualBox",
+      "AWS, Azure, DigitalOcean"
+    ],
+    "tools": [
+      "GIS, OSM",
+      "Arduino (ESP32), BLE, Raspberry",
+      "TouchDesigner, SuperCollider",
+      "Edge Impulse, ROS2, AutoCAD"
+    ]
+  },
   "artisticTechnicalLine": {
     "id": "line:radio-micelio",
     "label": "Radio Micelio",
     "kind": "proyecto cultural transmedia",
-    "role": "Dirección tecnológica / Sísmico",
+    "role": "Dirección tecnológica / Sísmico · composición musical",
     "summary": "Universo narrativo y musical donde la ingeniería (datos, ontologías, Unity, MIDI, FX) sostiene una experiencia cultural. La armonía modal y jazz21 alimentan el lenguaje sonoro; AIRAM verbaliza el conocimiento del mundo.",
     "competencies": [
-      "Armonía modal y representación simbólica",
+      "Composición musical",
       "Ontologías y grafos narrativos",
       "Publicación estática / labs interactivos",
       "Pipeline AV (comic-stage, suit-fx)"
@@ -112,9 +177,7 @@
       "proj:full_story",
       "proj:suit_fx",
       "proj:jazz21",
-      "proj:airam",
-      "thygolem:RM",
-      "thygolem:MIDI"
+      "proj:airam"
     ],
     "demoUrl": "https://www.radiomicelio.es/"
   },
@@ -122,26 +185,26 @@
     {
       "id": "axis:industrial",
       "label": "Automatización e industria",
-      "from": ["edu:automocion", "edu:ari"],
+      "from": ["edu:automocion", "edu:ari", "exp:3r"],
       "shows": "Control, IoT, sensores, integración de sistemas."
     },
     {
       "id": "axis:data",
       "label": "Datos e inteligencia aplicada",
-      "from": ["edu:bigdata"],
-      "shows": "ETL, corpus, FAIR, NLP/semántica con AIRAM."
+      "from": ["edu:bigdata", "exp:alter-sim"],
+      "shows": "ETL, gobierno de datos, stacks distribuidos."
     },
     {
       "id": "axis:interactive",
       "label": "Experiencias interactivas",
-      "from": ["edu:videojuegos-rv"],
+      "from": ["edu:videojuegos-rv", "exp:alter-sim"],
       "shows": "Unity, tiempo real, escena digital."
     },
     {
       "id": "axis:transmedia",
       "label": "Cultura transmedia",
       "from": ["line:radio-micelio"],
-      "shows": "Armonía modal, narrativa, publicación y labs."
+      "shows": "Composición, narrativa, publicación y labs."
     }
   ],
   "cvPresentation": {

@@ -82,7 +82,13 @@ async function initProfile() {
   const summaryEl = document.getElementById("cv-summary");
   if (nameEl) nameEl.textContent = person.name;
   if (headlineEl) headlineEl.textContent = person.headline;
-  if (summaryEl) summaryEl.textContent = person.summary;
+  if (summaryEl) {
+    const bits = [person.summary];
+    if (person.email) bits.push(person.email);
+    if (person.links?.github) bits.push(person.links.github.replace(/^https?:\/\//, ""));
+    if (person.location) bits.push(person.location);
+    summaryEl.textContent = bits.filter(Boolean).join(" · ");
+  }
 }
 
 initProfile().catch((error) => {
