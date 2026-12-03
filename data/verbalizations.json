@@ -1,9 +1,9 @@
 {
   "meta": {
-    "engine": "airam-rules-v0",
+    "engine": "airam-rules-v1-process",
     "language": "es",
     "llm": false,
-    "note": "Plantillas y hechos precomputados. AIRAM solo ensambla frases a partir del grafo."
+    "note": "Plantillas de proceso y entidad. AIRAM verbaliza transformaciones; las fichas muestran inventario."
   },
   "predicates": {
     "consumes_api_of": {
@@ -108,20 +108,36 @@
     "unify:publication_layer": "La capa Pages es el contrato de demostración del portfolio: sin servidor y sin LLM.",
     "unify:core_pattern": "ICCMU CORE, CORE_RM y teatrero repiten el mismo esqueleto multi-app: conviene un kit común."
   },
+  "processPredicates": {
+    "precedes": "{s} precede a {t} en el orden del workflow.",
+    "dependsOn": "{s} depende de la salida de {t} para continuar.",
+    "consumes": "{s} consume artefactos producidos en {t}.",
+    "produces": "{s} produce información que alimenta a {t}.",
+    "canFeed": "{s} puede entregar información a {t}, pero el cableado completo no está verificado como pipeline único.",
+    "transforms": "{s} transforma el material antes de llegar a {t}.",
+    "validates": "{s} valida resultados relevantes para {t}.",
+    "implementedBy": "{s} está implementado por {t}.",
+    "usesModule": "{s} utiliza el módulo {t}.",
+    "hasStep": "{s} incluye el paso {t}."
+  },
+  "workflowIntros": {
+    "wf:documentary": "Este recorrido muestra cómo un documento puede llegar a conocimiento léxico-semántico. Algunas fases están implementadas; Leximus↔AIRAM aparece como compatibilidad, no como ejecutable único.",
+    "wf:music-symbolic": "Cadena musical desde captura hasta análisis. MCI↔CHORDIA y jazz21↔CHORDIA están implementados; OMR completo sigue siendo parcial.",
+    "wf:fair-core": "Patrón FAIR repetido en Comedia, CORE y Radio Micelio: fuente → ETL → modelos → Pages → consulta.",
+    "wf:narrative": "De material narrativo a escena publicada. El export comic-stage→WEB está implementado; AIRAM story y FULL_STORY se integran de forma compatible/conceptual.",
+    "wf:ops": "Automatización real por proyecto (Actions, Azure, Sheets). La monitorización unificada del portfolio sigue propuesta."
+  },
   "allowedActions": [
-    {"id": "act:explain", "label": "Explicar entidad", "requires": ["focus"]},
-    {"id": "act:related", "label": "Ver relacionados", "requires": ["focus"]},
-    {"id": "act:shared-modules", "label": "Módulos compartidos", "requires": ["focus", "type:Project"]},
-    {"id": "act:unification", "label": "Ruta de unificación", "requires": ["focus"]},
-    {"id": "act:cycle", "label": "Situar en el ciclo", "requires": ["focus"]},
-    {"id": "act:goto-atlas", "label": "Abrir en el Atlas", "requires": ["focus"]}
+    {"id": "act:explain-workflow", "label": "Explicar workflow", "requires": ["focus:wf"]},
+    {"id": "act:explain-step", "label": "Explicar transformación", "requires": ["focus:step"]},
+    {"id": "act:next", "label": "Siguiente fase", "requires": ["focus:step"]},
+    {"id": "act:evidence", "label": "Ver evidencias", "requires": ["focus:step"]}
   ],
   "focusSuggestions": [
-    "proj:airam",
-    "proj:chordia",
-    "proj:jazz21",
-    "proj:comedia_product",
-    "unify:semantic_core",
-    "unify:music_stack"
+    "wf:documentary",
+    "wf:music-symbolic",
+    "wf:fair-core",
+    "wf:narrative",
+    "wf:ops"
   ]
 }

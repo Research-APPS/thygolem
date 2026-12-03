@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ThyGolem — Research & Technology</title>
-  <meta name="description" content="Portfolio de Iván Simó: software de investigación, ingeniería de datos y tecnología aplicada." />
+  <meta name="description" content="Portfolio de Iván Simó: flujos de trabajo, módulos y software de investigación." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -16,8 +16,9 @@
   <header class="site-header">
     <a class="brand" href="#top">ThyGolem</a>
     <nav class="nav" aria-label="Principal">
-      <a href="#atlas">Atlas</a>
-      <a href="#projects">Projects</a>
+      <a href="#atlas">Workflows</a>
+      <a href="#inventory">Proyectos</a>
+      <a href="#repos">Repos</a>
       <a href="#about">About</a>
     </nav>
   </header>
@@ -26,10 +27,10 @@
     <section class="hero">
       <p class="hero-kicker">Research Software &amp; Applied Technology</p>
       <h1 class="hero-brand">ThyGolem</h1>
-      <p class="hero-lead">From data to knowledge. Capturar, estructurar, relacionar, interpretar y convertir en experiencias.</p>
+      <p class="hero-lead">Cómo se transforma la información: capturar, estructurar, relacionar, interpretar e interactuar.</p>
       <div class="hero-cta">
-        <a class="btn primary" href="#atlas">Knowledge Atlas</a>
-        <a class="btn ghost" href="#projects">Ver repos</a>
+        <a class="btn primary" href="#atlas">Explorar workflows</a>
+        <a class="btn ghost" href="#inventory">Inventario</a>
       </div>
       <div class="hero-visual" aria-hidden="true">
         <div class="orbit orbit-a"></div>
@@ -40,36 +41,45 @@
 
     <section class="atlas" id="atlas">
       <div class="section-head">
-        <h2>Knowledge Atlas</h2>
-        <p>Auditoría ontológica de lo que hace cada app y de los módulos compartidos. AIRAM verbaliza el grafo con reglas, sin LLM.</p>
+        <h2>Workflow Explorer</h2>
+        <p>Recorridos por problema. AIRAM explica la transformación activa — no el catálogo. Los estados marcan qué está implementado, qué es compatible y qué es propuesto.</p>
       </div>
+
+      <div class="cycle-row" aria-label="Ciclo ThyGolem">
+        <span>Capturar</span><span aria-hidden="true">→</span>
+        <span>Estructurar</span><span aria-hidden="true">→</span>
+        <span>Relacionar</span><span aria-hidden="true">→</span>
+        <span>Interpretar</span><span aria-hidden="true">→</span>
+        <span>Interactuar</span>
+      </div>
+
+      <div class="wf-tabs" id="workflow-list" role="tablist" aria-label="Workflows"></div>
+      <p class="wf-disclaimer" id="workflow-status"></p>
 
       <div class="atlas-layout">
         <div class="atlas-main">
-          <h3 class="subhead">Familias</h3>
-          <div class="atlas-grid" id="atlas-families"></div>
-
-          <h3 class="subhead">Proyectos</h3>
-          <div class="atlas-grid" id="atlas-projects"></div>
-
-          <h3 class="subhead">Módulos compartidos</h3>
-          <div class="atlas-grid" id="atlas-modules"></div>
-
-          <h3 class="subhead">Rutas de unificación</h3>
-          <div class="atlas-grid" id="atlas-unifications"></div>
+          <div class="wf-steps" id="workflow-steps" role="tablist" aria-label="Fases"></div>
+          <div class="wf-stage-panel" id="workflow-stage"></div>
         </div>
-
         <aside class="atlas-side">
           <div id="airam-guide" class="airam-panel" aria-live="polite"></div>
-          <div id="atlas-detail" class="atlas-detail" hidden></div>
         </aside>
       </div>
     </section>
 
-    <section class="projects" id="projects">
+    <section class="atlas inventory-section" id="inventory">
       <div class="section-head">
-        <h2>Repositorios ICCMU</h2>
-        <p>Inventario GitHub de la cuenta institucional. Los privados se muestran sin enlace al código. La categoría del portfolio es Humanidades Digitales; ICCMU permanece como atribución.</p>
+        <h2>Proyectos de investigación</h2>
+        <p>Inventario secundario de aplicaciones. La categoría del portfolio es Humanidades Digitales; ICCMU, UCM e ITEM figuran como atribución en cada ficha.</p>
+      </div>
+      <div class="atlas-grid" id="inventory-grid"></div>
+      <div id="inventory-detail" class="atlas-detail" hidden></div>
+    </section>
+
+    <section class="projects" id="repos">
+      <div class="section-head">
+        <h2>Humanidades Digitales — repositorios</h2>
+        <p>Inventario GitHub de la cuenta institucional <code>iccmu</code>. Los privados se muestran sin enlace al código.</p>
       </div>
 
       <div class="toolbar">
@@ -97,13 +107,13 @@
     <section class="about" id="about">
       <h2>Iván Simó</h2>
       <p class="about-role">Research Software Developer · Data Engineering · Automation</p>
-      <p>Desarrollo tecnológico e ingeniería de datos para la investigación científica. El portfolio organiza aplicaciones de Humanidades Digitales y laboratorios técnicos como un mismo ciclo de transformación de la información.</p>
+      <p>El Atlas representa cómo trabajo. AIRAM explica cómo funcionan las transformaciones. Las demos permitirán comprobarlo.</p>
     </section>
   </main>
 
   <footer class="site-footer">
     <span>ThyGolem</span>
-    <span>Ontología + verbalización AIRAM · inventario <code>iccmu</code></span>
+    <span>Workflow Atlas · verbalización AIRAM sin LLM</span>
   </footer>
 
   <script src="app.js" type="module"></script>
