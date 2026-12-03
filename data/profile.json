@@ -3,16 +3,18 @@
     "id": "profile:ivan-simo",
     "generatedAt": "2026-12-03",
     "source": "AIRAM terminologia_app boe_curriculos DE_PARTIDA + portfolio ThyGolem",
-    "tone": "oficial BOE/INCUAL · técnico · artístico (Radio Micelio)",
-    "note": "Los títulos se citan por identificador BOE y real decreto. Los módulos transversales FOL/empresa/FCT no se usan como evidencia técnica (criterio AIRAM)."
+    "tone": "técnico · artístico (Radio Micelio)",
+    "note": "Fuente editable: cv-form.md. Los ids BOE quedan en datos internos; la web muestra formación y experiencia en lenguaje claro."
   },
   "person": {
     "name": "Iván Simó",
     "brands": ["ThyGolem", "Sísmico"],
     "headline": "Técnico superior en sistemas industriales, datos y experiencias interactivas",
     "tagline": "De la señal al conocimiento — y del conocimiento a la escena.",
-    "summary": "Perfil de Formación Profesional con especialización en automatización, Big Data y entornos interactivos (Unity), aplicado a investigación, industria cultural y al proyecto transmedia Radio Micelio. Combina rigor normativo (BOE/INCUAL) con producción artística y software demostrable."
+    "summary": "Formación profesional en automatización, Big Data y entornos interactivos (Unity), aplicada a investigación, industria cultural y al proyecto transmedia Radio Micelio. Producción artística y software demostrable."
   },
+  "experience": [],
+
   "formation": [
     {
       "id": "edu:automocion",
@@ -143,9 +145,10 @@
     }
   ],
   "cvPresentation": {
-    "officialBlockTitle": "Formación profesional (normativa BOE)",
+    "officialBlockTitle": "Formación",
+    "experienceBlockTitle": "Experiencia",
     "artisticBlockTitle": "Línea artístico-técnica",
-    "rule": "Citar siempre nombre oficial del título + real decreto + identificador BOE. Separar evidencias de módulos profesionales de competencias transversales.",
-    "style": "Tipografía clara para lo normativo; tono narrativo breve para Radio Micelio. Sin exagerar pipelines no implementados."
+    "formPath": "cv-form.md",
+    "style": "Lenguaje claro en formación y experiencia; tono narrativo breve para Radio Micelio."
   }
 }

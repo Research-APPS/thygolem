@@ -1,5 +1,6 @@
 const els = {
   formation: document.getElementById("cv-formation"),
+  experience: document.getElementById("cv-experience"),
   axes: document.getElementById("cv-axes"),
   micelio: document.getElementById("cv-micelio"),
 };
@@ -8,17 +9,31 @@ function formationCard(item) {
   const focus = (item.competencyFocus || [])
     .map((c) => `<li>${c}</li>`)
     .join("");
+  const place = [item.center, item.years].filter(Boolean).join(" · ");
   return `
     <article class="cv-card">
-      <p class="airam-kicker">${item.level} · ${item.familyLabel}</p>
+      <p class="airam-kicker">${item.level}${item.familyLabel ? ` · ${item.familyLabel}` : ""}</p>
       <h3>${item.officialName}</h3>
-      <p class="cv-norm">
-        <a href="${item.url}" target="_blank" rel="noopener noreferrer">${item.norm}</a>
-        · <code>${item.boeId}</code>
-      </p>
-      ${item.curriculumNorm ? `<p class="cv-norm">Currículo: ${item.curriculumNorm} · <code>${item.curriculumBoeId}</code></p>` : ""}
-      <p class="cv-airam">Import AIRAM: <code>${item.airamImport}</code></p>
+      ${place ? `<p class="cv-norm">${place}</p>` : ""}
       <ul class="cv-focus">${focus}</ul>
+    </article>`;
+}
+
+function experienceCard(item) {
+  const tech = (item.technologies || [])
+    .map((t) => `<span class="tag">${t}</span>`)
+    .join("");
+  const projects = (item.projects || [])
+    .map((p) => `<span class="tag">${p}</span>`)
+    .join("");
+  return `
+    <article class="cv-experience-card">
+      <p class="airam-kicker">${item.period || ""}</p>
+      <h3>${item.role}</h3>
+      <p class="cv-role">${item.organization || ""}</p>
+      <p>${item.summary || ""}</p>
+      ${item.results ? `<p class="cv-results">${item.results}</p>` : ""}
+      <div class="meta">${tech}${projects}</div>
     </article>`;
 }
 
@@ -35,6 +50,16 @@ async function initProfile() {
   const profile = await fetch("./data/profile.json").then((r) => r.json());
 
   els.formation.innerHTML = (profile.formation || []).map(formationCard).join("");
+
+  if (els.experience) {
+    const jobs = profile.experience || [];
+    if (!jobs.length) {
+      els.experience.innerHTML = `<p class="cv-empty">Aún sin fichas de experiencia. Rellena <code>cv-form.md</code> y lo cargamos aquí.</p>`;
+    } else {
+      els.experience.innerHTML = jobs.map(experienceCard).join("");
+    }
+  }
+
   if (els.axes) {
     els.axes.innerHTML = (profile.professionalAxes || []).map(axisCard).join("");
   }
@@ -63,6 +88,6 @@ async function initProfile() {
 initProfile().catch((error) => {
   console.error(error);
   if (els.formation) {
-    els.formation.innerHTML = `<p>No se pudo cargar el perfil normativo.</p>`;
+    els.formation.innerHTML = `<p>No se pudo cargar el perfil.</p>`;
   }
 });

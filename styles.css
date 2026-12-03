@@ -620,13 +620,26 @@ main,
   max-width: 46rem;
 }
 
-.cv-grid {
+.cv-grid,
+.cv-experience {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 1rem;
 }
 
+.cv-experience {
+  margin-bottom: 1.75rem;
+}
+
+.cv-empty {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  grid-column: 1 / -1;
+}
+
 .cv-card,
+.cv-experience-card,
 .cv-micelio {
   border: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.62);
@@ -636,12 +649,23 @@ main,
 }
 
 .cv-card h3,
+.cv-experience-card h3,
 .cv-micelio h3 {
   margin: 0.2rem 0 0.55rem;
   font-family: var(--font-display);
   font-size: 1.55rem;
   font-weight: 400;
   line-height: 1.1;
+}
+
+.cv-results {
+  margin: 0.55rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.cv-experience-card .meta {
+  margin-top: 0.85rem;
 }
 
 .cv-norm,

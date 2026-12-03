@@ -176,7 +176,7 @@ function renderFocus(project) {
     <p class="constel-meta">${caps ? `Ciclo: ${caps}` : ""}</p>
     <div class="constel-actions">
       <a class="btn primary" href="${project.demoUrl || demoHref(project.id)}">Abrir demo</a>
-      <a class="btn ghost" href="#cv">Ver CV</a>
+      <a class="btn ghost" href="#cv">Ver formación</a>
       ${related ? `<div class="constel-related">${related}</div>` : ""}
     </div>`;
 
