@@ -72,7 +72,13 @@ function renderStage(wf) {
     .map((id) => `<button type="button" class="artifact-chip" data-focus="${id}">${labelOf(state.ontology, state.workflows, id)}</button>`)
     .join(" ");
   const apps = (step.implementedBy || [])
-    .map((id) => `<button type="button" class="artifact-chip" data-focus="${id}">${labelOf(state.ontology, state.workflows, id)}</button>`)
+    .map((id) => {
+      const label = labelOf(state.ontology, state.workflows, id);
+      if (String(id).startsWith("proj:")) {
+        return `<a class="artifact-chip" href="${demoHref(id)}">${label}</a>`;
+      }
+      return `<button type="button" class="artifact-chip" data-focus="${id}">${label}</button>`;
+    })
     .join(" ");
   const mods = (step.usesModule || [])
     .map((id) => `<button type="button" class="artifact-chip" data-focus="${id}">${labelOf(state.ontology, state.workflows, id)}</button>`)
