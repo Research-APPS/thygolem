@@ -16,6 +16,7 @@
   <header class="site-header">
     <a class="brand" href="#top">ThyGolem</a>
     <nav class="nav" aria-label="Principal">
+      <a href="#atlas">Atlas</a>
       <a href="#projects">Projects</a>
       <a href="#about">About</a>
     </nav>
@@ -25,10 +26,10 @@
     <section class="hero">
       <p class="hero-kicker">Research Software &amp; Applied Technology</p>
       <h1 class="hero-brand">ThyGolem</h1>
-      <p class="hero-lead">From data to knowledge. Software, scientific computing, automation and knowledge representation.</p>
+      <p class="hero-lead">From data to knowledge. Capturar, estructurar, relacionar, interpretar y convertir en experiencias.</p>
       <div class="hero-cta">
-        <a class="btn primary" href="#projects">Ver proyectos</a>
-        <a class="btn ghost" href="https://github.com/iccmu" rel="noopener noreferrer">Cuenta ICCMU</a>
+        <a class="btn primary" href="#atlas">Knowledge Atlas</a>
+        <a class="btn ghost" href="#projects">Ver repos</a>
       </div>
       <div class="hero-visual" aria-hidden="true">
         <div class="orbit orbit-a"></div>
@@ -37,10 +38,38 @@
       </div>
     </section>
 
+    <section class="atlas" id="atlas">
+      <div class="section-head">
+        <h2>Knowledge Atlas</h2>
+        <p>Auditoría ontológica de lo que hace cada app y de los módulos compartidos. AIRAM verbaliza el grafo con reglas, sin LLM.</p>
+      </div>
+
+      <div class="atlas-layout">
+        <div class="atlas-main">
+          <h3 class="subhead">Familias</h3>
+          <div class="atlas-grid" id="atlas-families"></div>
+
+          <h3 class="subhead">Proyectos</h3>
+          <div class="atlas-grid" id="atlas-projects"></div>
+
+          <h3 class="subhead">Módulos compartidos</h3>
+          <div class="atlas-grid" id="atlas-modules"></div>
+
+          <h3 class="subhead">Rutas de unificación</h3>
+          <div class="atlas-grid" id="atlas-unifications"></div>
+        </div>
+
+        <aside class="atlas-side">
+          <div id="airam-guide" class="airam-panel" aria-live="polite"></div>
+          <div id="atlas-detail" class="atlas-detail" hidden></div>
+        </aside>
+      </div>
+    </section>
+
     <section class="projects" id="projects">
       <div class="section-head">
-        <h2>Proyectos ICCMU</h2>
-        <p>Inventario completo de repositorios. Los privados se muestran sin enlace al código.</p>
+        <h2>Repositorios ICCMU</h2>
+        <p>Inventario GitHub de la cuenta institucional. Los privados se muestran sin enlace al código. La categoría del portfolio es Humanidades Digitales; ICCMU permanece como atribución.</p>
       </div>
 
       <div class="toolbar">
@@ -68,15 +97,16 @@
     <section class="about" id="about">
       <h2>Iván Simó</h2>
       <p class="about-role">Research Software Developer · Data Engineering · Automation</p>
-      <p>Desarrollo tecnológico e ingeniería de datos para la investigación científica. Aplicaciones, procesamiento de datos, automatización e interoperabilidad de sistemas.</p>
+      <p>Desarrollo tecnológico e ingeniería de datos para la investigación científica. El portfolio organiza aplicaciones de Humanidades Digitales y laboratorios técnicos como un mismo ciclo de transformación de la información.</p>
     </section>
   </main>
 
   <footer class="site-footer">
     <span>ThyGolem</span>
-    <span>Portfolio generado desde el inventario de <code>iccmu</code></span>
+    <span>Ontología + verbalización AIRAM · inventario <code>iccmu</code></span>
   </footer>
 
   <script src="app.js" type="module"></script>
+  <script src="atlas.js" type="module"></script>
 </body>
 </html>

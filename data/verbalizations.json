@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "engine": "airam-rules-v0",
+    "language": "es",
+    "llm": false,
+    "note": "Plantillas y hechos precomputados. AIRAM solo ensambla frases a partir del grafo."
+  },
+  "predicates": {
+    "consumes_api_of": {
+      "template": "{s} consume la API de {o}.",
+      "inverse": "{o} expone servicios que utiliza {s}."
+    },
+    "depends_on": {
+      "template": "{s} depende de {o} como capa reutilizable.",
+      "inverse": "{o} sostiene funcionalidades de {s}."
+    },
+    "embeds": {
+      "template": "{s} integra {o} dentro de su propio entorno.",
+      "inverse": "{o} aparece embebido en {s}."
+    },
+    "can_verbalize_with": {
+      "template": "{s} puede explicar resultados mediante {o}.",
+      "inverse": "{o} aporta verbalización a {s}."
+    },
+    "exports_to": {
+      "template": "{s} exporta artefactos hacia {o}.",
+      "inverse": "{o} recibe publicaciones generadas por {s}."
+    },
+    "publishes_ontology_as": {
+      "template": "{s} publica su conocimiento mediante {o}.",
+      "inverse": "{o} es la capa pública de {s}."
+    },
+    "feeds_lexicon_of": {
+      "template": "{s} alimenta el léxico que consulta {o}.",
+      "inverse": "{o} consulta material léxico procedente de {s}."
+    },
+    "shares_module": {
+      "template": "{s} comparte el módulo {o} con otros proyectos del ecosistema.",
+      "inverse": "El módulo {o} conecta a {s} con aplicaciones hermanas."
+    },
+    "domain_compatible_with": {
+      "template": "{s} opera en un dominio compatible con {o}.",
+      "inverse": "{o} puede interpretar estructuras procedentes de {s}."
+    },
+    "hosts_patterns_of": {
+      "template": "{s} aloja o migra patrones arquitectónicos de {o}.",
+      "inverse": "Patrones de {o} reaparecen en {s}."
+    },
+    "exposes_labs_for": {
+      "template": "{s} ofrece laboratorios interactivos para {o}.",
+      "inverse": "{o} se experimenta también desde {s}."
+    },
+    "conceptual_kinship": {
+      "template": "{s} comparte parentesco conceptual con {o}.",
+      "inverse": "{o} y {s} pertenecen a la misma familia de ideas."
+    },
+    "supports_universe_of": {
+      "template": "{s} refuerza el universo audiovisual de {o}.",
+      "inverse": "{o} se apoya en capacidades de {s}."
+    },
+    "unifies": {
+      "template": "{s} actúa como punto de unificación de {o}.",
+      "inverse": "{o} se consolida a través de {s}."
+    },
+    "frames": {
+      "template": "{s} enmarca todo el portfolio: {o}.",
+      "inverse": "{o} se interpreta bajo {s}."
+    }
+  },
+  "entityIntros": {
+    "proj:airam": "AIRAM no es un chatbot. Es un motor que estructura texto y grafos, y explica con reglas qué está ocurriendo.",
+    "proj:chordia": "CHORDIA concentra el análisis y la composición armónica, y además arrastra el laboratorio OCR/OMR.",
+    "proj:jazz21": "jazz21 es la librería pública de notación jazz que otras apps pueden reutilizar sin reinventar el cifrado.",
+    "proj:mci": "MCI cierra el círculo interpretación → simbólico → análisis al conectar un teclado MIDI con CHORDIA.",
+    "proj:leximus_app": "LEXIMUS_APP organiza el trabajo lexicográfico colaborativo y produce taxonomías y ontologías reutilizables.",
+    "proj:iccmu_core": "ICCMU CORE es la plataforma institucional multi-dominio; conviene atribuirla a ICCMU/UCM, no como marca personal.",
+    "proj:comedia_product": "Comedia cortesana / DELIA es un solo producto en tres capas: editor, superficie pública y wiki ontológica.",
+    "proj:teatrero_core": "teatrero_core convierte datos teatrales curados en mapas y constelaciones de agentes.",
+    "proj:comic_stage": "comic-stage es el estudio de creación; su salida pública vive en Radio Micelio WEB.",
+    "proj:rm_web": "Radio Micelio WEB es la superficie estática donde coinciden ontología, cómic y labs.",
+    "proj:core_radiomicelio": "CORE Radio Micelio aplica el patrón CORE al universo semántico de Radio Micelio.",
+    "proj:full_story": "FULL_STORY modela la escena audiovisual como grafo de guion, cámara y mundo.",
+    "proj:suit_fx": "suit-fx aísla el traje en vídeo y aplica efectos solo sobre esa máscara."
+  },
+  "moduleIntros": {
+    "mod:airam_parse": "Este módulo convierte definiciones en estructuras (archilexema, patrones, cláusulas).",
+    "mod:kg_contract": "El contrato Entity–Relation–Context permite que teatro, léxico, música y narrativa hablen el mismo grafo.",
+    "mod:verbalizer": "La verbalización ensambla castellano a partir de relaciones explícitas; no inventa hechos.",
+    "mod:jazz21_notation": "Capa compartida de cifrado y proyección simbólica usada por CHORDIA.",
+    "mod:chordia_compose": "API de armonía que convierte a CHORDIA en servicio para clientes como MCI.",
+    "mod:layout_zones": "Las zonas tipadas de página unifican el ground truth entre CHORDIA y comic-stage.",
+    "mod:static_export": "Patrón recurrente: modelo canónico → JSON/JSON-LD → GitHub Pages.",
+    "mod:taxonomy_mptt": "Árboles taxonómicos compartidos entre Leximus, CORE y Radio Micelio.",
+    "mod:django_multiapp": "Patrón CORE: varias apps científicas bajo un Django configurable.",
+    "mod:etl_corpus": "Pipelines de importación/normalización que aparecen en Comedia, Leximus, Teatrero y CORE."
+  },
+  "capabilityIntros": {
+    "cap:capture": "Paso 1 del ciclo ThyGolem: capturar señal o documento.",
+    "cap:structure": "Paso 2: dar forma canónica a lo capturado.",
+    "cap:relate": "Paso 3: conectar entidades y publicar relaciones.",
+    "cap:interpret": "Paso 4: analizar y explicar con evidencia.",
+    "cap:experience": "Paso 5: convertir el conocimiento en interfaz o demo."
+  },
+  "unificationIntros": {
+    "unify:semantic_core": "Si factorizas parse + grafo ERC + verbalizer + taxonomías, Leximus, teatro, CHORDIA y RM dejan de ser islas semánticas.",
+    "unify:music_stack": "jazz21 → CHORDIA → MCI → labs web es ya una cadena verificable de unificación musical.",
+    "unify:document_pipeline": "Compartir el GT de zonas evita duplicar OCR/OMR entre partituras y cómic.",
+    "unify:publication_layer": "La capa Pages es el contrato de demostración del portfolio: sin servidor y sin LLM.",
+    "unify:core_pattern": "ICCMU CORE, CORE_RM y teatrero repiten el mismo esqueleto multi-app: conviene un kit común."
+  },
+  "allowedActions": [
+    {"id": "act:explain", "label": "Explicar entidad", "requires": ["focus"]},
+    {"id": "act:related", "label": "Ver relacionados", "requires": ["focus"]},
+    {"id": "act:shared-modules", "label": "Módulos compartidos", "requires": ["focus", "type:Project"]},
+    {"id": "act:unification", "label": "Ruta de unificación", "requires": ["focus"]},
+    {"id": "act:cycle", "label": "Situar en el ciclo", "requires": ["focus"]},
+    {"id": "act:goto-atlas", "label": "Abrir en el Atlas", "requires": ["focus"]}
+  ],
+  "focusSuggestions": [
+    "proj:airam",
+    "proj:chordia",
+    "proj:jazz21",
+    "proj:comedia_product",
+    "unify:semantic_core",
+    "unify:music_stack"
+  ]
+}

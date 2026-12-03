@@ -1,0 +1,434 @@
+{
+  "context": {
+    "@vocab": "https://thygolem.research-apps.org/ns/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "schema": "https://schema.org/"
+  },
+  "meta": {
+    "id": "graph:thygolem-portfolio",
+    "generatedAt": "2026-12-03",
+    "philosophy": "phil:information-cycle",
+    "source": "audit/portfolio-inventory.json",
+    "note": "Hechos verificados de la auditoría local. Verbalización por reglas, sin LLM."
+  },
+  "concepts": [
+    {
+      "id": "cap:capture",
+      "type": "Capability",
+      "label": "Captura",
+      "summary": "Obtener señal o documento: MIDI, OCR, Sheets, PDF, audio, vídeo.",
+      "cycleStep": 1
+    },
+    {
+      "id": "cap:structure",
+      "type": "Capability",
+      "label": "Estructuración",
+      "summary": "Normalizar a modelos, ETL, esquemas y representaciones simbólicas.",
+      "cycleStep": 2
+    },
+    {
+      "id": "cap:relate",
+      "type": "Capability",
+      "label": "Relación",
+      "summary": "Conectar entidades en grafos, ontologías, taxonomías y APIs.",
+      "cycleStep": 3
+    },
+    {
+      "id": "cap:interpret",
+      "type": "Capability",
+      "label": "Interpretación",
+      "summary": "Analizar, clasificar y verbalizar sin depender de un LLM generativo.",
+      "cycleStep": 4
+    },
+    {
+      "id": "cap:experience",
+      "type": "Capability",
+      "label": "Experiencia",
+      "summary": "Interfaces, demos estáticas, labs y publicación en Pages.",
+      "cycleStep": 5
+    },
+    {
+      "id": "fam:semantic",
+      "type": "Family",
+      "label": "Semantic Knowledge Engine",
+      "summary": "Parseo, ontología, grafos y verbalización."
+    },
+    {
+      "id": "fam:music",
+      "type": "Family",
+      "label": "Computational Music Engine",
+      "summary": "Análisis armónico, MIDI, lead-sheets y labs musicales."
+    },
+    {
+      "id": "fam:ocr_omr",
+      "type": "Family",
+      "label": "OCR / OMR Lab",
+      "summary": "De página escaneada a texto, zonas y simbólico musical."
+    },
+    {
+      "id": "fam:fair",
+      "type": "Family",
+      "label": "FAIR & Interoperability",
+      "summary": "APIs, exports estáticos, JSON-LD y normalización."
+    },
+    {
+      "id": "fam:dh",
+      "type": "Family",
+      "label": "Digital Humanities apps",
+      "summary": "Aplicaciones de teatro, lexicografía y patrimonio."
+    },
+    {
+      "id": "fam:narrative",
+      "type": "Family",
+      "label": "Narrative & audiovisual",
+      "summary": "Story engines, cómic, FX y sitio Radio Micelio."
+    }
+  ],
+  "entities": [
+    {
+      "id": "proj:airam",
+      "type": "Project",
+      "label": "AIRAM",
+      "does": "Convierte texto castellano en estructuras semánticas trazables y las verbaliza por reglas.",
+      "inputs": ["definiciones", "texto narrativo", "grafos de dominio"],
+      "outputs": ["ParseResult JSON", "KnowledgeGraph", "explicaciones verbalizadas"],
+      "families": ["fam:semantic"],
+      "capabilities": ["cap:structure", "cap:relate", "cap:interpret"],
+      "modules": ["mod:airam_parse", "mod:kg_contract", "mod:verbalizer", "mod:story_graph", "mod:airam_lexicon_store"],
+      "unificationRole": "capa_transversal",
+      "institution": ["LexiMus", "ICCMU"],
+      "status": "library_functional"
+    },
+    {
+      "id": "proj:chordia",
+      "type": "Project",
+      "label": "CHORDIA",
+      "does": "Analiza y compone armonía simbólica; integra labs de ritmo, fraseo y pipeline OCR/OMR.",
+      "inputs": ["MusicXML", "MIDI", "MSCZ", "páginas de falsetas"],
+      "outputs": ["análisis armónico", "APIs compose", "MusicXML/TAB", "ontología tonal"],
+      "families": ["fam:music", "fam:ocr_omr"],
+      "capabilities": ["cap:capture", "cap:structure", "cap:interpret", "cap:experience"],
+      "modules": ["mod:chordia_compose", "mod:pulselab", "mod:phraselab", "mod:ocr_hybrid", "mod:omr_regions"],
+      "unificationRole": "motor_musical",
+      "institution": ["MUSIF", "LexiMus"],
+      "status": "research_functional"
+    },
+    {
+      "id": "proj:jazz21",
+      "type": "Project",
+      "label": "jazz21",
+      "does": "Proporciona una librería reutilizable de notación jazz/lead-sheet sobre music21.",
+      "inputs": ["símbolos de acordes", "progresiones"],
+      "outputs": ["music21", "MIDI bytes", "diagramas guitarra", "análisis Lydian"],
+      "families": ["fam:music"],
+      "capabilities": ["cap:structure", "cap:interpret", "cap:experience"],
+      "modules": ["mod:jazz21_notation", "mod:jazz21_lydian"],
+      "unificationRole": "libreria_compartida",
+      "institution": ["Research-APPS"],
+      "status": "public_ok",
+      "demoUrl": "https://research-apps.github.io/jazz21"
+    },
+    {
+      "id": "proj:mci",
+      "type": "Project",
+      "label": "MCI",
+      "does": "Captura interpretación MIDI en vivo y la entrena contra las APIs de composición de CHORDIA.",
+      "inputs": ["teclado MIDI", "API CHORDIA"],
+      "outputs": ["takes", "scores", "UI de entrenamiento"],
+      "families": ["fam:music"],
+      "capabilities": ["cap:capture", "cap:structure", "cap:interpret", "cap:experience"],
+      "modules": ["mod:mci_midi_loop"],
+      "unificationRole": "cliente_del_motor",
+      "institution": ["Research-APPS"],
+      "status": "functional_lab"
+    },
+    {
+      "id": "proj:leximus_app",
+      "type": "Project",
+      "label": "LEXIMUS_APP",
+      "does": "Gestiona un diccionario colaborativo con taxonomía, ontología y flujo editorial.",
+      "inputs": ["entradas léxicas", "CSV", "propuestas"],
+      "outputs": ["páginas de lema", "taxonomía MPTT", "JSON-LD", "ontología armónica"],
+      "families": ["fam:dh", "fam:semantic"],
+      "capabilities": ["cap:structure", "cap:relate", "cap:experience"],
+      "modules": ["mod:leximus_dict", "mod:leximus_taxonomy"],
+      "unificationRole": "corpus_lexico",
+      "institution": ["LexiMus", "UCM"],
+      "status": "mature_mvp"
+    },
+    {
+      "id": "proj:iccmu_core",
+      "type": "Project",
+      "label": "ICCMU CORE",
+      "does": "Aloja en un multi-dominio las webs científicas ICCMU (Fondos, Madmusic, Leximus corpus, research).",
+      "inputs": ["XLSX", "corpus", "CMS Wagtail"],
+      "outputs": ["sites multi-host", "APIs FAIR", "export estático"],
+      "families": ["fam:fair", "fam:dh"],
+      "capabilities": ["cap:structure", "cap:relate", "cap:experience"],
+      "modules": ["mod:fondos_fair", "mod:leximus_corpus_kwic", "mod:wagtail_static_export"],
+      "unificationRole": "plataforma_institucional",
+      "institution": ["ICCMU", "UCM"],
+      "status": "institutional"
+    },
+    {
+      "id": "proj:comedia_product",
+      "type": "Project",
+      "label": "Comedia cortesana / DELIA",
+      "does": "Cataloga, edita y publica el corpus de comedia cortesana en capas editor + público + wiki ontológica.",
+      "inputs": ["CATCOM", "FUENTESIX", "O’Connor"],
+      "outputs": ["catálogo filtrable", "API DRF", "wiki JSON-LD"],
+      "families": ["fam:dh", "fam:fair"],
+      "capabilities": ["cap:structure", "cap:relate", "cap:experience"],
+      "modules": ["mod:comedia_catalog", "mod:comedia_ontology_wiki", "mod:delia_etl"],
+      "unificationRole": "producto_dh_capas",
+      "institution": ["ITEM"],
+      "status": "active",
+      "layers": ["editor Django", "Pages+Supabase", "ontology wiki"]
+    },
+    {
+      "id": "proj:teatrero_core",
+      "type": "Project",
+      "label": "teatrero_core",
+      "does": "Construye mapas y constelaciones de agentes teatrales a partir de datos curados.",
+      "inputs": ["Excel/Sheets", "datos Emma/Zapier"],
+      "outputs": ["mapas OSM", "grafo agentes", "demos estáticas"],
+      "families": ["fam:dh", "fam:semantic"],
+      "capabilities": ["cap:structure", "cap:relate", "cap:experience"],
+      "modules": ["mod:constemad_graph", "mod:teatro_map"],
+      "unificationRole": "grafo_teatral",
+      "institution": ["Teatrero", "CARTEMAD"],
+      "status": "prototype"
+    },
+    {
+      "id": "proj:comic_stage",
+      "type": "Project",
+      "label": "comic-stage",
+      "does": "Estudia localmente cómics narrados, zonas visuales y aventuras; exporta al sitio público.",
+      "inputs": ["imágenes", "guiones", "recursos AV"],
+      "outputs": ["aventuras", "zonas GT", "export WEB"],
+      "families": ["fam:narrative", "fam:ocr_omr"],
+      "capabilities": ["cap:capture", "cap:structure", "cap:experience"],
+      "modules": ["mod:comic_vision", "mod:comic_export_web", "mod:layout_zones"],
+      "unificationRole": "estudio_creacion",
+      "institution": ["Radio Micelio"],
+      "status": "very_active"
+    },
+    {
+      "id": "proj:rm_web",
+      "type": "Project",
+      "label": "Radio Micelio WEB",
+      "does": "Publica el universo RM como sitio estático con ontología, cómics y labs interactivos.",
+      "inputs": ["JSON de contenido", "exports comic-stage"],
+      "outputs": ["Pages", "JSON-LD", "labs JS"],
+      "families": ["fam:narrative", "fam:fair", "fam:music"],
+      "capabilities": ["cap:relate", "cap:experience"],
+      "modules": ["mod:rm_static_sitegen", "mod:rm_jsonld", "mod:web_harmony_lab"],
+      "unificationRole": "superficie_publica",
+      "institution": ["Radio Micelio"],
+      "status": "production_static",
+      "demoUrl": "https://www.radiomicelio.es"
+    },
+    {
+      "id": "proj:core_radiomicelio",
+      "type": "Project",
+      "label": "CORE Radio Micelio",
+      "does": "Ofrece una biblioteca semántica multi-DB con taxonomías, research notebooks y capa AIRAM.",
+      "inputs": ["corpus", "sujetos", "notebooks"],
+      "outputs": ["biblioteca estática", "grafos /airam/", "JSON-LD"],
+      "families": ["fam:semantic", "fam:fair"],
+      "capabilities": ["cap:structure", "cap:relate", "cap:experience"],
+      "modules": ["mod:ontologizar"],
+      "unificationRole": "core_semantico_rm",
+      "institution": ["Radio Micelio", "ICCMU"],
+      "status": "prototype"
+    },
+    {
+      "id": "proj:full_story",
+      "type": "Project",
+      "label": "FULL_STORY",
+      "does": "Modela escenas, cámaras y mundo narrativo con sincronización plano↔distancia.",
+      "inputs": ["guion", "agentes", "cámaras"],
+      "outputs": ["escenas", "API keyframes", "mapas de escena"],
+      "families": ["fam:narrative"],
+      "capabilities": ["cap:structure", "cap:relate", "cap:experience"],
+      "modules": ["mod:scene_sync"],
+      "unificationRole": "motor_escena",
+      "institution": ["Radio Micelio"],
+      "status": "early_prototype"
+    },
+    {
+      "id": "proj:suit_fx",
+      "type": "Project",
+      "label": "suit-fx",
+      "does": "Segmenta el traje en vídeo y aplica efectos OpenCV solo sobre la máscara.",
+      "inputs": ["vídeo", "rangos HSV"],
+      "outputs": ["máscara", "frames FX", "gallery GIFs"],
+      "families": ["fam:narrative"],
+      "capabilities": ["cap:capture", "cap:experience"],
+      "modules": ["mod:suit_fx_pipeline"],
+      "unificationRole": "pipeline_av",
+      "institution": ["Radio Micelio"],
+      "status": "lab"
+    }
+  ],
+  "modules": [
+    {
+      "id": "mod:airam_parse",
+      "type": "Module",
+      "label": "AIRAM parse",
+      "does": "Extrae archilexema, patrones y cláusulas de definiciones en castellano.",
+      "sharedBy": ["proj:airam", "proj:chordia", "proj:leximus_app"],
+      "families": ["fam:semantic"],
+      "capabilities": ["cap:structure", "cap:interpret"],
+      "unificationKey": "nlp_es_rules"
+    },
+    {
+      "id": "mod:kg_contract",
+      "type": "Module",
+      "label": "KnowledgeGraph ERC",
+      "does": "Unifica Entity–Relation–Context como contrato común entre dominios.",
+      "sharedBy": ["proj:airam", "proj:chordia", "proj:core_radiomicelio", "proj:teatrero_core"],
+      "families": ["fam:semantic"],
+      "capabilities": ["cap:relate"],
+      "unificationKey": "graph_contract"
+    },
+    {
+      "id": "mod:verbalizer",
+      "type": "Module",
+      "label": "Verbalizer",
+      "does": "Genera explicaciones en castellano a partir de relaciones del grafo, sin LLM.",
+      "sharedBy": ["proj:airam", "proj:mci", "proj:teatrero_core"],
+      "families": ["fam:semantic"],
+      "capabilities": ["cap:interpret", "cap:experience"],
+      "unificationKey": "rule_verbalize"
+    },
+    {
+      "id": "mod:jazz21_notation",
+      "type": "Module",
+      "label": "jazz21 notation",
+      "does": "Normaliza cifrado jazz y lo proyecta a music21 / MIDI / guitarra.",
+      "sharedBy": ["proj:jazz21", "proj:chordia"],
+      "families": ["fam:music"],
+      "capabilities": ["cap:structure"],
+      "unificationKey": "symbolic_harmony_lib"
+    },
+    {
+      "id": "mod:chordia_compose",
+      "type": "Module",
+      "label": "Compose API",
+      "does": "Expone composición/análisis armónico por HTTP para clientes como MCI.",
+      "sharedBy": ["proj:chordia", "proj:mci"],
+      "families": ["fam:music"],
+      "capabilities": ["cap:interpret", "cap:experience"],
+      "unificationKey": "harmony_api"
+    },
+    {
+      "id": "mod:layout_zones",
+      "type": "Module",
+      "label": "Zonas tipadas",
+      "does": "Define regiones de página (staff, TAB, prosa…) como ground truth compartido.",
+      "sharedBy": ["proj:chordia", "proj:comic_stage"],
+      "families": ["fam:ocr_omr"],
+      "capabilities": ["cap:capture", "cap:structure"],
+      "unificationKey": "page_regions_gt"
+    },
+    {
+      "id": "mod:static_export",
+      "type": "Module",
+      "label": "Export estático / JSON-LD",
+      "does": "Publica conocimiento navegable sin servidor (Pages, wikis, biblioteca).",
+      "sharedBy": ["proj:comedia_product", "proj:rm_web", "proj:iccmu_core", "proj:core_radiomicelio", "proj:jazz21"],
+      "families": ["fam:fair"],
+      "capabilities": ["cap:experience", "cap:relate"],
+      "unificationKey": "pages_publication"
+    },
+    {
+      "id": "mod:taxonomy_mptt",
+      "type": "Module",
+      "label": "Taxonomías jerárquicas",
+      "does": "Organiza conceptos en árboles MPTT / SKOS-ish reutilizables.",
+      "sharedBy": ["proj:leximus_app", "proj:iccmu_core", "proj:core_radiomicelio"],
+      "families": ["fam:semantic", "fam:fair"],
+      "capabilities": ["cap:structure", "cap:relate"],
+      "unificationKey": "taxonomy_tree"
+    },
+    {
+      "id": "mod:django_multiapp",
+      "type": "Module",
+      "label": "Patrón CORE multi-app",
+      "does": "Empaqueta varias apps científicas bajo un Django configurable / multi-DB o multi-host.",
+      "sharedBy": ["proj:iccmu_core", "proj:core_radiomicelio", "proj:teatrero_core"],
+      "families": ["fam:fair"],
+      "capabilities": ["cap:structure", "cap:experience"],
+      "unificationKey": "core_pattern"
+    },
+    {
+      "id": "mod:etl_corpus",
+      "type": "Module",
+      "label": "ETL de corpus",
+      "does": "Importa y normaliza fuentes heterogéneas hacia modelos canónicos.",
+      "sharedBy": ["proj:comedia_product", "proj:leximus_app", "proj:teatrero_core", "proj:iccmu_core"],
+      "families": ["fam:fair", "fam:dh"],
+      "capabilities": ["cap:capture", "cap:structure"],
+      "unificationKey": "corpus_etl"
+    }
+  ],
+  "relations": [
+    {"id": "rel:1", "subject": "proj:mci", "predicate": "consumes_api_of", "object": "proj:chordia", "evidence": "MCI compose_client → CHORDIA compose endpoints"},
+    {"id": "rel:2", "subject": "proj:chordia", "predicate": "depends_on", "object": "proj:jazz21", "evidence": "jazz21 as local library dependency"},
+    {"id": "rel:3", "subject": "proj:chordia", "predicate": "embeds", "object": "proj:airam", "evidence": "airam_bridge / airam_app"},
+    {"id": "rel:4", "subject": "proj:mci", "predicate": "can_verbalize_with", "object": "proj:airam", "evidence": "airam_verbalize.py"},
+    {"id": "rel:5", "subject": "proj:comic_stage", "predicate": "exports_to", "object": "proj:rm_web", "evidence": "web_export → MIDI/WEB"},
+    {"id": "rel:6", "subject": "proj:comedia_product", "predicate": "publishes_ontology_as", "object": "mod:static_export", "evidence": "exportar_ontologia_pages"},
+    {"id": "rel:7", "subject": "proj:core_radiomicelio", "predicate": "depends_on", "object": "proj:airam", "evidence": "sys.path sibling AIRAM"},
+    {"id": "rel:8", "subject": "proj:leximus_app", "predicate": "feeds_lexicon_of", "object": "proj:airam", "evidence": "airam.lexicon DLE musical store"},
+    {"id": "rel:9", "subject": "proj:chordia", "predicate": "shares_module", "object": "mod:layout_zones", "evidence": "MODELOS v01 + comic-stage GT"},
+    {"id": "rel:10", "subject": "proj:comic_stage", "predicate": "shares_module", "object": "mod:layout_zones", "evidence": "adventure zones GT"},
+    {"id": "rel:11", "subject": "proj:teatrero_core", "predicate": "domain_compatible_with", "object": "proj:airam", "evidence": "theatre verbalize / constemad graph"},
+    {"id": "rel:12", "subject": "proj:iccmu_core", "predicate": "hosts_patterns_of", "object": "proj:leximus_app", "evidence": "CORE_RESEARCH_SPEC migration notes"},
+    {"id": "rel:13", "subject": "proj:rm_web", "predicate": "exposes_labs_for", "object": "fam:music", "evidence": "airam_lab piano/harmony"},
+    {"id": "rel:14", "subject": "proj:full_story", "predicate": "conceptual_kinship", "object": "proj:airam", "evidence": "AIRAM story FULL-STORY vision"},
+    {"id": "rel:15", "subject": "proj:suit_fx", "predicate": "supports_universe_of", "object": "proj:rm_web", "evidence": "RM character FX gallery"},
+    {"id": "rel:16", "subject": "mod:kg_contract", "predicate": "unifies", "object": "fam:semantic", "evidence": "ERC adapters across domains"},
+    {"id": "rel:17", "subject": "mod:static_export", "predicate": "unifies", "object": "fam:fair", "evidence": "Pages publication pattern"},
+    {"id": "rel:18", "subject": "mod:django_multiapp", "predicate": "unifies", "object": "proj:iccmu_core", "evidence": "CORE pattern reused in CORE_RM / teatrero"},
+    {"id": "rel:19", "subject": "phil:information-cycle", "predicate": "frames", "object": "graph:thygolem-portfolio", "evidence": "nd.md philosophy"}
+  ],
+  "unificationTargets": [
+    {
+      "id": "unify:semantic_core",
+      "label": "Núcleo semántico compartido",
+      "modules": ["mod:airam_parse", "mod:kg_contract", "mod:verbalizer", "mod:taxonomy_mptt"],
+      "projects": ["proj:airam", "proj:leximus_app", "proj:chordia", "proj:core_radiomicelio", "proj:teatrero_core"],
+      "goal": "Un solo contrato de grafo + verbalización para Leximus, teatro, música y RM."
+    },
+    {
+      "id": "unify:music_stack",
+      "label": "Stack musical",
+      "modules": ["mod:jazz21_notation", "mod:chordia_compose", "mod:mci_midi_loop"],
+      "projects": ["proj:jazz21", "proj:chordia", "proj:mci", "proj:rm_web"],
+      "goal": "Librería → API → cliente MIDI → labs web como producto continuo."
+    },
+    {
+      "id": "unify:document_pipeline",
+      "label": "Pipeline documental OCR/OMR",
+      "modules": ["mod:layout_zones", "mod:ocr_hybrid", "mod:omr_regions"],
+      "projects": ["proj:chordia", "proj:comic_stage"],
+      "goal": "GT de zonas único alimentando clasificación y transcripción."
+    },
+    {
+      "id": "unify:publication_layer",
+      "label": "Capa de publicación estática",
+      "modules": ["mod:static_export"],
+      "projects": ["proj:comedia_product", "proj:rm_web", "proj:jazz21", "proj:iccmu_core", "proj:core_radiomicelio"],
+      "goal": "Mismo patrón: modelo canónico → JSON/JSON-LD → Pages."
+    },
+    {
+      "id": "unify:core_pattern",
+      "label": "Patrón CORE",
+      "modules": ["mod:django_multiapp", "mod:etl_corpus"],
+      "projects": ["proj:iccmu_core", "proj:core_radiomicelio", "proj:teatrero_core"],
+      "goal": "Factorizar multi-app Django + ETL sin duplicar infraestructura."
+    }
+  ]
+}
