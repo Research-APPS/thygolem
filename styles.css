@@ -448,6 +448,109 @@ main,
   }
 }
 
+.cv {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+
+.cv-headline {
+  margin: 0.5rem 0 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.cv-rule {
+  margin: 0.5rem 0 1.25rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  max-width: 46rem;
+}
+
+.cv-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.cv-card,
+.cv-micelio {
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.62);
+  border-radius: 18px;
+  padding: 1.1rem 1.15rem 1.2rem;
+  box-shadow: var(--shadow);
+}
+
+.cv-card h3,
+.cv-micelio h3 {
+  margin: 0.2rem 0 0.55rem;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.cv-norm,
+.cv-airam,
+.cv-role {
+  margin: 0.25rem 0;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+}
+
+.cv-norm a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.cv-norm a:hover {
+  text-decoration: underline;
+}
+
+.cv-focus {
+  margin: 0.75rem 0 0;
+  padding-left: 1.1rem;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.cv-axes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.cv-axis {
+  border-left: 3px solid var(--accent);
+  padding: 0.35rem 0 0.35rem 0.85rem;
+}
+
+.cv-axis h4 {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.cv-axis p {
+  margin: 0.25rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.cv-micelio {
+  margin-top: 0.5rem;
+  background:
+    linear-gradient(135deg, rgba(31, 111, 91, 0.08), rgba(196, 92, 38, 0.08)),
+    rgba(255, 255, 255, 0.55);
+}
+
+.cv-micelio .btn {
+  margin-top: 0.85rem;
+}
+
 .atlas {
   max-width: var(--max);
   margin: 0 auto;

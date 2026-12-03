@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "id": "profile:ivan-simo",
+    "generatedAt": "2026-12-03",
+    "source": "AIRAM terminologia_app boe_curriculos DE_PARTIDA + portfolio ThyGolem",
+    "tone": "oficial BOE/INCUAL · técnico · artístico (Radio Micelio)",
+    "note": "Los títulos se citan por identificador BOE y real decreto. Los módulos transversales FOL/empresa/FCT no se usan como evidencia técnica (criterio AIRAM)."
+  },
+  "person": {
+    "name": "Iván Simó",
+    "brands": ["ThyGolem", "Sísmico"],
+    "headline": "Técnico superior en sistemas industriales, datos y experiencias interactivas",
+    "tagline": "De la señal al conocimiento — y del conocimiento a la escena.",
+    "summary": "Perfil de Formación Profesional con especialización en automatización, Big Data y entornos interactivos (Unity), aplicado a investigación, industria cultural y al proyecto transmedia Radio Micelio. Combina rigor normativo (BOE/INCUAL) con producción artística y software demostrable."
+  },
+  "formation": [
+    {
+      "id": "edu:automocion",
+      "type": "TituloFP",
+      "level": "Técnico Superior",
+      "officialName": "Técnico Superior en Automoción",
+      "family": "transporte",
+      "familyLabel": "Transporte y Mantenimiento de Vehículos",
+      "boeId": "BOE-A-2008-18991",
+      "norm": "Real Decreto 1796/2008",
+      "curriculumBoeId": "BOE-A-2009-13289",
+      "curriculumNorm": "Orden EDU/2199/2009",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-18991",
+      "airamImport": "BOE-A-2008-18991:transporte",
+      "competencyFocus": [
+        "Diagnóstico y mantenimiento de sistemas",
+        "Electrónica y control embebido en vehículo",
+        "Procedimientos técnicos y calidad"
+      ],
+      "portfolioEvidence": ["thygolem:ESP_Listener", "thygolem:ESP_transmitter", "thygolem:BLE", "thygolem:IoT"]
+    },
+    {
+      "id": "edu:ari",
+      "type": "TituloFP",
+      "level": "Técnico Superior",
+      "officialName": "Técnico Superior en Automatización y Robótica Industrial",
+      "family": "electricidad",
+      "familyLabel": "Electricidad y Electrónica",
+      "boeId": "BOE-A-2011-19530",
+      "norm": "Real Decreto 1581/2011",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19530",
+      "airamImport": "BOE-A-2011-19530:electricidad",
+      "competencyFocus": [
+        "Sistemas de control y automatización",
+        "Integración de sensores y actuadores",
+        "Comunicaciones industriales / IoT",
+        "Programación de sistemas"
+      ],
+      "portfolioEvidence": ["thygolem:UNITY_MQTT", "thygolem:indoorQt", "thygolem:full-taskS", "thygolem:MIDI", "wf:ops"]
+    },
+    {
+      "id": "edu:bigdata",
+      "type": "CursoEspecializacionFP",
+      "level": "Curso de especialización",
+      "officialName": "Inteligencia Artificial y Big Data",
+      "family": "informatica",
+      "familyLabel": "Informática y Comunicaciones",
+      "boeId": "BOE-A-2021-7686",
+      "norm": "Real Decreto 279/2021",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-7686",
+      "airamImport": "BOE-A-2021-7686:informatica",
+      "competencyFocus": [
+        "Ingeniería de datos e ETL",
+        "Almacenamiento y consulta a escala",
+        "Aplicación de IA a procesos de información",
+        "Visualización y explotación de datos"
+      ],
+      "portfolioEvidence": ["thygolem:big_data_project", "thygolem:GIS_H3_system", "thygolem:fastAPI", "proj:leximus_app", "proj:iccmu_core", "wf:fair-core", "wf:documentary"]
+    },
+    {
+      "id": "edu:videojuegos-rv",
+      "type": "CursoEspecializacionFP",
+      "level": "Curso de especialización",
+      "officialName": "Videojuegos y Realidad Virtual",
+      "family": "informatica",
+      "familyLabel": "Informática y Comunicaciones",
+      "boeId": "BOE-A-2021-7555",
+      "norm": "Real Decreto 261/2021",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-7555",
+      "airamImport": "BOE-A-2021-7555:informatica",
+      "competencyFocus": [
+        "Desarrollo interactivo (Unity)",
+        "Tiempo real, escenas y assets",
+        "Integración de sistemas (MQTT, APIs)",
+        "Experiencias inmersivas / transmedia"
+      ],
+      "portfolioEvidence": ["thygolem:Unity3D_2022", "thygolem:UNITY_MQTT", "thygolem:unityScripting", "thygolem:UnityAPIGet", "proj:comic_stage", "proj:suit_fx", "proj:rm_web"]
+    }
+  ],
+  "artisticTechnicalLine": {
+    "id": "line:radio-micelio",
+    "label": "Radio Micelio",
+    "kind": "proyecto cultural transmedia",
+    "role": "Dirección tecnológica / Sísmico",
+    "summary": "Universo narrativo y musical donde la ingeniería (datos, ontologías, Unity, MIDI, FX) sostiene una experiencia cultural. La armonía modal y jazz21 alimentan el lenguaje sonoro; AIRAM verbaliza el conocimiento del mundo.",
+    "competencies": [
+      "Armonía modal y representación simbólica",
+      "Ontologías y grafos narrativos",
+      "Publicación estática / labs interactivos",
+      "Pipeline AV (comic-stage, suit-fx)"
+    ],
+    "evidence": [
+      "proj:rm_web",
+      "proj:comic_stage",
+      "proj:full_story",
+      "proj:suit_fx",
+      "proj:jazz21",
+      "proj:airam",
+      "thygolem:RM",
+      "thygolem:MIDI"
+    ],
+    "demoUrl": "https://www.radiomicelio.es"
+  },
+  "professionalAxes": [
+    {
+      "id": "axis:industrial",
+      "label": "Automatización e industria",
+      "from": ["edu:automocion", "edu:ari"],
+      "shows": "Control, IoT, sensores, integración de sistemas."
+    },
+    {
+      "id": "axis:data",
+      "label": "Datos e inteligencia aplicada",
+      "from": ["edu:bigdata"],
+      "shows": "ETL, corpus, FAIR, NLP/semántica con AIRAM."
+    },
+    {
+      "id": "axis:interactive",
+      "label": "Experiencias interactivas",
+      "from": ["edu:videojuegos-rv"],
+      "shows": "Unity, tiempo real, escena digital."
+    },
+    {
+      "id": "axis:transmedia",
+      "label": "Cultura transmedia",
+      "from": ["line:radio-micelio"],
+      "shows": "Armonía modal, narrativa, publicación y labs."
+    }
+  ],
+  "cvPresentation": {
+    "officialBlockTitle": "Formación profesional (normativa BOE)",
+    "artisticBlockTitle": "Línea artístico-técnica",
+    "rule": "Citar siempre nombre oficial del título + real decreto + identificador BOE. Separar evidencias de módulos profesionales de competencias transversales.",
+    "style": "Tipografía clara para lo normativo; tono narrativo breve para Radio Micelio. Sin exagerar pipelines no implementados."
+  }
+}

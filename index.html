@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ThyGolem — Research & Technology</title>
-  <meta name="description" content="Portfolio de Iván Simó: flujos de trabajo, módulos y software de investigación." />
+  <title>ThyGolem — Iván Simó</title>
+  <meta name="description" content="Portfolio de Iván Simó: FP oficial (Automoción, Automatización y Robótica, Big Data, Unity), Radio Micelio y software de investigación." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -16,21 +16,21 @@
   <header class="site-header">
     <a class="brand" href="#top">ThyGolem</a>
     <nav class="nav" aria-label="Principal">
+      <a href="#cv">CV</a>
       <a href="#atlas">Workflows</a>
       <a href="#inventory">Proyectos</a>
       <a href="#repos">Repos</a>
-      <a href="#about">About</a>
     </nav>
   </header>
 
   <main id="top">
     <section class="hero">
-      <p class="hero-kicker">Research Software &amp; Applied Technology</p>
+      <p class="hero-kicker">Formación Profesional · Datos · Escena</p>
       <h1 class="hero-brand">ThyGolem</h1>
-      <p class="hero-lead">Cómo se transforma la información: capturar, estructurar, relacionar, interpretar e interactuar.</p>
+      <p class="hero-lead">Iván Simó — técnico superior en sistemas industriales y datos, con línea artístico-técnica en Radio Micelio.</p>
       <div class="hero-cta">
-        <a class="btn primary" href="#atlas">Explorar workflows</a>
-        <a class="btn ghost" href="#inventory">Inventario</a>
+        <a class="btn primary" href="#cv">Ver formación BOE</a>
+        <a class="btn ghost" href="#atlas">Workflows</a>
       </div>
       <div class="hero-visual" aria-hidden="true">
         <div class="orbit orbit-a"></div>
@@ -39,10 +39,28 @@
       </div>
     </section>
 
+    <section class="cv" id="cv">
+      <div class="section-head">
+        <h2 id="cv-name">Iván Simó</h2>
+        <p id="cv-headline" class="cv-headline"></p>
+        <p id="cv-summary"></p>
+      </div>
+
+      <h3 class="subhead">Formación profesional (normativa BOE)</h3>
+      <p class="cv-rule">Citamos nombre oficial, real decreto e identificador BOE — la misma línea que AIRAM usa en <code>boe_curriculos</code>. Solo módulos profesionales como evidencia técnica.</p>
+      <div class="cv-grid" id="cv-formation"></div>
+
+      <h3 class="subhead">Ejes profesionales</h3>
+      <div class="cv-axes" id="cv-axes"></div>
+
+      <h3 class="subhead">Línea artístico-técnica</h3>
+      <div class="cv-micelio" id="cv-micelio"></div>
+    </section>
+
     <section class="atlas" id="atlas">
       <div class="section-head">
         <h2>Workflow Explorer</h2>
-        <p>Recorridos por problema. AIRAM explica la transformación activa — no el catálogo. Los estados marcan qué está implementado, qué es compatible y qué es propuesto.</p>
+        <p>Cómo se transforma la información en la práctica. AIRAM explica la operación activa; los estados marcan implementado / compatible / propuesto.</p>
       </div>
 
       <div class="cycle-row" aria-label="Ciclo ThyGolem">
@@ -70,7 +88,7 @@
     <section class="atlas inventory-section" id="inventory">
       <div class="section-head">
         <h2>Proyectos de investigación</h2>
-        <p>Inventario secundario de aplicaciones. La categoría del portfolio es Humanidades Digitales; ICCMU, UCM e ITEM figuran como atribución en cada ficha.</p>
+        <p>Aplicaciones demostrables. Humanidades Digitales y cultura transmedia como dominio de aplicación; la base técnica es FP + especializaciones.</p>
       </div>
       <div class="atlas-grid" id="inventory-grid"></div>
       <div id="inventory-detail" class="atlas-detail" hidden></div>
@@ -78,8 +96,8 @@
 
     <section class="projects" id="repos">
       <div class="section-head">
-        <h2>Humanidades Digitales — repositorios</h2>
-        <p>Inventario GitHub de la cuenta institucional <code>iccmu</code>. Los privados se muestran sin enlace al código.</p>
+        <h2>Repositorios</h2>
+        <p>Inventario GitHub institucional <code>iccmu</code> (privados sin enlace público). La cuenta <code>thygolem</code> aporta evidencias de IoT, Unity, MIDI y datos.</p>
       </div>
 
       <div class="toolbar">
@@ -103,19 +121,14 @@
 
       <p class="empty" id="empty" hidden>No hay proyectos con ese filtro.</p>
     </section>
-
-    <section class="about" id="about">
-      <h2>Iván Simó</h2>
-      <p class="about-role">Research Software Developer · Data Engineering · Automation</p>
-      <p>El Atlas representa cómo trabajo. AIRAM explica cómo funcionan las transformaciones. Las demos permitirán comprobarlo.</p>
-    </section>
   </main>
 
   <footer class="site-footer">
     <span>ThyGolem</span>
-    <span>Workflow Atlas · verbalización AIRAM sin LLM</span>
+    <span>CV normativo BOE · Radio Micelio · workflows AIRAM</span>
   </footer>
 
+  <script src="profile.js" type="module"></script>
   <script src="app.js" type="module"></script>
   <script src="atlas.js" type="module"></script>
 </body>
