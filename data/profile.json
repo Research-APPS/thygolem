@@ -2,16 +2,16 @@
   "meta": {
     "id": "profile:ivan-simo",
     "generatedAt": "2026-12-03",
-    "source": "IvanSimoCvEng2.pdf + cv-form.md + portfolio ThyGolem",
-    "tone": "técnico · artístico (Radio Micelio)",
-    "note": "Fuente editable: cv-form.md. Datos de contacto del PDF; la web pública muestra email y GitHub, no el teléfono."
+    "source": "IvanSimoCvEng2.pdf + actividad ICCMU + cv-form.md + audit código jazz21/CHORDIA",
+    "tone": "científico · técnico · artístico (Radio Micelio)",
+    "note": "Fuente editable: cv-form.md. jazz21 = capa sobre music21 (no fork). Teléfono no se publica en la web."
   },
   "person": {
     "name": "Iván Simó",
     "brands": ["ThyGolem", "Sísmico", "Alter Sim"],
-    "headline": "IoT & Big Data · Backend developer",
-    "tagline": "Diseñar, desarrollar y compartir tecnologías que rehagan el mundo de forma fiable y respetuosa.",
-    "summary": "Backend e IoT con Python, datos distribuidos y Unity. Experiencia en industria 4.0, gobierno de datos y producto propio (Alter Sim). Formación en Automoción, Automatización y Robótica, Big Data y sistemas interactivos. También compositor; línea artístico-técnica en Radio Micelio.",
+    "headline": "Backend científico · ontologías · IoT & Big Data",
+    "tagline": "De textos e imagen a conocimiento validado — y del conocimiento a la escena.",
+    "summary": "Desarrollo Django en ICCMU: ontologías, validación backend (texto→agentes→facetaciones), OCR y ops Linux/Docker/NAS. Stack musical CHORDIA/MCI/jazz21 para enseñanza y análisis armónico. Industria 4.0, Alter Sim y producción Radio Micelio.",
     "location": "Madrid, 28014",
     "email": "isimosanchez@gmail.com",
     "phone": "+34 634 72 64 91",
@@ -26,6 +26,16 @@
     ]
   },
   "experience": [
+    {
+      "id": "exp:iccmu",
+      "role": "Desarrollo de software científico (Django / ontologías / datos)",
+      "organization": "ICCMU · UCM",
+      "period": "2024 – actualidad",
+      "summary": "Django para ontologías de conocimiento en entorno científico. Flujos de validación en backend: textos crudos → clasificación por agentes → aplicaciones como facetaciones de esa información. Modelo extractor de entidades y automatización hacia bases de datos. Arquitectura Linux, Docker, respaldos NAS/Drive. OCR avanzado. Stack musical ligado (CHORDIA, MCI, jazz21) para análisis y enseñanza práctica.",
+      "technologies": ["Django", "PostgreSQL", "Ontologías", "OCR", "Docker", "Linux", "Python"],
+      "projects": ["ICCMU CORE", "Leximus", "CHORDIA", "MCI", "AIRAM"],
+      "results": "Pipelines texto→agentes→BD; UIs facetadas sobre conocimiento validado; ops reproducibles; OCR documental/musical."
+    },
     {
       "id": "exp:alter-sim",
       "role": "Fullstack & data governance (proyecto propio)",
@@ -143,13 +153,14 @@
   ],
   "skills": {
     "hard": [
-      "Python (FastAPI, pandas, OpenCV)",
+      "Python, Django, FastAPI, pandas, OpenCV",
+      "Ontologías / JSON-LD, validación backend, ETL",
+      "OCR / OMR, visión artificial (YOLO, pose)",
       "Unity & C#",
       "MongoDB, Redis, Cassandra, PostgreSQL",
-      "ETL, HDFS, Apache, Zeppelin",
-      "Django, Qt",
       "MQTT, Kafka",
-      "Linux, Docker, VirtualBox",
+      "Linux, Docker, NAS/Drive backup",
+      "music21, jazz21, MIDI",
       "AWS, Azure, DigitalOcean"
     ],
     "tools": [
@@ -183,6 +194,12 @@
   },
   "professionalAxes": [
     {
+      "id": "axis:scientific",
+      "label": "Software científico e ontologías",
+      "from": ["exp:iccmu"],
+      "shows": "Django, validación backend, agentes, facetaciones, OCR, Docker/NAS."
+    },
+    {
       "id": "axis:industrial",
       "label": "Automatización e industria",
       "from": ["edu:automocion", "edu:ari", "exp:3r"],
@@ -191,8 +208,14 @@
     {
       "id": "axis:data",
       "label": "Datos e inteligencia aplicada",
-      "from": ["edu:bigdata", "exp:alter-sim"],
-      "shows": "ETL, gobierno de datos, stacks distribuidos."
+      "from": ["edu:bigdata", "exp:alter-sim", "exp:iccmu"],
+      "shows": "ETL, extractores, gobierno de datos, stacks distribuidos."
+    },
+    {
+      "id": "axis:music",
+      "label": "Computación musical",
+      "from": ["exp:iccmu"],
+      "shows": "CHORDIA, MCI, jazz21: ritmo→armonía modal, grados, lead-sheet."
     },
     {
       "id": "axis:interactive",
@@ -204,7 +227,7 @@
       "id": "axis:transmedia",
       "label": "Cultura transmedia",
       "from": ["line:radio-micelio"],
-      "shows": "Composición, narrativa, publicación y labs."
+      "shows": "Editor vídeo/pose, composición, publicación y labs."
     }
   ],
   "cvPresentation": {

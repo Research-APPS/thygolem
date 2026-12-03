@@ -127,7 +127,7 @@
       "id": "proj:chordia",
       "type": "Project",
       "label": "CHORDIA",
-      "does": "Analiza y compone armonía simbólica; integra labs de ritmo, fraseo y pipeline OCR/OMR.",
+      "does": "Entorno de enseñanza y análisis musical: figuras rítmicas → armonía modal, detección de grados, APIs compose, labs Pulse/Phrase, OCR/OMR de solfeo y editor solfeo+TAB (ScoreLab). Depende de jazz21 como capa de cifrado/lead-sheet.",
       "inputs": [
         "MusicXML",
         "MIDI",
@@ -169,7 +169,7 @@
       "id": "proj:jazz21",
       "type": "Project",
       "label": "jazz21",
-      "does": "Proporciona una librería reutilizable de notación jazz/lead-sheet sobre music21.",
+      "does": "Capa reutilizable sobre music21 (no es un fork): cifrado jazz/lead-sheet, MIDI bytes, guitarra CAGED y Lydian. Es el compose_engine efectivo de CHORDIA.",
       "inputs": [
         "símbolos de acordes",
         "progresiones"
@@ -204,7 +204,7 @@
       "id": "proj:mci",
       "type": "Project",
       "label": "MCI",
-      "does": "Captura interpretación MIDI en vivo y la entrena contra las APIs de composición de CHORDIA.",
+      "does": "Cliente MIDI en vivo para ensayar conceptos musicales prácticos contra las APIs compose de CHORDIA (ritmo → armonía).",
       "inputs": [
         "teclado MIDI",
         "API CHORDIA"
@@ -274,7 +274,7 @@
       "id": "proj:iccmu_core",
       "type": "Project",
       "label": "ICCMU CORE",
-      "does": "Aloja en un multi-dominio las webs científicas ICCMU (Fondos, Madmusic, Leximus corpus, research).",
+      "does": "Plataforma Django científica ICCMU: ontologías, validación backend de textos por agentes, UIs como facetaciones, extractores a BD, OCR y publicación FAIR multi-host.",
       "inputs": [
         "XLSX",
         "corpus",
@@ -388,14 +388,16 @@
       "id": "proj:comic_stage",
       "type": "Project",
       "label": "comic-stage",
-      "does": "Estudia localmente cómics narrados, zonas visuales y aventuras; exporta al sitio público.",
+      "does": "Estudio RM: editor de vídeo/escena, extracción de pose corporal, GT de zonas e imágenes para modelos de simbología/solfeo; exporta al sitio público.",
       "inputs": [
+        "vídeo",
         "imágenes",
         "guiones",
         "recursos AV"
       ],
       "outputs": [
-        "aventuras",
+        "escenas editadas",
+        "tracks de pose",
         "zonas GT",
         "export WEB"
       ],

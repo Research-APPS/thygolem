@@ -69,8 +69,9 @@
   },
   "entityIntros": {
     "proj:airam": "AIRAM no es un chatbot. Es un motor que estructura texto y grafos, y explica con reglas qué está ocurriendo.",
+    "proj:iccmu_core": "ICCMU CORE articula validación backend, agentes y facetaciones sobre ontologías científicas, no solo pantallas interactivas.",
     "proj:chordia": "CHORDIA concentra el análisis y la composición armónica, y además arrastra el laboratorio OCR/OMR.",
-    "proj:jazz21": "jazz21 es la librería pública de notación jazz que otras apps pueden reutilizar sin reinventar el cifrado.",
+    "proj:jazz21": "jazz21 no sustituye music21: es una capa encima para jazz/lead-sheet. En CHORDIA, compose_engine reexporta jazz21.notation.compose_engine.",
     "proj:mci": "MCI cierra el círculo interpretación → simbólico → análisis al conectar un teclado MIDI con CHORDIA.",
     "proj:leximus_app": "LEXIMUS_APP organiza el trabajo lexicográfico colaborativo y produce taxonomías y ontologías reutilizables.",
     "proj:iccmu_core": "ICCMU CORE es la plataforma institucional multi-dominio; conviene atribuirla a ICCMU/UCM, no como marca personal.",
