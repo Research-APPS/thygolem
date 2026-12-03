@@ -171,7 +171,7 @@
       "kind": "process",
       "title": "comic-stage — estudio local",
       "subtitle": "Zonas, aventuras y export a WEB",
-      "liveUrl": "https://www.radiomicelio.es",
+      "liveUrl": "https://research-apps.github.io/WEB/",
       "widget": "graph-steps",
       "inputs": ["Imagen / guion"],
       "outputs": ["Aventura tipada", "export Pages"],
@@ -188,12 +188,12 @@
       "kind": "external",
       "title": "Radio Micelio WEB",
       "subtitle": "Superficie pública del universo transmedia",
-      "liveUrl": "https://www.radiomicelio.es",
+      "liveUrl": "https://research-apps.github.io/WEB/",
       "widget": "external-frame",
       "inputs": ["JSON de contenido", "exports comic-stage"],
       "outputs": ["Site", "ontología", "labs"],
       "axes": ["Cultura transmedia"],
-      "blurb": "Sitio vivo con ontología, cómics y laboratorios. Autoría pública: Sísmico."
+      "blurb": "URL accesible desde campus UCM: research-apps.github.io/WEB/. El dominio radiomicelio.es sigue válido fuera de la UCM, pero allí el filtro DNS del campus lo bloquea."
     },
     "proj:core_radiomicelio": {
       "slug": "core-rm",

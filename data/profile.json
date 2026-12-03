@@ -114,7 +114,9 @@
       "thygolem:RM",
       "thygolem:MIDI"
     ],
-    "demoUrl": "https://www.radiomicelio.es"
+    "demoUrl": "https://research-apps.github.io/WEB/",
+    "demoUrlCustom": "https://www.radiomicelio.es",
+    "demoNote": "Usar github.io desde redes que bloqueen radiomicelio.es (p. ej. UCM)."
   },
   "professionalAxes": [
     {

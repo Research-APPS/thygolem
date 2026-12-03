@@ -418,8 +418,8 @@
         "Radio Micelio"
       ],
       "status": "very_active",
-      "demoUrl": "./demo.html?id=proj:comic_stage",
-      "liveDemoUrl": "https://www.radiomicelio.es"
+      "demoUrl": "https://research-apps.github.io/WEB/",
+      "liveDemoUrl": "https://research-apps.github.io/WEB/"
     },
     {
       "id": "proj:rm_web",
@@ -454,8 +454,8 @@
         "Radio Micelio"
       ],
       "status": "production_static",
-      "demoUrl": "https://www.radiomicelio.es",
-      "liveDemoUrl": "https://www.radiomicelio.es"
+      "demoUrl": "https://research-apps.github.io/WEB/",
+      "liveDemoUrl": "https://research-apps.github.io/WEB/"
     },
     {
       "id": "proj:core_radiomicelio",

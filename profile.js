@@ -47,7 +47,8 @@ async function initProfile() {
       <p class="cv-role">${line.role}</p>
       <p>${line.summary}</p>
       <ul class="cv-focus">${comps}</ul>
-      ${line.demoUrl ? `<a class="btn ghost" href="${line.demoUrl}" target="_blank" rel="noopener noreferrer">radiomicelio.es</a>` : ""}
+      ${line.demoUrl ? `<a class="btn ghost" href="${line.demoUrl}" target="_blank" rel="noopener noreferrer">Abrir Radio Micelio (campus)</a>` : ""}
+      ${line.demoUrlCustom ? `<a class="btn ghost" href="${line.demoUrlCustom}" target="_blank" rel="noopener noreferrer">radiomicelio.es</a>` : ""}
     `;
   }
 
