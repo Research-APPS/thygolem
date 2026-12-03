@@ -1,7 +1,6 @@
 import {
   loadAiramData,
   mountAiramGuide,
-  inventoryBlurb,
   labelOf,
   findWorkflow,
   findStep,
@@ -14,7 +13,6 @@ const els = {
   status: document.getElementById("workflow-status"),
   airamRoot: document.getElementById("airam-guide"),
   inventory: document.getElementById("inventory-grid"),
-  inventoryDetail: document.getElementById("inventory-detail"),
 };
 
 const state = {
@@ -130,6 +128,10 @@ function renderStage(wf) {
     </div>`;
 }
 
+function demoHref(id) {
+  return `./demo.html?id=${encodeURIComponent(id)}`;
+}
+
 function renderInventory() {
   if (!els.inventory) return;
   const projects = state.ontology.entities || [];
@@ -137,28 +139,17 @@ function renderInventory() {
     .map((p) => {
       const inst = (p.institution || []).join(" · ");
       return `
-        <button type="button" class="atlas-card" data-inventory="${p.id}">
-          <span class="atlas-card-kicker">proyecto</span>
+        <a class="atlas-card atlas-card-link" href="${demoHref(p.id)}">
+          <span class="atlas-card-kicker">demo</span>
           <strong>${p.label}</strong>
           <span class="atlas-card-copy">${p.does}</span>
-          <span class="meta">${inst ? `<span class="tag">${inst}</span>` : ""}</span>
-        </button>`;
+          <span class="meta">
+            ${inst ? `<span class="tag">${inst}</span>` : ""}
+            <span class="tag">Abrir demo</span>
+          </span>
+        </a>`;
     })
     .join("");
-}
-
-function showInventoryDetail(id) {
-  const blurb = inventoryBlurb(state.ontology, id);
-  if (!blurb || !els.inventoryDetail) return;
-  const inst = (blurb.meta.institution || []).join(", ");
-  els.inventoryDetail.hidden = false;
-  els.inventoryDetail.innerHTML = `
-    <p class="airam-kicker">${blurb.type}</p>
-    <h3>${blurb.title}</h3>
-    <p>${blurb.summary}</p>
-    ${inst ? `<p><strong>Atribución:</strong> ${inst}</p>` : ""}
-    <p class="wf-why">Ficha de inventario (metadatos). La guía AIRAM explica el rol en procesos, sin repetir este texto.</p>
-    <button type="button" class="btn ghost" data-focus="${id}">Ver rol en procesos</button>`;
 }
 
 function setWorkflow(workflowId) {
@@ -228,10 +219,6 @@ async function initAtlas() {
     if (focusBtn) {
       state.guide.setFocus(focusBtn.dataset.focus);
       return;
-    }
-    const invBtn = event.target.closest("[data-inventory]");
-    if (invBtn) {
-      showInventoryDetail(invBtn.dataset.inventory);
     }
   });
 }

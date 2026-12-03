@@ -120,7 +120,8 @@
         "LexiMus",
         "ICCMU"
       ],
-      "status": "library_functional"
+      "status": "library_functional",
+      "demoUrl": "./demo.html?id=proj:airam"
     },
     {
       "id": "proj:chordia",
@@ -161,7 +162,8 @@
         "MUSIF",
         "LexiMus"
       ],
-      "status": "research_functional"
+      "status": "research_functional",
+      "demoUrl": "./demo.html?id=proj:chordia"
     },
     {
       "id": "proj:jazz21",
@@ -195,7 +197,8 @@
         "Research-APPS"
       ],
       "status": "public_ok",
-      "demoUrl": "https://research-apps.github.io/jazz21"
+      "demoUrl": "https://research-apps.github.io/jazz21",
+      "liveDemoUrl": "https://research-apps.github.io/jazz21"
     },
     {
       "id": "proj:mci",
@@ -227,7 +230,8 @@
       "institution": [
         "Research-APPS"
       ],
-      "status": "functional_lab"
+      "status": "functional_lab",
+      "demoUrl": "./demo.html?id=proj:mci"
     },
     {
       "id": "proj:leximus_app",
@@ -263,7 +267,8 @@
         "LexiMus",
         "UCM"
       ],
-      "status": "mature_mvp"
+      "status": "mature_mvp",
+      "demoUrl": "./demo.html?id=proj:leximus_app"
     },
     {
       "id": "proj:iccmu_core",
@@ -299,7 +304,8 @@
         "ICCMU",
         "UCM"
       ],
-      "status": "institutional"
+      "status": "institutional",
+      "demoUrl": "./demo.html?id=proj:iccmu_core"
     },
     {
       "id": "proj:comedia_product",
@@ -339,7 +345,9 @@
         "editor Django",
         "Pages+Supabase",
         "ontology wiki"
-      ]
+      ],
+      "demoUrl": "./demo.html?id=proj:comedia_product",
+      "liveDemoUrl": "https://research-apps.github.io/COMEDIA_CORTESANA_PAGES/"
     },
     {
       "id": "proj:teatrero_core",
@@ -373,7 +381,8 @@
         "Teatrero",
         "CARTEMAD"
       ],
-      "status": "prototype"
+      "status": "prototype",
+      "demoUrl": "./demo.html?id=proj:teatrero_core"
     },
     {
       "id": "proj:comic_stage",
@@ -408,7 +417,9 @@
       "institution": [
         "Radio Micelio"
       ],
-      "status": "very_active"
+      "status": "very_active",
+      "demoUrl": "./demo.html?id=proj:comic_stage",
+      "liveDemoUrl": "https://www.radiomicelio.es"
     },
     {
       "id": "proj:rm_web",
@@ -443,7 +454,8 @@
         "Radio Micelio"
       ],
       "status": "production_static",
-      "demoUrl": "https://www.radiomicelio.es"
+      "demoUrl": "https://www.radiomicelio.es",
+      "liveDemoUrl": "https://www.radiomicelio.es"
     },
     {
       "id": "proj:core_radiomicelio",
@@ -477,7 +489,8 @@
         "Radio Micelio",
         "ICCMU"
       ],
-      "status": "prototype"
+      "status": "prototype",
+      "demoUrl": "./demo.html?id=proj:core_radiomicelio"
     },
     {
       "id": "proj:full_story",
@@ -509,7 +522,8 @@
       "institution": [
         "Radio Micelio"
       ],
-      "status": "early_prototype"
+      "status": "early_prototype",
+      "demoUrl": "./demo.html?id=proj:full_story"
     },
     {
       "id": "proj:suit_fx",
@@ -539,7 +553,8 @@
       "institution": [
         "Radio Micelio"
       ],
-      "status": "lab"
+      "status": "lab",
+      "demoUrl": "./demo.html?id=proj:suit_fx"
     }
   ],
   "modules": [

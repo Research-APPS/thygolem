@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "note": "Demos estáticas para Pages. external = sitio vivo; lab = interacción local; process = recorrido explicativo."
+  },
+  "demos": {
+    "proj:airam": {
+      "slug": "airam",
+      "kind": "lab",
+      "title": "AIRAM — parseo semántico",
+      "subtitle": "Sin LLM: patrones → estructura → verbalización",
+      "liveUrl": null,
+      "widget": "airam-parse",
+      "inputs": ["Definición en castellano"],
+      "outputs": ["archilexema", "pattern_type", "features", "frase verbalizada"],
+      "axes": ["Datos e inteligencia aplicada", "Cultura transmedia"],
+      "fixtureExamples": [
+        {
+          "text": "Instrumentista que toca la bandola.",
+          "result": {
+            "archilexema": "Instrumentista",
+            "pattern_type": "ARCHILEXEMA_QUE_VERBO",
+            "main_verb": "tocar",
+            "semantic_features": { "accion": "tocar", "objeto": "bandola" }
+          },
+          "verbalization": "Se trata de un instrumentista cuya acción principal es tocar la bandola."
+        },
+        {
+          "text": "Intervalo que comprende dos grados de la escala diatónica.",
+          "result": {
+            "archilexema": "Intervalo",
+            "pattern_type": "ARCHILEXEMA_QUE_VERBO",
+            "main_verb": "comprender",
+            "semantic_features": { "medida": "dos grados", "dominio": "escala diatónica" }
+          },
+          "verbalization": "Se describe un intervalo que comprende dos grados de la escala diatónica."
+        },
+        {
+          "text": "Instrumento musical de viento madera con bisel.",
+          "result": {
+            "archilexema": "Instrumento musical",
+            "pattern_type": "ARCHILEXEMA_DE_SUSTANTIVO",
+            "semantic_features": { "familia": "viento madera", "rasgo": "bisel" }
+          },
+          "verbalization": "Es un instrumento musical de viento madera caracterizado por el bisel."
+        }
+      ]
+    },
+    "proj:chordia": {
+      "slug": "chordia",
+      "kind": "lab",
+      "title": "CHORDIA — laboratorio armónico",
+      "subtitle": "De cifrado a funciones y siguiente paso compositivo",
+      "liveUrl": null,
+      "widget": "chord-lab",
+      "inputs": ["Progresión simbólica"],
+      "outputs": ["Grados", "función", "sugerencia compose"],
+      "axes": ["Datos e inteligencia aplicada", "Cultura transmedia"],
+      "progressions": [
+        {
+          "label": "ii–V–I en C",
+          "chords": ["Dm7", "G7", "Cmaj7"],
+          "analysis": ["ii7", "V7", "Imaj7"],
+          "note": "Cadencia jazz básica; jazz21 normaliza el cifrado antes del análisis."
+        },
+        {
+          "label": "Andaluz (por arriba)",
+          "chords": ["Am", "G", "F", "E"],
+          "analysis": ["i", "bVII", "bVI", "V"],
+          "note": "Ciclo modal/flamenco frecuente en corpus LexiMus–ChordIA."
+        },
+        {
+          "label": "Modal Dorian groove",
+          "chords": ["Dm7", "Em7", "Dm7", "G7"],
+          "analysis": ["i7", "ii7", "i7", "IV7"],
+          "note": "Puente con armonía modal de Radio Micelio / jazz21 Lydian-Dorian."
+        }
+      ]
+    },
+    "proj:jazz21": {
+      "slug": "jazz21",
+      "kind": "external",
+      "title": "jazz21 — librería pública",
+      "subtitle": "Lead-sheet, MIDI bytes y guías interactivas",
+      "liveUrl": "https://research-apps.github.io/jazz21",
+      "widget": "external-frame",
+      "inputs": ["Símbolos de acorde"],
+      "outputs": ["music21 / MIDI / diagramas"],
+      "axes": ["Cultura transmedia", "Experiencias interactivas"],
+      "blurb": "Demo viva ya desplegada. MIT · Research-APPS."
+    },
+    "proj:mci": {
+      "slug": "mci",
+      "kind": "lab",
+      "title": "MCI — MIDI → CHORDIA",
+      "subtitle": "Simulación de captura y contraste armónico",
+      "liveUrl": null,
+      "widget": "midi-sim",
+      "inputs": ["Notas MIDI"],
+      "outputs": ["Ventana tonal", "llamada compose"],
+      "axes": ["Automatización e industria", "Cultura transmedia"],
+      "keys": ["C", "D", "E", "F", "G", "A", "B"]
+    },
+    "proj:leximus_app": {
+      "slug": "leximus",
+      "kind": "lab",
+      "title": "LexiMus — explorador léxico",
+      "subtitle": "Muestra curada de voces musicales",
+      "liveUrl": null,
+      "widget": "lexicon-search",
+      "inputs": ["Consulta de lema"],
+      "outputs": ["Acepción", "taxonomía"],
+      "axes": ["Datos e inteligencia aplicada"],
+      "entries": [
+        {"lemma": "bandola", "sense": "Instrumento de cuerda pulsada.", "tax": "Instrumentos / Cuerda"},
+        {"lemma": "intervalo", "sense": "Distancia entre dos sonidos.", "tax": "Teoría / Altura"},
+        {"lemma": "falseta", "sense": "Variación melódica flamenca.", "tax": "Géneros / Flamenco"},
+        {"lemma": "modo", "sense": "Organización de alturas con final y carácter.", "tax": "Teoría / Modalidad"},
+        {"lemma": "compás", "sense": "Unidad métrica de organización temporal.", "tax": "Teoría / Ritmo"}
+      ]
+    },
+    "proj:iccmu_core": {
+      "slug": "iccmu-core",
+      "kind": "process",
+      "title": "ICCMU CORE — multi-dominio",
+      "subtitle": "Una plataforma, varias apps científicas",
+      "liveUrl": null,
+      "widget": "core-map",
+      "inputs": ["Host / path de proyecto"],
+      "outputs": ["App Fondos / Madmusic / Leximus / Research"],
+      "axes": ["Datos e inteligencia aplicada"],
+      "apps": ["Fondos FAIR", "Madmusic", "Leximus corpus", "Research", "Sonare", "CMS Wagtail"],
+      "attribution": "ICCMU · UCM"
+    },
+    "proj:comedia_product": {
+      "slug": "comedia",
+      "kind": "lab",
+      "title": "Comedia cortesana / DELIA",
+      "subtitle": "Filtro de catálogo + puente a wiki ontológica",
+      "liveUrl": "https://research-apps.github.io/COMEDIA_CORTESANA_PAGES/",
+      "widget": "comedia-filter",
+      "inputs": ["Autor / lugar / siglo"],
+      "outputs": ["Obras candidatas"],
+      "axes": ["Datos e inteligencia aplicada"],
+      "attribution": "ITEM",
+      "obras": [
+        {"titulo": "El limpio", "autor": "Anónimo", "lugar": "Madrid", "siglo": "XVII"},
+        {"titulo": "La purpura de la rosa", "autor": "Calderón", "lugar": "Madrid", "siglo": "XVII"},
+        {"titulo": "El golfo de las sirenas", "autor": "Calderón", "lugar": "Buen Retiro", "siglo": "XVII"},
+        {"titulo": "Fiesta de damas", "autor": "Varios", "lugar": "Palacio", "siglo": "XVII"}
+      ]
+    },
+    "proj:teatrero_core": {
+      "slug": "teatrero",
+      "kind": "process",
+      "title": "teatrero_core — mapas y constelaciones",
+      "subtitle": "De tablas curadas a grafo de agentes",
+      "liveUrl": null,
+      "widget": "graph-steps",
+      "inputs": ["Excel / Sheets"],
+      "outputs": ["Mapa", "constelación de relaciones"],
+      "axes": ["Datos e inteligencia aplicada"],
+      "steps": [
+        "Importar lugares, obras y personas",
+        "Curar campos protegidos",
+        "Materializar relaciones TipoRelacion",
+        "Publicar demo estática de mapa/grafo"
+      ]
+    },
+    "proj:comic_stage": {
+      "slug": "comic-stage",
+      "kind": "process",
+      "title": "comic-stage — estudio local",
+      "subtitle": "Zonas, aventuras y export a WEB",
+      "liveUrl": "https://www.radiomicelio.es",
+      "widget": "graph-steps",
+      "inputs": ["Imagen / guion"],
+      "outputs": ["Aventura tipada", "export Pages"],
+      "axes": ["Experiencias interactivas", "Cultura transmedia"],
+      "steps": [
+        "Definir zonas tipadas sobre facsímil",
+        "Montar timeline / narración",
+        "Validar aventura",
+        "Exportar a Radio Micelio WEB"
+      ]
+    },
+    "proj:rm_web": {
+      "slug": "radio-micelio",
+      "kind": "external",
+      "title": "Radio Micelio WEB",
+      "subtitle": "Superficie pública del universo transmedia",
+      "liveUrl": "https://www.radiomicelio.es",
+      "widget": "external-frame",
+      "inputs": ["JSON de contenido", "exports comic-stage"],
+      "outputs": ["Site", "ontología", "labs"],
+      "axes": ["Cultura transmedia"],
+      "blurb": "Sitio vivo con ontología, cómics y laboratorios. Autoría pública: Sísmico."
+    },
+    "proj:core_radiomicelio": {
+      "slug": "core-rm",
+      "kind": "process",
+      "title": "CORE Radio Micelio",
+      "subtitle": "Biblioteca semántica multi-DB",
+      "liveUrl": null,
+      "widget": "core-map",
+      "inputs": ["Sujetos / corpus"],
+      "outputs": ["Biblioteca estática", "/airam/"],
+      "axes": ["Cultura transmedia", "Datos e inteligencia aplicada"],
+      "apps": ["Biblioteca CMS", "Ontologizar", "Research", "AIRAM sessions", "Corpus", "Logs"],
+      "attribution": "Radio Micelio"
+    },
+    "proj:full_story": {
+      "slug": "full-story",
+      "kind": "lab",
+      "title": "FULL_STORY — sync de escena",
+      "subtitle": "Distancia de cámara ↔ tipo de plano",
+      "liveUrl": null,
+      "widget": "camera-sync",
+      "inputs": ["Distancia cámara–sujeto"],
+      "outputs": ["Tipo de plano"],
+      "axes": ["Cultura transmedia", "Experiencias interactivas"],
+      "shots": [
+        {"distance": 1.2, "label": "Primerísimo primer plano"},
+        {"distance": 2.5, "label": "Primer plano"},
+        {"distance": 4.5, "label": "Plano medio"},
+        {"distance": 8, "label": "Plano americano / tres cuartos"},
+        {"distance": 14, "label": "Plano general"}
+      ]
+    },
+    "proj:suit_fx": {
+      "slug": "suit-fx",
+      "kind": "lab",
+      "title": "suit-fx — máscara + efecto",
+      "subtitle": "Simulación visual del pipeline de traje",
+      "liveUrl": null,
+      "widget": "suit-fx",
+      "inputs": ["Frame + máscara HSV"],
+      "outputs": ["Efecto solo en traje"],
+      "axes": ["Experiencias interactivas", "Cultura transmedia"],
+      "effects": ["heat_distortion", "aura", "rgb_split", "radioactive_glitch"]
+    }
+  }
+}
