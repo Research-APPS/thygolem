@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ThyGolem — Research & Technology</title>
+  <meta name="description" content="Portfolio de Iván Simó: software de investigación, ingeniería de datos y tecnología aplicada." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top">ThyGolem</a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="hero-kicker">Research Software &amp; Applied Technology</p>
+      <h1 class="hero-brand">ThyGolem</h1>
+      <p class="hero-lead">From data to knowledge. Software, scientific computing, automation and knowledge representation.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#projects">Ver proyectos</a>
+        <a class="btn ghost" href="https://github.com/iccmu" rel="noopener noreferrer">Cuenta ICCMU</a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="grid-fade"></div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="section-head">
+        <h2>Proyectos ICCMU</h2>
+        <p>Inventario completo de repositorios. Los privados se muestran sin enlace al código.</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-wrap">
+          <span class="sr-only">Buscar</span>
+          <input type="search" id="search" placeholder="Buscar por nombre, tag o tecnología…" autocomplete="off" />
+        </label>
+        <div class="filters" id="filters" role="group" aria-label="Filtros por etiqueta"></div>
+        <p class="count" id="count" aria-live="polite"></p>
+      </div>
+
+      <div class="featured-block" id="featured-block">
+        <h3 class="subhead">Destacados</h3>
+        <div class="grid" id="featured-grid"></div>
+      </div>
+
+      <div class="all-block">
+        <h3 class="subhead">Todos</h3>
+        <div class="grid" id="project-grid"></div>
+      </div>
+
+      <p class="empty" id="empty" hidden>No hay proyectos con ese filtro.</p>
+    </section>
+
+    <section class="about" id="about">
+      <h2>Iván Simó</h2>
+      <p class="about-role">Research Software Developer · Data Engineering · Automation</p>
+      <p>Desarrollo tecnológico e ingeniería de datos para la investigación científica. Aplicaciones, procesamiento de datos, automatización e interoperabilidad de sistemas.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>ThyGolem</span>
+    <span>Portfolio generado desde el inventario de <code>iccmu</code></span>
+  </footer>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
