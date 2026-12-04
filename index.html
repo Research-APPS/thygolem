@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ThyGolem — Iván Simó</title>
-  <meta name="description" content="Portfolio de Iván Simó: FP oficial (Automoción, Automatización y Robótica, Big Data, Unity), Radio Micelio y software de investigación." />
+  <meta name="description" content="Iván Simó — Humanidades Digitales e IoT e Industria 4.0. Muestrario de diseños y funcionalidades (ThyGolem)." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -16,9 +16,14 @@
   <header class="site-header">
     <a class="brand" href="#top">ThyGolem</a>
     <nav class="nav" aria-label="Principal">
-      <a href="#constellation">Constelación</a>
+      <a href="#muestrario">Ámbitos</a>
       <a href="#cv">CV</a>
+      <a href="#constellation">Constelación</a>
       <a href="#atlas">Workflows</a>
+      <a href="./leximus.html">LEXIMUS</a>
+      <a href="#labs">Labs</a>
+      <a href="./aportacion.html">Aportaciones</a>
+      <a href="./edit.html">Comentar</a>
       <a href="#repos">Repos</a>
     </nav>
   </header>
@@ -26,12 +31,12 @@
   <main id="top">
     <section class="hero hero-constellation" id="constellation">
       <div class="hero-copy">
-        <p class="hero-kicker">Curriculum interactivo · Mapa de nodos</p>
+        <p class="hero-kicker">Curriculum interactivo · dos ámbitos de aplicación</p>
         <h1 class="hero-brand">ThyGolem</h1>
-        <p class="hero-lead">Iván Simó — trayectoria FP, datos y escena. Explora los proyectos como una constelación: cada nodo es una pieza del mismo ciclo de información.</p>
+        <p class="hero-lead">Iván Simó — <strong>Humanidades Digitales</strong> e <strong>IoT e Industria 4.0</strong>. Un muestrario de diseños y funcionalidades por etapa; AIRAM explica lo que tocas.</p>
         <div class="hero-cta">
-          <a class="btn primary" href="#cv">Ver formación</a>
-          <a class="btn ghost" href="#atlas">Workflows</a>
+          <a class="btn primary" href="#muestrario">Ver ámbitos</a>
+          <a class="btn ghost" href="./leximus.html">Caso LEXIMUS</a>
         </div>
       </div>
 
@@ -46,6 +51,39 @@
         </div>
       </div>
     </section>
+
+    <section class="showcase" id="muestrario">
+      <div class="section-head">
+        <h2>Ámbitos</h2>
+        <p>Humanidades Digitales en tres ramas: ICCMU · ITEM (Raposo, Vélez/TCE, Huerta) · Radio Micelio (personal). IoT aparte. Hover → AIRAM.</p>
+      </div>
+      <div id="showcase-fold" class="showcase-fold" hidden>
+        <div class="showcase-fold-bar">
+          <p id="showcase-fold-label" class="showcase-fold-label"></p>
+          <button type="button" id="showcase-fold-clear" class="btn ghost">Ver todo</button>
+        </div>
+        <div id="showcase-fold-tiles" class="showcase-tiles showcase-fold-tiles"></div>
+      </div>
+      <div class="showcase-layout">
+        <div id="showcase-domains" class="showcase-domains"></div>
+        <nav id="showcase-timeline" class="showcase-timeline" aria-label="Línea temporal por años"></nav>
+      </div>
+    </section>
+
+    <aside id="xpl" class="portal" hidden aria-label="AIRAM · explorador del muestrario">
+      <div class="xtop">
+        <b>🧭 AIRAM</b>
+        <span class="spacer"></span>
+        <span class="xpista" id="xpista">toca una muestra del muestrario</span>
+        <button class="ghost" id="xclose" type="button" title="Cerrar">✕</button>
+      </div>
+      <form id="xf"><input id="xq" type="search" placeholder="Busca un término, una etapa, un stack…" autocomplete="off" /></form>
+      <div id="xnav" class="small"></div>
+      <div id="xbody">
+        <p class="small">Lo que tocas es lo que investigas. Elige un ámbito o una muestra: aquí se despliega su árbol de funciones, el stack y los enlaces a demos.</p>
+      </div>
+    </aside>
+    <button type="button" id="xbtn" class="xpl-abre" title="Abrir el explorador AIRAM">🧭 AIRAM</button>
 
     <section class="cv" id="cv">
       <div class="section-head">
@@ -65,6 +103,17 @@
 
       <h3 class="subhead">Línea artístico-técnica</h3>
       <div class="cv-micelio" id="cv-micelio"></div>
+
+      <h3 class="subhead" id="labs">Labs vivos</h3>
+      <p class="cv-norm">Mínimos funcionales en Pages: autorado YAML→nodos (Leximus/CORE) y lead-sheet→grados (jazz21/CHORDIA).</p>
+      <div class="cv-labs">
+        <div id="lab-yaml" class="demo-card authoring-card"></div>
+        <div id="lab-chords" class="demo-card authoring-card"></div>
+      </div>
+      <p class="cv-norm" style="margin-top:1rem">
+        Para convertir desarrollos en piezas científicas documentadas:
+        <a class="btn ghost" href="./aportacion.html">Ficha de aportación (IMRaD + CNEAI + CRediT)</a>
+      </p>
     </section>
 
     <section class="atlas" id="atlas">
@@ -129,9 +178,11 @@
     <span>CV · Radio Micelio · workflows AIRAM</span>
   </footer>
 
+  <script src="showcase.js" type="module"></script>
   <script src="profile.js" type="module"></script>
   <script src="constellation.js" type="module"></script>
   <script src="app.js" type="module"></script>
   <script src="atlas.js" type="module"></script>
+  <script src="labs.js" type="module"></script>
 </body>
 </html>

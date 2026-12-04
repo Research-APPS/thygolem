@@ -49,10 +49,19 @@ async function initProfile() {
   if (!els.formation) return;
   const profile = await fetch("./data/profile.json").then((r) => r.json());
 
-  els.formation.innerHTML = (profile.formation || []).map(formationCard).join("");
+  const formationNewestFirst = [...(profile.formation || [])].sort((a, b) => {
+    const ya = Number(String(a.years || "").match(/20\d{2}/g)?.slice(-1)?.[0] || 0);
+    const yb = Number(String(b.years || "").match(/20\d{2}/g)?.slice(-1)?.[0] || 0);
+    return yb - ya;
+  });
+  els.formation.innerHTML = formationNewestFirst.map(formationCard).join("");
 
   if (els.experience) {
-    const jobs = profile.experience || [];
+    const jobs = [...(profile.experience || [])].sort((a, b) => {
+      const ya = Number(String(a.period || "").match(/20\d{2}/g)?.slice(-1)?.[0] || 0);
+      const yb = Number(String(b.period || "").match(/20\d{2}/g)?.slice(-1)?.[0] || 0);
+      return yb - ya;
+    });
     if (!jobs.length) {
       els.experience.innerHTML = `<p class="cv-empty">Aún sin fichas de experiencia. Rellena <code>cv-form.md</code> y lo cargamos aquí.</p>`;
     } else {

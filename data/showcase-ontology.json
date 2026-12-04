@@ -1,0 +1,848 @@
+{
+  "meta": {
+    "id": "onto:showcase-thygolem",
+    "updated": "2026-03-04",
+    "note": "Ontología ligera del muestrario: entidades + propiedades + hechos. AIRAM verbaliza relaciones; la página solo ancla muestras. No inventar métricas.",
+    "philosophy": "phil:information-cycle"
+  },
+  "types": {
+    "Protocol": "Protocolo de comunicación o intercambio",
+    "Technology": "Tecnología / stack / herramienta",
+    "Sample": "Muestra clicable del portfolio",
+    "Stage": "Etapa temporal del muestrario",
+    "Organization": "Contexto institucional u org.",
+    "Domain": "Ámbito de aplicación",
+    "Concept": "Concepto puente (familia, patrón)"
+  },
+  "properties": [
+    {
+      "id": "uses",
+      "label": "usa",
+      "inverse": "usedBy",
+      "domain": [
+        "Sample",
+        "Stage"
+      ],
+      "range": [
+        "Protocol",
+        "Technology",
+        "Concept"
+      ]
+    },
+    {
+      "id": "usedBy",
+      "label": "usado en",
+      "inverse": "uses"
+    },
+    {
+      "id": "partOf",
+      "label": "parte de",
+      "inverse": "hasPart",
+      "domain": [
+        "Sample",
+        "Stage",
+        "Technology"
+      ],
+      "range": [
+        "Stage",
+        "Domain",
+        "Organization",
+        "Concept"
+      ]
+    },
+    {
+      "id": "hasPart",
+      "label": "incluye",
+      "inverse": "partOf"
+    },
+    {
+      "id": "sameFamily",
+      "label": "misma familia",
+      "symmetric": true,
+      "domain": [
+        "Protocol",
+        "Technology",
+        "Concept"
+      ],
+      "range": [
+        "Protocol",
+        "Technology",
+        "Concept"
+      ]
+    },
+    {
+      "id": "evolvesTo",
+      "label": "evoluciona hacia",
+      "inverse": "evolvesFrom",
+      "domain": [
+        "Protocol",
+        "Technology",
+        "Sample"
+      ],
+      "range": [
+        "Protocol",
+        "Technology",
+        "Sample"
+      ]
+    },
+    {
+      "id": "evolvesFrom",
+      "label": "evoluciona desde",
+      "inverse": "evolvesTo"
+    },
+    {
+      "id": "relatedTo",
+      "label": "relacionado con",
+      "symmetric": true
+    },
+    {
+      "id": "shownAs",
+      "label": "se ancla en página como",
+      "domain": [
+        "Sample"
+      ],
+      "range": [
+        "Sample"
+      ],
+      "note": "id de muestra = ancla DOM"
+    },
+    {
+      "id": "underOrg",
+      "label": "bajo organización",
+      "domain": [
+        "Stage",
+        "Sample"
+      ],
+      "range": [
+        "Organization"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "domain:hhdd",
+      "type": "Domain",
+      "label": "Humanidades Digitales",
+      "summary": "Ámbito actual del portfolio."
+    },
+    {
+      "id": "domain:iot",
+      "type": "Domain",
+      "label": "IoT e Industria 4.0",
+      "summary": "Ámbito industrial / edge."
+    },
+    {
+      "id": "org:iccmu",
+      "type": "Organization",
+      "label": "ICCMU",
+      "summary": "Contexto UCM · software científico."
+    },
+    {
+      "id": "org:item",
+      "type": "Organization",
+      "label": "ITEM",
+      "summary": "Contexto ITEM: Paco Raposo, Julio Vélez (TCE/teatrero), Javier Huerta, comedia/DELIA."
+    },
+    {
+      "id": "org:3r",
+      "type": "Organization",
+      "label": "3R Industria 4.0",
+      "summary": "Etapa IoT industrial 2018–2021."
+    },
+    {
+      "id": "concept:connectivity",
+      "type": "Concept",
+      "label": "Conectividad",
+      "summary": "Familia de protocolos y buses: BLE, MQTT, HTTP, industriales."
+    },
+    {
+      "id": "concept:data-pipeline",
+      "type": "Concept",
+      "label": "Pipeline de datos",
+      "summary": "Capturar → estructurar → relacionar → interpretar."
+    },
+    {
+      "id": "concept:knowledge-graph",
+      "type": "Concept",
+      "label": "Grafo / ontología",
+      "summary": "Entidades, relaciones y verbalización."
+    },
+    {
+      "id": "proto:ble",
+      "type": "Protocol",
+      "label": "BLE",
+      "summary": "Bluetooth Low Energy — telemetría cercana en prototipos IoT.",
+      "aliases": [
+        "Bluetooth LE",
+        "Bluetooth Low Energy"
+      ]
+    },
+    {
+      "id": "proto:mqtt",
+      "type": "Protocol",
+      "label": "MQTT",
+      "summary": "Mensajería pub/sub para edge / IoT / Unity.",
+      "aliases": [
+        "MQTT"
+      ]
+    },
+    {
+      "id": "proto:http",
+      "type": "Protocol",
+      "label": "HTTP",
+      "summary": "APIs web, Django/FastAPI, compose CHORDIA, Pages.",
+      "aliases": [
+        "HTTPS",
+        "REST"
+      ]
+    },
+    {
+      "id": "proto:industrial-bus",
+      "type": "Protocol",
+      "label": "Buses industriales",
+      "summary": "Comunicaciones de planta (base FP ARI → IoT)."
+    },
+    {
+      "id": "proto:jsonld",
+      "type": "Protocol",
+      "label": "JSON-LD",
+      "summary": "Intercambio semántico / FAIR."
+    },
+    {
+      "id": "tech:django",
+      "type": "Technology",
+      "label": "Django",
+      "summary": "Backend web científico y HHDD."
+    },
+    {
+      "id": "tech:unity",
+      "type": "Technology",
+      "label": "Unity",
+      "summary": "Cliente tiempo real / edge visual."
+    },
+    {
+      "id": "tech:music21",
+      "type": "Technology",
+      "label": "music21 / jazz21",
+      "summary": "Capa simbólica musical."
+    },
+    {
+      "id": "tech:mptt",
+      "type": "Technology",
+      "label": "MPTT / taxonomía",
+      "summary": "Árboles jerárquicos LexiMus."
+    },
+    {
+      "id": "tech:spacy",
+      "type": "Technology",
+      "label": "spaCy / reglas",
+      "summary": "Parseo AIRAM sin LLM como núcleo."
+    },
+    {
+      "id": "sample:iot-security",
+      "type": "Sample",
+      "label": "IoT seguridad de trabajadores",
+      "pageId": "sample:iot-security",
+      "summary": "Prototipo IoT en 3R."
+    },
+    {
+      "id": "sample:indoor-pos",
+      "type": "Sample",
+      "label": "Posicionamiento indoor",
+      "pageId": "sample:indoor-pos",
+      "summary": "Localización indoor / robótica."
+    },
+    {
+      "id": "sample:alter-twin",
+      "type": "Sample",
+      "label": "Digital twin / mapas",
+      "pageId": "sample:alter-twin",
+      "summary": "Alter Sim · edge y datos."
+    },
+    {
+      "id": "sample:fp-ari",
+      "type": "Sample",
+      "label": "Currículo ARI",
+      "pageId": "sample:fp-ari",
+      "summary": "Formación automatización."
+    },
+    {
+      "id": "sample:fp-auto",
+      "type": "Sample",
+      "label": "Currículo Automoción",
+      "pageId": "sample:fp-auto",
+      "summary": "Base electromecánica."
+    },
+    {
+      "id": "sample:leximus-dict",
+      "type": "Sample",
+      "label": "Diccionario LexiMus",
+      "pageId": "sample:leximus-dict",
+      "summary": "App léxica colaborativa."
+    },
+    {
+      "id": "sample:leximus-tax",
+      "type": "Sample",
+      "label": "Taxonomía MPTT + DLE",
+      "pageId": "sample:leximus-tax",
+      "summary": "Pipeline taxonómico."
+    },
+    {
+      "id": "sample:airam-parse",
+      "type": "Sample",
+      "label": "AIRAM parseo",
+      "pageId": "sample:airam-parse",
+      "summary": "Verbalización por reglas."
+    },
+    {
+      "id": "sample:fondos",
+      "type": "Sample",
+      "label": "Fondos FAIR",
+      "pageId": "sample:fondos",
+      "summary": "CORE / FAIR."
+    },
+    {
+      "id": "sample:jazz21",
+      "type": "Sample",
+      "label": "jazz21",
+      "pageId": "sample:jazz21",
+      "summary": "Librería lead-sheet."
+    },
+    {
+      "id": "sample:chordia-mci",
+      "type": "Sample",
+      "label": "CHORDIA + MCI",
+      "pageId": "sample:chordia-mci",
+      "summary": "API compose + MIDI live."
+    },
+    {
+      "id": "sample:comedia",
+      "type": "Sample",
+      "label": "Comedia cortesana",
+      "pageId": "sample:comedia",
+      "summary": "ITEM · catálogo + Pages."
+    },
+    {
+      "id": "sample:rm",
+      "type": "Sample",
+      "label": "Radio Micelio",
+      "pageId": "sample:rm",
+      "summary": "Línea personal Radio Micelio (sandbox), no ITEM."
+    },
+    {
+      "id": "sample:fp-bigdata",
+      "type": "Sample",
+      "label": "Currículo IA y Big Data",
+      "pageId": "sample:fp-bigdata",
+      "summary": "Especialización 2022."
+    },
+    {
+      "id": "sample:fp-unity",
+      "type": "Sample",
+      "label": "Currículo Videojuegos y RV",
+      "pageId": "sample:fp-unity",
+      "summary": "Unity / VR."
+    },
+    {
+      "id": "org:radio-micelio",
+      "type": "Organization",
+      "label": "Radio Micelio",
+      "summary": "Proyecto personal de Iván Simó / campo de pruebas. No es ITEM ni ICCMU."
+    },
+    {
+      "id": "sample:item-raposo",
+      "type": "Sample",
+      "label": "PACO_RAPOSO_OCR",
+      "pageId": "sample:item-raposo",
+      "summary": "OCR teatral ITEM (Raposo)."
+    },
+    {
+      "id": "sample:item-huerta",
+      "type": "Sample",
+      "label": "Maravillas",
+      "pageId": "sample:item-huerta",
+      "summary": "Proyecto Javier Huerta / ITEM."
+    },
+    {
+      "id": "sample:item-tce",
+      "type": "Sample",
+      "label": "TCE-XXI",
+      "pageId": "sample:item-tce",
+      "summary": "Teatro contemporáneo S.XXI (Vélez). Puede vivir dentro de teatrero_core."
+    },
+    {
+      "id": "sample:item-teatrero",
+      "type": "Sample",
+      "label": "teatrero_core",
+      "pageId": "sample:item-teatrero",
+      "summary": "Mapas/constelaciones teatrales ITEM / Vélez."
+    }
+  ],
+  "relations": [
+    {
+      "from": "proto:ble",
+      "prop": "sameFamily",
+      "to": "concept:connectivity"
+    },
+    {
+      "from": "proto:mqtt",
+      "prop": "sameFamily",
+      "to": "concept:connectivity"
+    },
+    {
+      "from": "proto:http",
+      "prop": "sameFamily",
+      "to": "concept:connectivity"
+    },
+    {
+      "from": "proto:industrial-bus",
+      "prop": "sameFamily",
+      "to": "concept:connectivity"
+    },
+    {
+      "from": "proto:ble",
+      "prop": "sameFamily",
+      "to": "proto:mqtt"
+    },
+    {
+      "from": "proto:mqtt",
+      "prop": "sameFamily",
+      "to": "proto:http"
+    },
+    {
+      "from": "proto:ble",
+      "prop": "relatedTo",
+      "to": "proto:http"
+    },
+    {
+      "from": "proto:ble",
+      "prop": "evolvesTo",
+      "to": "proto:mqtt"
+    },
+    {
+      "from": "proto:mqtt",
+      "prop": "evolvesTo",
+      "to": "proto:http"
+    },
+    {
+      "from": "proto:industrial-bus",
+      "prop": "evolvesTo",
+      "to": "proto:mqtt"
+    },
+    {
+      "from": "sample:iot-security",
+      "prop": "uses",
+      "to": "proto:ble"
+    },
+    {
+      "from": "sample:iot-security",
+      "prop": "uses",
+      "to": "concept:connectivity"
+    },
+    {
+      "from": "sample:iot-security",
+      "prop": "partOf",
+      "to": "domain:iot"
+    },
+    {
+      "from": "sample:iot-security",
+      "prop": "underOrg",
+      "to": "org:3r"
+    },
+    {
+      "from": "sample:indoor-pos",
+      "prop": "uses",
+      "to": "proto:ble"
+    },
+    {
+      "from": "sample:indoor-pos",
+      "prop": "uses",
+      "to": "concept:connectivity"
+    },
+    {
+      "from": "sample:indoor-pos",
+      "prop": "partOf",
+      "to": "domain:iot"
+    },
+    {
+      "from": "sample:indoor-pos",
+      "prop": "relatedTo",
+      "to": "sample:iot-security"
+    },
+    {
+      "from": "sample:alter-twin",
+      "prop": "uses",
+      "to": "proto:mqtt"
+    },
+    {
+      "from": "sample:alter-twin",
+      "prop": "uses",
+      "to": "proto:http"
+    },
+    {
+      "from": "sample:alter-twin",
+      "prop": "uses",
+      "to": "tech:unity"
+    },
+    {
+      "from": "sample:alter-twin",
+      "prop": "partOf",
+      "to": "domain:iot"
+    },
+    {
+      "from": "sample:alter-twin",
+      "prop": "relatedTo",
+      "to": "sample:fp-unity"
+    },
+    {
+      "from": "sample:fp-ari",
+      "prop": "uses",
+      "to": "proto:industrial-bus"
+    },
+    {
+      "from": "sample:fp-ari",
+      "prop": "evolvesTo",
+      "to": "sample:iot-security"
+    },
+    {
+      "from": "sample:fp-ari",
+      "prop": "partOf",
+      "to": "domain:iot"
+    },
+    {
+      "from": "sample:fp-auto",
+      "prop": "evolvesTo",
+      "to": "sample:fp-ari"
+    },
+    {
+      "from": "sample:fp-auto",
+      "prop": "partOf",
+      "to": "domain:iot"
+    },
+    {
+      "from": "sample:leximus-dict",
+      "prop": "uses",
+      "to": "proto:http"
+    },
+    {
+      "from": "sample:leximus-dict",
+      "prop": "uses",
+      "to": "tech:django"
+    },
+    {
+      "from": "sample:leximus-dict",
+      "prop": "uses",
+      "to": "proto:jsonld"
+    },
+    {
+      "from": "sample:leximus-dict",
+      "prop": "uses",
+      "to": "concept:data-pipeline"
+    },
+    {
+      "from": "sample:leximus-dict",
+      "prop": "partOf",
+      "to": "domain:hhdd"
+    },
+    {
+      "from": "sample:leximus-dict",
+      "prop": "underOrg",
+      "to": "org:iccmu"
+    },
+    {
+      "from": "sample:leximus-tax",
+      "prop": "uses",
+      "to": "tech:mptt"
+    },
+    {
+      "from": "sample:leximus-tax",
+      "prop": "uses",
+      "to": "concept:knowledge-graph"
+    },
+    {
+      "from": "sample:leximus-tax",
+      "prop": "uses",
+      "to": "concept:data-pipeline"
+    },
+    {
+      "from": "sample:leximus-tax",
+      "prop": "relatedTo",
+      "to": "sample:leximus-dict"
+    },
+    {
+      "from": "sample:leximus-tax",
+      "prop": "underOrg",
+      "to": "org:iccmu"
+    },
+    {
+      "from": "sample:airam-parse",
+      "prop": "uses",
+      "to": "tech:spacy"
+    },
+    {
+      "from": "sample:airam-parse",
+      "prop": "uses",
+      "to": "concept:knowledge-graph"
+    },
+    {
+      "from": "sample:airam-parse",
+      "prop": "uses",
+      "to": "proto:http"
+    },
+    {
+      "from": "sample:airam-parse",
+      "prop": "relatedTo",
+      "to": "sample:leximus-dict"
+    },
+    {
+      "from": "sample:airam-parse",
+      "prop": "underOrg",
+      "to": "org:iccmu"
+    },
+    {
+      "from": "sample:fondos",
+      "prop": "uses",
+      "to": "proto:http"
+    },
+    {
+      "from": "sample:fondos",
+      "prop": "uses",
+      "to": "proto:jsonld"
+    },
+    {
+      "from": "sample:fondos",
+      "prop": "uses",
+      "to": "tech:django"
+    },
+    {
+      "from": "sample:fondos",
+      "prop": "underOrg",
+      "to": "org:iccmu"
+    },
+    {
+      "from": "sample:jazz21",
+      "prop": "uses",
+      "to": "tech:music21"
+    },
+    {
+      "from": "sample:jazz21",
+      "prop": "relatedTo",
+      "to": "sample:chordia-mci"
+    },
+    {
+      "from": "sample:jazz21",
+      "prop": "underOrg",
+      "to": "org:iccmu"
+    },
+    {
+      "from": "sample:chordia-mci",
+      "prop": "uses",
+      "to": "proto:http"
+    },
+    {
+      "from": "sample:chordia-mci",
+      "prop": "uses",
+      "to": "tech:music21"
+    },
+    {
+      "from": "sample:chordia-mci",
+      "prop": "uses",
+      "to": "tech:django"
+    },
+    {
+      "from": "sample:chordia-mci",
+      "prop": "underOrg",
+      "to": "org:iccmu"
+    },
+    {
+      "from": "sample:comedia",
+      "prop": "uses",
+      "to": "proto:http"
+    },
+    {
+      "from": "sample:comedia",
+      "prop": "uses",
+      "to": "proto:jsonld"
+    },
+    {
+      "from": "sample:comedia",
+      "prop": "uses",
+      "to": "tech:django"
+    },
+    {
+      "from": "sample:comedia",
+      "prop": "underOrg",
+      "to": "org:item"
+    },
+    {
+      "from": "sample:comedia",
+      "prop": "partOf",
+      "to": "domain:hhdd"
+    },
+    {
+      "from": "sample:rm",
+      "prop": "uses",
+      "to": "proto:http"
+    },
+    {
+      "from": "sample:rm",
+      "prop": "relatedTo",
+      "to": "sample:comedia"
+    },
+    {
+      "from": "sample:rm",
+      "prop": "relatedTo",
+      "to": "sample:fp-unity"
+    },
+    {
+      "from": "sample:rm",
+      "prop": "partOf",
+      "to": "domain:hhdd"
+    },
+    {
+      "from": "sample:fp-bigdata",
+      "prop": "uses",
+      "to": "concept:data-pipeline"
+    },
+    {
+      "from": "sample:fp-bigdata",
+      "prop": "evolvesTo",
+      "to": "sample:leximus-tax"
+    },
+    {
+      "from": "sample:fp-bigdata",
+      "prop": "partOf",
+      "to": "domain:hhdd"
+    },
+    {
+      "from": "sample:fp-unity",
+      "prop": "uses",
+      "to": "tech:unity"
+    },
+    {
+      "from": "sample:fp-unity",
+      "prop": "uses",
+      "to": "proto:mqtt"
+    },
+    {
+      "from": "sample:fp-unity",
+      "prop": "evolvesTo",
+      "to": "sample:alter-twin"
+    },
+    {
+      "from": "sample:leximus-dict",
+      "prop": "relatedTo",
+      "to": "sample:comedia"
+    },
+    {
+      "from": "proto:jsonld",
+      "prop": "sameFamily",
+      "to": "concept:knowledge-graph"
+    },
+    {
+      "from": "proto:http",
+      "prop": "usedBy",
+      "to": "sample:chordia-mci"
+    },
+    {
+      "from": "proto:http",
+      "prop": "usedBy",
+      "to": "sample:leximus-dict"
+    },
+    {
+      "from": "proto:http",
+      "prop": "usedBy",
+      "to": "sample:airam-parse"
+    },
+    {
+      "from": "proto:http",
+      "prop": "usedBy",
+      "to": "sample:fondos"
+    },
+    {
+      "from": "proto:http",
+      "prop": "usedBy",
+      "to": "sample:comedia"
+    },
+    {
+      "from": "proto:ble",
+      "prop": "usedBy",
+      "to": "sample:iot-security"
+    },
+    {
+      "from": "proto:ble",
+      "prop": "usedBy",
+      "to": "sample:indoor-pos"
+    },
+    {
+      "from": "proto:mqtt",
+      "prop": "usedBy",
+      "to": "sample:alter-twin"
+    },
+    {
+      "from": "proto:mqtt",
+      "prop": "usedBy",
+      "to": "sample:fp-unity"
+    },
+    {
+      "from": "sample:rm",
+      "prop": "underOrg",
+      "to": "org:radio-micelio"
+    },
+    {
+      "from": "sample:item-raposo",
+      "prop": "underOrg",
+      "to": "org:item"
+    },
+    {
+      "from": "sample:item-raposo",
+      "prop": "partOf",
+      "to": "domain:hhdd"
+    },
+    {
+      "from": "sample:item-raposo",
+      "prop": "uses",
+      "to": "concept:data-pipeline"
+    },
+    {
+      "from": "sample:item-huerta",
+      "prop": "underOrg",
+      "to": "org:item"
+    },
+    {
+      "from": "sample:item-huerta",
+      "prop": "partOf",
+      "to": "domain:hhdd"
+    },
+    {
+      "from": "sample:item-tce",
+      "prop": "underOrg",
+      "to": "org:item"
+    },
+    {
+      "from": "sample:item-tce",
+      "prop": "relatedTo",
+      "to": "sample:item-teatrero"
+    },
+    {
+      "from": "sample:item-tce",
+      "prop": "partOf",
+      "to": "domain:hhdd"
+    },
+    {
+      "from": "sample:item-teatrero",
+      "prop": "underOrg",
+      "to": "org:item"
+    },
+    {
+      "from": "sample:item-teatrero",
+      "prop": "hasPart",
+      "to": "sample:item-tce"
+    },
+    {
+      "from": "sample:item-teatrero",
+      "prop": "partOf",
+      "to": "domain:hhdd"
+    }
+  ]
+}

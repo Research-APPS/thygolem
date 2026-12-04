@@ -6,8 +6,10 @@
     "proj:airam": {
       "slug": "airam",
       "kind": "lab",
+      "modality": "replay",
+      "modalityLabel": "Reproducción de resultados reales precalculados",
       "title": "AIRAM — parseo semántico",
-      "subtitle": "Sin LLM: patrones → estructura → verbalización",
+      "subtitle": "Sin LLM: patrones → estructura → verbalización (fixtures verificables; no sustituye el analizador embebido)",
       "liveUrl": null,
       "widget": "airam-parse",
       "inputs": ["Definición en castellano"],
@@ -48,45 +50,58 @@
     "proj:chordia": {
       "slug": "chordia",
       "kind": "lab",
+      "modality": "real",
+      "modalityLabel": "Ejecución real (subconjunto jazz21 en el navegador)",
       "title": "CHORDIA — laboratorio armónico",
-      "subtitle": "De cifrado a funciones y siguiente paso compositivo",
+      "subtitle": "Lead-sheet → grados y funciones (capa jazz21; compose completo sigue en Python)",
       "liveUrl": null,
       "widget": "chord-lab",
-      "inputs": ["Progresión simbólica"],
-      "outputs": ["Grados", "función", "sugerencia compose"],
+      "inputs": ["Lead-sheet | Dm7 | G7 | Cmaj7 |", "Tonalidad", "Modo"],
+      "outputs": ["Grados romanos", "función", "JSON de análisis"],
       "axes": ["Datos e inteligencia aplicada", "Cultura transmedia"],
+      "note": "Motor de grados portado desde jazz21 (pitch-class + V/X). No inventa métricas ni sustituye music21/MIDI.",
+      "attribution": "jazz21 · CHORDIA compose_engine",
       "progressions": [
         {
           "label": "ii–V–I en C",
-          "chords": ["Dm7", "G7", "Cmaj7"],
-          "analysis": ["ii7", "V7", "Imaj7"],
-          "note": "Cadencia jazz básica; jazz21 normaliza el cifrado antes del análisis."
+          "tonalidad": "C",
+          "modo": "ionian",
+          "leadsheet": "| Dm7 | G7 | Cmaj7 |"
         },
         {
           "label": "Andaluz (por arriba)",
-          "chords": ["Am", "G", "F", "E"],
-          "analysis": ["i", "bVII", "bVI", "V"],
-          "note": "Ciclo modal/flamenco frecuente en corpus LexiMus–ChordIA."
+          "tonalidad": "A",
+          "modo": "aeolian",
+          "leadsheet": "| Am | G | F | E |"
         },
         {
-          "label": "Modal Dorian groove",
-          "chords": ["Dm7", "Em7", "Dm7", "G7"],
-          "analysis": ["i7", "ii7", "i7", "IV7"],
-          "note": "Puente con armonía modal de Radio Micelio / jazz21 Lydian-Dorian."
+          "label": "V/V en C",
+          "tonalidad": "C",
+          "modo": "ionian",
+          "leadsheet": "| D7 | G7 | Cmaj7 |"
+        },
+        {
+          "label": "Modal Dorian",
+          "tonalidad": "D",
+          "modo": "dorian",
+          "leadsheet": "| Dm7 | Em7 | Dm7 | G7 |"
         }
       ]
     },
     "proj:jazz21": {
       "slug": "jazz21",
-      "kind": "external",
-      "title": "jazz21 — librería pública",
-      "subtitle": "Lead-sheet, MIDI bytes y guías interactivas",
+      "kind": "lab",
+      "modality": "real",
+      "modalityLabel": "Ejecución real (subconjunto en Pages) + sitio vivo",
+      "title": "jazz21 — escritura y grados",
+      "subtitle": "Misma filosofía que el análisis de progresiones: cifrado → grados",
       "liveUrl": "https://research-apps.github.io/jazz21",
-      "widget": "external-frame",
-      "inputs": ["Símbolos de acorde"],
-      "outputs": ["music21 / MIDI / diagramas"],
+      "widget": "chord-lab",
+      "inputs": ["Lead-sheet", "Tonalidad", "Modo"],
+      "outputs": ["Grados", "función armónica", "notas"],
       "axes": ["Cultura transmedia", "Experiencias interactivas"],
-      "blurb": "Demo viva ya desplegada. MIT · Research-APPS."
+      "note": "Subconjunto browser-safe de scales_catalog + analizar_progresion. El sitio vivo añade Pyodide/MIDI/CAGED.",
+      "attribution": "MIT · Research-APPS · jazz21"
     },
     "proj:mci": {
       "slug": "mci",
@@ -103,32 +118,35 @@
     "proj:leximus_app": {
       "slug": "leximus",
       "kind": "lab",
-      "title": "LexiMus — explorador léxico",
-      "subtitle": "Muestra curada de voces musicales",
-      "liveUrl": null,
-      "widget": "lexicon-search",
-      "inputs": ["Consulta de lema"],
-      "outputs": ["Acepción", "taxonomía"],
+      "modality": "real",
+      "modalityLabel": "Ejecución real (autorado YAML → nodos en el navegador)",
+      "title": "LEXIMUS — taxonomía desde YAML",
+      "subtitle": "Recupera el autorado legible de CORE/YAML_BASE; el caso completo está en leximus.html",
+      "liveUrl": "./leximus.html",
+      "widget": "yaml-nodes",
+      "yamlPreset": "taxonomy",
+      "inputs": ["Árbol YAML de taxonomía / ontología"],
+      "outputs": ["Nodos", "aristas contains", "árbol tipado"],
       "axes": ["Datos e inteligencia aplicada"],
-      "entries": [
-        {"lemma": "bandola", "sense": "Instrumento de cuerda pulsada.", "tax": "Instrumentos / Cuerda"},
-        {"lemma": "intervalo", "sense": "Distancia entre dos sonidos.", "tax": "Teoría / Altura"},
-        {"lemma": "falseta", "sense": "Variación melódica flamenca.", "tax": "Géneros / Flamenco"},
-        {"lemma": "modo", "sense": "Organización de alturas con final y carácter.", "tax": "Teoría / Modalidad"},
-        {"lemma": "compás", "sense": "Unidad métrica de organización temporal.", "tax": "Teoría / Ritmo"}
-      ]
+      "caseStudyUrl": "./leximus.html",
+      "note": "El import productivo Leximus/CORE usa JSON→Django. Esta demo recupera la escritura YAML→grafo del prototipo YAML_BASE. Métricas DLE: 2.338 lemas / 3.088 acepciones (Hoja1).",
+      "attribution": "LEXIMUS_APP/OLLAMA/YAML_BASE · ICCMU CORE"
     },
     "proj:iccmu_core": {
       "slug": "iccmu-core",
-      "kind": "process",
-      "title": "ICCMU CORE — multi-dominio",
-      "subtitle": "Una plataforma, varias apps científicas",
+      "kind": "lab",
+      "modality": "real",
+      "modalityLabel": "Ejecución real (YAML → nodos)",
+      "title": "ICCMU CORE — nodos desde YAML",
+      "subtitle": "Misma filosofía de autorado ontológico que Leximus YAML_BASE",
       "liveUrl": null,
-      "widget": "core-map",
-      "inputs": ["Host / path de proyecto"],
-      "outputs": ["App Fondos / Madmusic / Leximus / Research"],
+      "widget": "yaml-nodes",
+      "yamlPreset": "ontology",
+      "inputs": ["Ontología YAML"],
+      "outputs": ["Grafo de nodos", "JSON-LD ligero"],
       "axes": ["Datos e inteligencia aplicada"],
       "apps": ["Fondos FAIR", "Madmusic", "Leximus corpus", "Research", "Sonare", "CMS Wagtail"],
+      "note": "Multi-app CORE; el widget demuestra el canal de escritura semántica, no el despliegue Django completo.",
       "attribution": "ICCMU · UCM"
     },
     "proj:comedia_product": {

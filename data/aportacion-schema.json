@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "name": "ThyGolem ficha de aportación científica",
+    "version": "0.1",
+    "note": "No es un TFG ni una tesis. Estructura híbrida IMRaD + narrativa CNEAI + CRediT + reproducibilidad. Pensada para convertir desarrollos (LexiMus, AIRAM, etc.) en piezas publicables o exportables a CVN."
+  },
+  "types": [
+    { "id": "software", "label": "Software científico" },
+    { "id": "dataset", "label": "Dataset / corpus" },
+    { "id": "method", "label": "Metodología / protocolo" },
+    { "id": "article", "label": "Artículo / preprint" },
+    { "id": "congress", "label": "Congreso / comunicación" },
+    { "id": "infrastructure", "label": "Infraestructura de investigación" }
+  ],
+  "creditRoles": [
+    { "id": "conceptualization", "label": "Conceptualización" },
+    { "id": "methodology", "label": "Metodología" },
+    { "id": "software", "label": "Software" },
+    { "id": "validation", "label": "Validación" },
+    { "id": "formal_analysis", "label": "Análisis formal" },
+    { "id": "investigation", "label": "Investigación" },
+    { "id": "resources", "label": "Recursos" },
+    { "id": "data_curation", "label": "Curación de datos" },
+    { "id": "writing_original", "label": "Redacción — borrador original" },
+    { "id": "writing_review", "label": "Redacción — revisión" },
+    { "id": "visualization", "label": "Visualización" },
+    { "id": "supervision", "label": "Supervisión" },
+    { "id": "project_admin", "label": "Administración del proyecto" },
+    { "id": "funding", "label": "Adquisición de fondos" }
+  ],
+  "sections": [
+    {
+      "id": "identity",
+      "label": "1. Identificación",
+      "hint": "Equivalente a portada / ficha catalográfica.",
+      "fields": ["title", "subtitle", "type", "project", "periodStart", "periodEnd", "status", "authors"]
+    },
+    {
+      "id": "question",
+      "label": "2. Pregunta y objetivos",
+      "hint": "Lo que en un TFG sería el planteamiento del problema.",
+      "fields": ["researchQuestion", "objectives", "hypothesis"]
+    },
+    {
+      "id": "background",
+      "label": "3. Contexto breve",
+      "hint": "Estado del arte mínimo: qué hueco cubres (no monografía).",
+      "fields": ["background", "relatedWork"]
+    },
+    {
+      "id": "method",
+      "label": "4. Método",
+      "hint": "Procedimiento reproducible: pasos, herramientas, criterios.",
+      "fields": ["method", "materials", "evaluation"]
+    },
+    {
+      "id": "results",
+      "label": "5. Resultados",
+      "hint": "Hechos verificables. Sin inventar métricas.",
+      "fields": ["results", "verifiedMetrics"]
+    },
+    {
+      "id": "discussion",
+      "label": "6. Discusión y límites",
+      "hint": "Qué aporta y qué no afirma.",
+      "fields": ["discussion", "limitations", "futureWork"]
+    },
+    {
+      "id": "impact",
+      "label": "7. Indicios de impacto (CNEAI)",
+      "hint": "Narrativa cualitativa + indicadores responsables.",
+      "fields": ["impactNarrative", "scientificImpact", "socialImpact", "ethics"]
+    },
+    {
+      "id": "credit",
+      "label": "8. Contribuciones (CRediT)",
+      "hint": "Roles estandarizados de autoría/contribución.",
+      "fields": ["creditRoles", "contributionNote"]
+    },
+    {
+      "id": "repro",
+      "label": "9. Reproducibilidad",
+      "hint": "Cómo citar y repetir el trabajo.",
+      "fields": ["repoUrl", "doi", "license", "howToRun", "artifacts"]
+    },
+    {
+      "id": "outlet",
+      "label": "10. Salida editorial",
+      "hint": "Dónde quieres publicarlo o depositarlo.",
+      "fields": ["targetVenue", "publicationStatus", "cvnNotes"]
+    }
+  ],
+  "blank": {
+    "id": "",
+    "title": "",
+    "subtitle": "",
+    "type": "software",
+    "project": "proj:leximus_app",
+    "periodStart": "",
+    "periodEnd": "",
+    "status": "draft",
+    "authors": "Iván Simó",
+    "researchQuestion": "",
+    "objectives": "",
+    "hypothesis": "",
+    "background": "",
+    "relatedWork": "",
+    "method": "",
+    "materials": "",
+    "evaluation": "",
+    "results": "",
+    "verifiedMetrics": "",
+    "discussion": "",
+    "limitations": "",
+    "futureWork": "",
+    "impactNarrative": "",
+    "scientificImpact": "",
+    "socialImpact": "",
+    "ethics": "",
+    "creditRoles": ["software", "methodology", "data_curation"],
+    "contributionNote": "",
+    "repoUrl": "",
+    "doi": "",
+    "license": "",
+    "howToRun": "",
+    "artifacts": "",
+    "targetVenue": "",
+    "publicationStatus": "unpublished",
+    "cvnNotes": "",
+    "updatedAt": ""
+  },
+  "seed": [
+    {
+      "id": "aport-leximus-ocr-taxonomy",
+      "title": "De extracción léxica a taxonomía musical verificable (LexiMus)",
+      "subtitle": "Pipeline OCR/importación DLE → taxonomía → revisión colaborativa",
+      "type": "method",
+      "project": "proj:leximus_app",
+      "periodStart": "2024",
+      "periodEnd": "2026",
+      "status": "draft",
+      "authors": "Iván Simó (contribuir roles CRediT; completar coautores institucionales)",
+      "researchQuestion": "¿Cómo transformar diccionarios y materiales lexicográficos musicales en un recurso taxonómico curado, medible y reutilizable?",
+      "objectives": "1) Formalizar el pipeline de adquisición e importación.\n2) Acreditar el mapeo DLE↔taxonomía con métricas verificadas.\n3) Dejar el método reproducible (sin datos personales).",
+      "hypothesis": "",
+      "background": "Lexicografía computacional y HD musical; necesidad de recursos FAIR y taxonomías mantenibles.",
+      "relatedWork": "",
+      "method": "Adquisición → OCR/extracción → importación DLE → taxonomía MPTT → revisión → verbalización AIRAM → publicación FAIR (diseño).",
+      "materials": "Hojas DLE / corpus LexiMus (acceso institucional). Código LEXIMUS_APP (permisos UCM).",
+      "evaluation": "Cobertura de mapeo, conteos de lemas/acepciones contrastados con fuentes auditadas; no inventar métricas.",
+      "results": "Métricas verificadas en auditoría local: 2.338 lemas / 3.088 acepciones (Hoja1 DLE); mapeo alto documentado en el caso ThyGolem.",
+      "verifiedMetrics": "2338 lemas; 3088 acepciones; ver data/leximus-case.json",
+      "discussion": "El valor no es solo la app: es el método + evidencia. Distinguir lo implementado de lo propuesto (API pública, etc.).",
+      "limitations": "Datos institucionales no publicables sin permiso. Algunas cifras de folklore (p.ej. enmiendas) no acreditadas.",
+      "futureWork": "Artículo metodológico; dataset derivado anonymizado si hay licencia; DOI Zenodo del software cuando haya OK.",
+      "impactNarrative": "Aporta un caso de ingeniería lexicográfica en patrimonio musical digital, con evidencia cuantitativa y pipeline documentado usable por el equipo LexiMus/ICCMU.",
+      "scientificImpact": "Metodología reutilizable; taxonomía; pipeline medible.",
+      "socialImpact": "Acceso estructurado al léxico musical; soporte a investigación y docencia en HD.",
+      "ethics": "No publicar datos personales de usuarios ni material con licencia restringida sin autorización.",
+      "creditRoles": ["software", "methodology", "data_curation", "investigation", "validation"],
+      "contributionNote": "Completar con coautores LexiMus/ICCMU y roles reales antes de enviar a revista/congreso.",
+      "repoUrl": "./leximus.html",
+      "doi": "",
+      "license": "Pendiente (institucional)",
+      "howToRun": "Caso de estudio ThyGolem: leximus.html + monografía audit/LEXIMUS_MONOGRAPH.md",
+      "artifacts": "leximus.html; data/leximus-case.json; audit/LEXIMUS_MONOGRAPH.md",
+      "targetVenue": "Congreso Salamanca 2026 / artículo metodológico HD",
+      "publicationStatus": "in_preparation",
+      "cvnNotes": "Pasar a CVN FECYT como aportación de software/metodología cuando haya DOI o acta de congreso.",
+      "updatedAt": ""
+    }
+  ]
+}

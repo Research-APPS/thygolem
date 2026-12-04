@@ -197,7 +197,7 @@
         "Research-APPS"
       ],
       "status": "public_ok",
-      "demoUrl": "https://research-apps.github.io/jazz21",
+      "demoUrl": "./demo.html?id=proj:jazz21",
       "liveDemoUrl": "https://research-apps.github.io/jazz21"
     },
     {
@@ -236,39 +236,53 @@
     {
       "id": "proj:leximus_app",
       "type": "Project",
-      "label": "LEXIMUS_APP",
-      "does": "Gestiona un diccionario colaborativo con taxonomía, ontología y flujo editorial.",
+      "label": "LEXIMUS",
+      "does": "Caso de estudio científico-tecnológico: corpus, OCR, NLP, taxonomías, importación DLE/RAE, revisión colaborativa e interoperabilidad FAIR del léxico musical.",
       "inputs": [
-        "entradas léxicas",
-        "CSV",
-        "propuestas"
+        "escaneos y PDF",
+        "CSV/XLSX DLE",
+        "taxonomías editoriales",
+        "propuestas de revisión"
       ],
       "outputs": [
-        "páginas de lema",
+        "lemas y acepciones",
         "taxonomía MPTT",
-        "JSON-LD",
-        "ontología armónica"
+        "mapeos cuantificados",
+        "JSON-LD / Turtle",
+        "KWIC / corpus"
       ],
       "families": [
         "fam:dh",
-        "fam:semantic"
+        "fam:semantic",
+        "fam:fair",
+        "fam:ocr_omr"
       ],
       "capabilities": [
+        "cap:capture",
         "cap:structure",
         "cap:relate",
+        "cap:interpret",
         "cap:experience"
       ],
       "modules": [
         "mod:leximus_dict",
-        "mod:leximus_taxonomy"
+        "mod:leximus_taxonomy",
+        "mod:leximus_corpus_kwic",
+        "mod:taxonomy_mptt",
+        "mod:etl_corpus",
+        "mod:airam_parse"
       ],
-      "unificationRole": "corpus_lexico",
+      "unificationRole": "proyecto_insignia",
+      "portfolioPriority": 0,
+      "caseStudyUrl": "./leximus.html",
       "institution": [
         "LexiMus",
-        "UCM"
+        "UCM",
+        "ICCMU"
       ],
       "status": "mature_mvp",
-      "demoUrl": "./demo.html?id=proj:leximus_app"
+      "demoUrl": "./demo.html?id=proj:leximus_app",
+      "metricsNote": "Ver data/leximus-case.json — 2.338 lemas / 3.088 acepciones Hoja1 DLE (verificado)."
     },
     {
       "id": "proj:iccmu_core",
@@ -805,11 +819,21 @@
       "id": "mod:leximus_dict",
       "type": "Module",
       "label": "Diccionario Leximus",
-      "does": "Gestión de lemas y acepciones.",
-      "sharedBy": [],
-      "families": [],
-      "capabilities": [],
+      "does": "Gestión de lemas, acepciones, importación DLE y flujo editorial.",
+      "sharedBy": ["proj:leximus_app", "proj:iccmu_core"],
+      "families": ["fam:dh", "fam:semantic"],
+      "capabilities": ["cap:structure", "cap:experience"],
       "unificationKey": "leximus_dict"
+    },
+    {
+      "id": "mod:leximus_taxonomy",
+      "type": "Module",
+      "label": "Taxonomía Leximus",
+      "does": "Árbol MPTT «Los nombres de la música», mapeo DLE y clasificación asistida.",
+      "sharedBy": ["proj:leximus_app", "proj:iccmu_core"],
+      "families": ["fam:semantic", "fam:dh"],
+      "capabilities": ["cap:relate", "cap:interpret"],
+      "unificationKey": "leximus_taxonomy"
     },
     {
       "id": "mod:mci_midi_loop",
@@ -1029,8 +1053,26 @@
   ],
   "unificationTargets": [
     {
+      "id": "unify:leximus_flagship",
+      "label": "LEXIMUS — caso de estudio principal",
+      "modules": [
+        "mod:leximus_dict",
+        "mod:leximus_taxonomy",
+        "mod:leximus_corpus_kwic",
+        "mod:taxonomy_mptt",
+        "mod:etl_corpus",
+        "mod:airam_parse"
+      ],
+      "projects": [
+        "proj:leximus_app",
+        "proj:airam",
+        "proj:iccmu_core"
+      ],
+      "goal": "Mostrar profundidad científica (OCR→corpus→taxonomía→FAIR) antes que amplitud de demos."
+    },
+    {
       "id": "unify:semantic_core",
-      "label": "Núcleo semántico compartido",
+      "label": "Núcleo semántico compartido (AIRAM transversal)",
       "modules": [
         "mod:airam_parse",
         "mod:kg_contract",
@@ -1044,7 +1086,7 @@
         "proj:core_radiomicelio",
         "proj:teatrero_core"
       ],
-      "goal": "Un solo contrato de grafo + verbalización para Leximus, teatro, música y RM."
+      "goal": "AIRAM como hilo conductor: grafo + verbalización sin LLM sobre Leximus y el resto de dominios."
     },
     {
       "id": "unify:music_stack",

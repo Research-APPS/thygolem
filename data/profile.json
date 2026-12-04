@@ -9,9 +9,9 @@
   "person": {
     "name": "Iván Simó",
     "brands": ["ThyGolem", "Sísmico", "Alter Sim"],
-    "headline": "Backend científico · ontologías · IoT & Big Data",
-    "tagline": "De textos e imagen a conocimiento validado — y del conocimiento a la escena.",
-    "summary": "Desarrollo Django en ICCMU: ontologías, validación backend (texto→agentes→facetaciones), OCR y ops Linux/Docker/NAS. Stack musical CHORDIA/MCI/jazz21 para enseñanza y análisis armónico. Industria 4.0, Alter Sim y producción Radio Micelio.",
+    "headline": "Humanidades Digitales · IoT e Industria 4.0",
+    "tagline": "Dos ámbitos de aplicación; un ciclo capturar → estructurar → relacionar → interpretar → interactuar.",
+    "summary": "Ámbito actual: Humanidades Digitales (LEXIMUS, AIRAM, fondos FAIR, teatro, computación musical). Base previa: IoT e Industria 4.0 (3R, edge/Alter Sim, FP industrial). ICCMU/UCM/ITEM son contexto institucional, no la etiqueta del portfolio.",
     "location": "Madrid, 28014",
     "email": "isimosanchez@gmail.com",
     "phone": "+34 634 72 64 91",
@@ -31,10 +31,10 @@
       "role": "Desarrollo de software científico (Django / ontologías / datos)",
       "organization": "ICCMU · UCM",
       "period": "2024 – actualidad",
-      "summary": "Django para ontologías de conocimiento en entorno científico. Flujos de validación en backend: textos crudos → clasificación por agentes → aplicaciones como facetaciones de esa información. Modelo extractor de entidades y automatización hacia bases de datos. Arquitectura Linux, Docker, respaldos NAS/Drive. OCR avanzado. Stack musical ligado (CHORDIA, MCI, jazz21) para análisis y enseñanza práctica.",
-      "technologies": ["Django", "PostgreSQL", "Ontologías", "OCR", "Docker", "Linux", "Python"],
-      "projects": ["ICCMU CORE", "Leximus", "CHORDIA", "MCI", "AIRAM"],
-      "results": "Pipelines texto→agentes→BD; UIs facetadas sobre conocimiento validado; ops reproducibles; OCR documental/musical."
+      "summary": "Proyecto insignia LEXIMUS: diccionario colaborativo, taxonomía «Los nombres de la música», importación y mapeo DLE (2.338 lemas / 3.088 acepciones Hoja1, 99,19 % mapeadas), OCR/extracción y revisión editorial. Plataforma ICCMU CORE multi-app. AIRAM como capa semántica transversal. Stack musical CHORDIA/MCI/jazz21.",
+      "technologies": ["Django", "PostgreSQL", "MPTT", "OCR", "JSON-LD", "Docker", "Linux", "Python"],
+      "projects": ["Leximus", "ICCMU CORE", "AIRAM", "CHORDIA", "MCI"],
+      "results": "Mapeo DLE↔taxonomía acreditado; 100 commits en LEXIMUS_APP; app Azure; corpus/KWIC en curso; congreso Salamanca 2026."
     },
     {
       "id": "exp:alter-sim",
@@ -194,40 +194,28 @@
   },
   "professionalAxes": [
     {
-      "id": "axis:scientific",
-      "label": "Software científico e ontologías",
-      "from": ["exp:iccmu"],
-      "shows": "Django, validación backend, agentes, facetaciones, OCR, Docker/NAS."
+      "id": "axis:hhdd",
+      "label": "Humanidades Digitales",
+      "from": ["exp:iccmu", "line:radio-micelio"],
+      "shows": "LEXIMUS, AIRAM, fondos FAIR, teatro/comedia, computación musical, publicación y labs."
     },
     {
-      "id": "axis:industrial",
-      "label": "Automatización e industria",
-      "from": ["edu:automocion", "edu:ari", "exp:3r"],
-      "shows": "Control, IoT, sensores, integración de sistemas."
+      "id": "axis:iot",
+      "label": "IoT e Industria 4.0",
+      "from": ["edu:automocion", "edu:ari", "exp:3r", "exp:alter-sim"],
+      "shows": "Sensores, posicionamiento indoor, prototipos de seguridad, digital twin / edge, stacks de datos."
+    },
+    {
+      "id": "axis:scientific",
+      "label": "Software científico (dentro de HHDD)",
+      "from": ["exp:iccmu"],
+      "shows": "Django, ontologías, OCR/OMR, APIs, Docker — especialización técnica, no ámbito aparte."
     },
     {
       "id": "axis:data",
-      "label": "Datos e inteligencia aplicada",
+      "label": "Datos e integración",
       "from": ["edu:bigdata", "exp:alter-sim", "exp:iccmu"],
-      "shows": "ETL, extractores, gobierno de datos, stacks distribuidos."
-    },
-    {
-      "id": "axis:music",
-      "label": "Computación musical",
-      "from": ["exp:iccmu"],
-      "shows": "CHORDIA, MCI, jazz21: ritmo→armonía modal, grados, lead-sheet."
-    },
-    {
-      "id": "axis:interactive",
-      "label": "Experiencias interactivas",
-      "from": ["edu:videojuegos-rv", "exp:alter-sim"],
-      "shows": "Unity, tiempo real, escena digital."
-    },
-    {
-      "id": "axis:transmedia",
-      "label": "Cultura transmedia",
-      "from": ["line:radio-micelio"],
-      "shows": "Editor vídeo/pose, composición, publicación y labs."
+      "shows": "ETL, gobierno de datos, HDFS/Mongo/Redis — transversal a ambos ámbitos."
     }
   ],
   "cvPresentation": {

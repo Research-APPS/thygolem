@@ -92,7 +92,12 @@ function buildLayout(projects, families, width, height) {
       y: hub.y + Math.sin(a) * r,
       vx: 0,
       vy: 0,
-      r: project.unificationRole === "capa_transversal" ? 16 : 11,
+      r:
+        project.unificationRole === "proyecto_insignia"
+          ? 20
+          : project.unificationRole === "capa_transversal"
+            ? 16
+            : 11,
       phase: hash01(`${project.id}:p`) * Math.PI * 2,
     };
   });
@@ -169,13 +174,40 @@ function renderFocus(project) {
     })
     .join("");
 
+  const roleLabel =
+    project.unificationRole === "proyecto_insignia"
+      ? "Proyecto insignia"
+      : project.unificationRole === "capa_transversal"
+        ? "Hilo semántico transversal"
+        : famLabels || "Proyecto";
+  const caseLink = project.caseStudyUrl
+    ? `<a class="btn primary" href="${project.caseStudyUrl}">Caso de estudio</a>`
+    : "";
+  const localDemo = demoHref(project.id);
+  const hasLocalLab = ["proj:chordia", "proj:jazz21", "proj:leximus_app", "proj:iccmu_core", "proj:airam", "proj:mci"].includes(
+    project.id
+  );
+  const primaryDemo = hasLocalLab ? localDemo : project.demoUrl || localDemo;
+  const demoLink = `<a class="btn ${project.caseStudyUrl ? "ghost" : "primary"}" href="${primaryDemo}">Abrir demo</a>`;
+  const liveLink =
+    project.liveDemoUrl && project.liveDemoUrl !== primaryDemo
+      ? `<a class="btn ghost" href="${project.liveDemoUrl}" target="_blank" rel="noopener noreferrer">Sitio vivo</a>`
+      : "";
+  const labsLink =
+    project.id === "proj:chordia" || project.id === "proj:jazz21" || project.id === "proj:leximus_app"
+      ? `<a class="btn ghost" href="#labs">Labs en CV</a>`
+      : "";
+
   els.focus.innerHTML = `
-    <p class="constel-kicker">${famLabels || "Proyecto"}</p>
+    <p class="constel-kicker">${roleLabel}</p>
     <h2 class="constel-title">${project.label}</h2>
     <p class="constel-does">${project.does}</p>
     <p class="constel-meta">${caps ? `Ciclo: ${caps}` : ""}</p>
     <div class="constel-actions">
-      <a class="btn primary" href="${project.demoUrl || demoHref(project.id)}">Abrir demo</a>
+      ${caseLink}
+      ${demoLink}
+      ${liveLink}
+      ${labsLink}
       <a class="btn ghost" href="#cv">Ver formación</a>
       ${related ? `<div class="constel-related">${related}</div>` : ""}
     </div>`;

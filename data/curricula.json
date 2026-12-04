@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "note": "Currículos FP oficiales para el explorador AIRAM del portfolio. Códigos de módulo según BOE del título cursado (no la reforma posterior).",
+    "updated": "2026-03-04"
+  },
+  "curricula": {
+    "edu:ari": {
+      "id": "edu:ari",
+      "label": "Automatización y Robótica Industrial",
+      "level": "Técnico Superior",
+      "period": "2016 – 2018",
+      "yearStart": 2016,
+      "yearEnd": 2018,
+      "norm": "Real Decreto 1581/2011",
+      "boeId": "BOE-A-2011-19530",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19530",
+      "center": "IES Juan de la Cierva / IES Carlos María Rodríguez de Valcárcel",
+      "family": "Electricidad y Electrónica",
+      "hours": "2000 h",
+      "tree": [
+        {
+          "id": "ari:curso1",
+          "label": "Primer curso",
+          "kind": "curso",
+          "children": [
+            { "id": "ari:0959", "code": "0959", "label": "Sistemas eléctricos, neumáticos e hidráulicos", "kind": "módulo" },
+            { "id": "ari:0960", "code": "0960", "label": "Sistemas secuenciales programables", "kind": "módulo" },
+            { "id": "ari:0961", "code": "0961", "label": "Sistemas de medida y regulación", "kind": "módulo" },
+            { "id": "ari:0962", "code": "0962", "label": "Sistemas de potencia", "kind": "módulo" },
+            { "id": "ari:0963", "code": "0963", "label": "Documentación técnica", "kind": "módulo" },
+            { "id": "ari:0964", "code": "0964", "label": "Informática industrial", "kind": "módulo" },
+            { "id": "ari:0970", "code": "0970", "label": "Formación y orientación laboral", "kind": "módulo" }
+          ]
+        },
+        {
+          "id": "ari:curso2",
+          "label": "Segundo curso",
+          "kind": "curso",
+          "children": [
+            { "id": "ari:0965", "code": "0965", "label": "Sistemas programables avanzados", "kind": "módulo" },
+            { "id": "ari:0966", "code": "0966", "label": "Robótica industrial", "kind": "módulo" },
+            { "id": "ari:0967", "code": "0967", "label": "Comunicaciones industriales", "kind": "módulo" },
+            { "id": "ari:0968", "code": "0968", "label": "Integración de sistemas de automatización industrial", "kind": "módulo" },
+            { "id": "ari:0969", "code": "0969", "label": "Proyecto de automatización y robótica industrial", "kind": "módulo" },
+            { "id": "ari:0971", "code": "0971", "label": "Empresa e iniciativa emprendedora", "kind": "módulo" },
+            { "id": "ari:0972", "code": "0972", "label": "Formación en centros de trabajo", "kind": "módulo" }
+          ]
+        },
+        {
+          "id": "ari:puente",
+          "label": "Puente a IoT / portfolio",
+          "kind": "puente",
+          "children": [
+            { "id": "ari:p-mqtt", "label": "Comunicaciones → MQTT / edge", "kind": "evidencia", "body": "Base de comunicaciones industriales aplicada a telemetría e IoT." },
+            { "id": "ari:p-robot", "label": "Robótica → posicionamiento indoor", "kind": "evidencia", "body": "Lógica de automatismos y robots como base del prototipo indoor en 3R." },
+            { "id": "ari:p-integ", "label": "Integración de sistemas → planta", "kind": "evidencia", "body": "Integración sensores/actuadores → productos IoT de seguridad laboral." }
+          ]
+        }
+      ]
+    },
+    "edu:automocion": {
+      "id": "edu:automocion",
+      "label": "Automoción",
+      "level": "Técnico Superior",
+      "period": "2014 – 2016",
+      "yearStart": 2014,
+      "yearEnd": 2016,
+      "norm": "Real Decreto 1796/2008",
+      "boeId": "BOE-A-2008-18991",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-18991",
+      "family": "Transporte y Mantenimiento de Vehículos",
+      "tree": [
+        {
+          "id": "auto:modulos",
+          "label": "Módulos profesionales",
+          "kind": "bloque",
+          "children": [
+            { "id": "auto:0291", "code": "0291", "label": "Sistemas eléctricos y de seguridad y confortabilidad", "kind": "módulo" },
+            { "id": "auto:0292", "code": "0292", "label": "Sistemas de transmisión de fuerzas y trenes de rodaje", "kind": "módulo" },
+            { "id": "auto:0293", "code": "0293", "label": "Motores térmicos y sus sistemas auxiliares", "kind": "módulo" },
+            { "id": "auto:0294", "code": "0294", "label": "Elementos amovibles y fijos no estructurales", "kind": "módulo" },
+            { "id": "auto:0295", "code": "0295", "label": "Tratamiento y recubrimiento de superficies", "kind": "módulo" },
+            { "id": "auto:0296", "code": "0296", "label": "Estructuras del vehículo", "kind": "módulo" },
+            { "id": "auto:0297", "code": "0297", "label": "Gestión y logística del mantenimiento de vehículos", "kind": "módulo" },
+            { "id": "auto:0298", "code": "0298", "label": "Proyecto en automoción", "kind": "módulo" },
+            { "id": "auto:0299", "code": "0299", "label": "Formación y orientación laboral", "kind": "módulo" },
+            { "id": "auto:0300", "code": "0300", "label": "Empresa e iniciativa emprendedora", "kind": "módulo" },
+            { "id": "auto:0301", "code": "0301", "label": "Formación en centros de trabajo", "kind": "módulo" },
+            { "id": "auto:0309", "code": "0309", "label": "Técnicas de comunicación y de relaciones", "kind": "módulo" }
+          ]
+        },
+        {
+          "id": "auto:puente",
+          "label": "Puente a electromecánica / IoT",
+          "kind": "puente",
+          "children": [
+            { "id": "auto:p-elec", "label": "Sistemas eléctricos del vehículo → electrónica embebida", "kind": "evidencia" },
+            { "id": "auto:p-renfe", "label": "Prácticas Renfe (2016)", "kind": "evidencia", "body": "Entorno electromecánico ferroviario." },
+            { "id": "auto:p-esp", "label": "Diagnóstico → ESP32 / BLE / IoT", "kind": "evidencia" }
+          ]
+        }
+      ]
+    },
+    "edu:bigdata": {
+      "id": "edu:bigdata",
+      "label": "Inteligencia Artificial y Big Data",
+      "level": "Curso de especialización",
+      "period": "2022",
+      "yearStart": 2022,
+      "yearEnd": 2022,
+      "norm": "Real Decreto 279/2021",
+      "boeId": "BOE-A-2021-7686",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-7686",
+      "center": "IES Clara del Rey",
+      "hours": "360 h",
+      "family": "Informática y Comunicaciones",
+      "tree": [
+        {
+          "id": "bd:modulos",
+          "label": "Módulos profesionales",
+          "kind": "bloque",
+          "children": [
+            { "id": "bd:5071", "code": "5071", "label": "Modelos de Inteligencia Artificial", "kind": "módulo" },
+            { "id": "bd:5072", "code": "5072", "label": "Sistemas de aprendizaje automático", "kind": "módulo" },
+            { "id": "bd:5073", "code": "5073", "label": "Programación de Inteligencia Artificial", "kind": "módulo" },
+            { "id": "bd:5074", "code": "5074", "label": "Sistemas de Big Data", "kind": "módulo" },
+            { "id": "bd:5075", "code": "5075", "label": "Big Data aplicado", "kind": "módulo" }
+          ]
+        },
+        {
+          "id": "bd:puente",
+          "label": "Puente a HHDD / software científico",
+          "kind": "puente",
+          "children": [
+            { "id": "bd:p-etl", "label": "ETL → Leximus / fondos / corpus", "kind": "evidencia" },
+            { "id": "bd:p-dist", "label": "Sistemas distribuidos → stacks Alter Sim / HDFS", "kind": "evidencia" },
+            { "id": "bd:p-gis", "label": "Datos espaciales → GIS / H3", "kind": "evidencia" }
+          ]
+        }
+      ]
+    },
+    "edu:videojuegos-rv": {
+      "id": "edu:videojuegos-rv",
+      "label": "Videojuegos y Realidad Virtual",
+      "level": "Curso de especialización",
+      "period": "2022",
+      "yearStart": 2022,
+      "yearEnd": 2022,
+      "norm": "Real Decreto 261/2021",
+      "boeId": "BOE-A-2021-7555",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-7555",
+      "center": "Red.es",
+      "hours": "230 h",
+      "family": "Informática y Comunicaciones",
+      "tree": [
+        {
+          "id": "vj:modulos",
+          "label": "Módulos profesionales",
+          "kind": "bloque",
+          "children": [
+            { "id": "vj:5048", "code": "5048", "label": "Programación y motores de videojuegos", "kind": "módulo" },
+            { "id": "vj:5049", "code": "5049", "label": "Diseño gráfico 2D y 3D", "kind": "módulo" },
+            { "id": "vj:5050", "code": "5050", "label": "Programación en red e inteligencia artificial", "kind": "módulo" },
+            { "id": "vj:5051", "code": "5051", "label": "Realidad virtual y realidad aumentada", "kind": "módulo" },
+            { "id": "vj:5052", "code": "5052", "label": "Diseño, gestión, publicación y producción", "kind": "módulo" }
+          ]
+        },
+        {
+          "id": "vj:puente",
+          "label": "Puente a escena / Radio Micelio",
+          "kind": "puente",
+          "children": [
+            { "id": "vj:p-unity", "label": "Unity / C# → Alter Sim · MQTT", "kind": "evidencia" },
+            { "id": "vj:p-comic", "label": "Escena 3D → comic-stage / suit-fx", "kind": "evidencia" },
+            { "id": "vj:p-rm", "label": "Publicación → labs Radio Micelio", "kind": "evidencia" }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,5725 @@
+{
+  "generatedAt": "2026-12-04T14:49:58",
+  "scope": [
+    "~/Documents",
+    "~/Desktop"
+  ],
+  "method": "marker scan (git/django/node/…) + mtime; Desktop dirs only; screenshots/passwords skipped",
+  "counts": {
+    "total": 394,
+    "withMarkers": 371,
+    "knownInStudioOrRepos": 24,
+    "unknownWithMarkers": 350
+  },
+  "projects": [
+    {
+      "path": "/Users/ivansimo/Documents/CURRICULUM",
+      "name": "CURRICULUM",
+      "area": "Documents",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1796391953.6659074,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-12-03",
+      "children": 25,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/apps/cv_studio",
+      "name": "cv_studio",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796390546.3262842,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-12-04",
+      "children": 7,
+      "in_studio_or_repos": true,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/cv_studio",
+      "name": "cv_studio",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796390546.3262842,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-12-04",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/CHORDIA",
+      "name": "CHORDIA",
+      "area": "Documents/2026",
+      "markers": [
+        "Makefile",
+        "git",
+        "manage.py",
+        "pyproject.toml",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796390545.2611802,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-02-04",
+      "children": 64,
+      "in_studio_or_repos": true,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/chordia",
+      "name": "chordia",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "Makefile",
+        "git",
+        "manage.py",
+        "pyproject.toml",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796390545.2611802,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-02-04",
+      "children": 64,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/jazz21",
+      "name": "jazz21",
+      "area": "Documents/2026",
+      "markers": [
+        "git",
+        "pyproject.toml",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796390541.9878473,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-06-24",
+      "children": 14,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CODE/jazz21",
+      "name": "jazz21",
+      "area": "Documents/CODE",
+      "markers": [
+        "git",
+        "pyproject.toml",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796390541.9878473,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-06-24",
+      "children": 14,
+      "in_studio_or_repos": true,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AIRAM",
+      "name": "AIRAM",
+      "area": "Documents/2026",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1796390539.4084926,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-06-08",
+      "children": 12,
+      "in_studio_or_repos": true,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/airam_micelio",
+      "name": "airam_micelio",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1796390539.4084926,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-06-08",
+      "children": 12,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/LEXIMUS_APP",
+      "name": "LEXIMUS_APP",
+      "area": "Documents/2026",
+      "markers": [
+        "compose",
+        "git",
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796390536.8592749,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-02-24",
+      "children": 105,
+      "in_studio_or_repos": true,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO",
+      "name": "AIRAM_STUDIO",
+      "area": "Documents",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796389318.7760096,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-12-04",
+      "children": 13,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AIRAM/airam-app",
+      "name": "airam-app",
+      "area": "Documents/2026",
+      "markers": [
+        "manage.py",
+        "requirements.txt"
+      ],
+      "mtime": 1796388386.032477,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-06-08",
+      "children": 14,
+      "in_studio_or_repos": true,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/airam_micelio/airam-app",
+      "name": "airam-app",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "manage.py",
+        "requirements.txt"
+      ],
+      "mtime": 1796388386.032477,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-06-08",
+      "children": 14,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/raposo_teatro",
+      "name": "raposo_teatro",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796388345.7723362,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-11-27",
+      "children": 17,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/PACO_RAPOSO_OCR",
+      "name": "PACO_RAPOSO_OCR",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796388345.7723362,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-11-27",
+      "children": 17,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/RADIO_MICELIO/antropomorfo",
+      "name": "antropomorfo",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796387273.897207,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-12-04",
+      "children": 12,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/RADIO_MICELIO/spotify_listas",
+      "name": "spotify_listas",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796383797.696193,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-12-04",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/RADIO_MICELIO",
+      "name": "RADIO_MICELIO",
+      "area": "Documents/CURSO_26_27",
+      "markers": [],
+      "mtime": 1796382532.9465861,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-09-18",
+      "children": 15,
+      "in_studio_or_repos": true,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/DELIA_DJANGO/comedia_cortesana",
+      "name": "comedia_cortesana",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796381507.9579988,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2025-10-31",
+      "children": 76,
+      "in_studio_or_repos": true,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/MCI",
+      "name": "MCI",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "git",
+        "pyproject.toml",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796381507.559035,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-09-09",
+      "children": 18,
+      "in_studio_or_repos": true,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/COMEDIA_CORTESANA_PAGES",
+      "name": "COMEDIA_CORTESANA_PAGES",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "git",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796381507.052408,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-11-12",
+      "children": 8,
+      "in_studio_or_repos": true,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/RADIO_MICELIO/MIDI/WEB",
+      "name": "WEB",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "git",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796381489.753686,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-09-20",
+      "children": 22,
+      "in_studio_or_repos": true,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/RADIO_MICELIO/teatro-comic/comic-stage",
+      "name": "comic-stage",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "git",
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796379163.9984455,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-10-10",
+      "children": 15,
+      "in_studio_or_repos": true,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/vscode-extension",
+      "name": "vscode-extension",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "package.json",
+        "readme"
+      ],
+      "mtime": 1796379056.6158733,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-12-04",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/adapters/omr",
+      "name": "omr",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796378625.196639,
+      "mtime_iso": "2026-12-04",
+      "birth_iso": "2026-12-04",
+      "children": 1,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/leximus_corpus",
+      "name": "leximus_corpus",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796305935.3080664,
+      "mtime_iso": "2026-12-03",
+      "birth_iso": "2026-09-08",
+      "children": 29,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/LEXIMUS_CORPUS",
+      "name": "LEXIMUS_CORPUS",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796305935.3080664,
+      "mtime_iso": "2026-12-03",
+      "birth_iso": "2026-09-08",
+      "children": 29,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/raposo_teatro/reviewer",
+      "name": "reviewer",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "manage.py"
+      ],
+      "mtime": 1796297059.7382698,
+      "mtime_iso": "2026-12-03",
+      "birth_iso": "2026-11-27",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/PACO_RAPOSO_OCR/reviewer",
+      "name": "reviewer",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "manage.py"
+      ],
+      "mtime": 1796297059.7382698,
+      "mtime_iso": "2026-12-03",
+      "birth_iso": "2026-11-27",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/teatrero_core/3_TEATRERO_CONST/DATA",
+      "name": "DATA",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796292991.1824164,
+      "mtime_iso": "2026-12-03",
+      "birth_iso": "2026-03-05",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/teatrero_core/3_TEATRERO_CONST",
+      "name": "3_TEATRERO_CONST",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796292932.205478,
+      "mtime_iso": "2026-12-03",
+      "birth_iso": "2026-03-05",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/teatrero_core",
+      "name": "teatrero_core",
+      "area": "Documents/2026",
+      "markers": [
+        "git",
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796292462.5026171,
+      "mtime_iso": "2026-12-03",
+      "birth_iso": "2026-07-02",
+      "children": 37,
+      "in_studio_or_repos": true,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/leximus_corpus/OMR_CHORDIA_COLECCION/experiments_omr_0001",
+      "name": "experiments_omr_0001",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796227374.1420124,
+      "mtime_iso": "2026-12-02",
+      "birth_iso": "2026-12-02",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/LEXIMUS_CORPUS/OMR_CHORDIA_COLECCION/experiments_omr_0001",
+      "name": "experiments_omr_0001",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796227374.1420124,
+      "mtime_iso": "2026-12-02",
+      "birth_iso": "2026-12-02",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/CHORDIA/MODELOS",
+      "name": "MODELOS",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796217362.2540984,
+      "mtime_iso": "2026-12-02",
+      "birth_iso": "2026-12-02",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/chordia/MODELOS",
+      "name": "MODELOS",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796217362.2540984,
+      "mtime_iso": "2026-12-02",
+      "birth_iso": "2026-12-02",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/leximus_corpus/MODELOS/inventario",
+      "name": "inventario",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796122023.2908475,
+      "mtime_iso": "2026-12-01",
+      "birth_iso": "2026-12-01",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/LEXIMUS_CORPUS/MODELOS/inventario",
+      "name": "inventario",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796122023.2908475,
+      "mtime_iso": "2026-12-01",
+      "birth_iso": "2026-12-01",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/leximus_corpus/MODELOS",
+      "name": "MODELOS",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796121923.5057175,
+      "mtime_iso": "2026-12-01",
+      "birth_iso": "2026-11-04",
+      "children": 10,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/LEXIMUS_CORPUS/MODELOS",
+      "name": "MODELOS",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796121923.5057175,
+      "mtime_iso": "2026-12-01",
+      "birth_iso": "2026-11-04",
+      "children": 10,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/airam_diplomatic_ocr_kit/profiles/villancicos_capilla_real",
+      "name": "villancicos_capilla_real",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796119875.487622,
+      "mtime_iso": "2026-12-01",
+      "birth_iso": "2026-12-01",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/airam_diplomatic_ocr_kit/profiles/villancicos_capilla_real",
+      "name": "villancicos_capilla_real",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796119875.487622,
+      "mtime_iso": "2026-12-01",
+      "birth_iso": "2026-12-01",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/airam_diplomatic_ocr_kit/profiles/theatre_siglo_oro",
+      "name": "theatre_siglo_oro",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796119874.393795,
+      "mtime_iso": "2026-12-01",
+      "birth_iso": "2026-12-01",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/airam_diplomatic_ocr_kit/profiles/theatre_siglo_oro",
+      "name": "theatre_siglo_oro",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796119874.393795,
+      "mtime_iso": "2026-12-01",
+      "birth_iso": "2026-12-01",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/airam_diplomatic_ocr_kit/models",
+      "name": "models",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796119870.3543725,
+      "mtime_iso": "2026-12-01",
+      "birth_iso": "2026-12-01",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/airam_diplomatic_ocr_kit/models",
+      "name": "models",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1796119870.3543725,
+      "mtime_iso": "2026-12-01",
+      "birth_iso": "2026-12-01",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/airam_diplomatic_ocr_kit",
+      "name": "airam_diplomatic_ocr_kit",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796119869.6210718,
+      "mtime_iso": "2026-12-01",
+      "birth_iso": "2026-12-01",
+      "children": 10,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/airam_diplomatic_ocr_kit",
+      "name": "airam_diplomatic_ocr_kit",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796119869.6210718,
+      "mtime_iso": "2026-12-01",
+      "birth_iso": "2026-12-01",
+      "children": 10,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/atorrente_villancicos/reviewer",
+      "name": "reviewer",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "manage.py"
+      ],
+      "mtime": 1796078213.4907508,
+      "mtime_iso": "2026-11-30",
+      "birth_iso": "2026-11-30",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/atorrente_ocr/reviewer",
+      "name": "reviewer",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "manage.py"
+      ],
+      "mtime": 1796078213.4907508,
+      "mtime_iso": "2026-11-30",
+      "birth_iso": "2026-11-30",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/airam_diplomatic_ocr_kit/profiles/villancicos_capilla_real/reviewer",
+      "name": "reviewer",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "manage.py"
+      ],
+      "mtime": 1796078213.0,
+      "mtime_iso": "2026-11-30",
+      "birth_iso": "2026-11-30",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/airam_diplomatic_ocr_kit/profiles/theatre_siglo_oro/reviewer",
+      "name": "reviewer",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "manage.py"
+      ],
+      "mtime": 1796034057.0,
+      "mtime_iso": "2026-11-30",
+      "birth_iso": "2026-11-30",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/CHORDIA/solfeo-train-pilot",
+      "name": "solfeo-train-pilot",
+      "area": "Documents/2026",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796032746.2691638,
+      "mtime_iso": "2026-11-30",
+      "birth_iso": "2026-11-30",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/chordia/solfeo-train-pilot",
+      "name": "solfeo-train-pilot",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1796032746.2691638,
+      "mtime_iso": "2026-11-30",
+      "birth_iso": "2026-11-30",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/CHORDIA/solfeo-capture-kit",
+      "name": "solfeo-capture-kit",
+      "area": "Documents/2026",
+      "markers": [
+        "package.json",
+        "readme"
+      ],
+      "mtime": 1795810415.0703242,
+      "mtime_iso": "2026-11-27",
+      "birth_iso": "2026-11-27",
+      "children": 11,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/chordia/solfeo-capture-kit",
+      "name": "solfeo-capture-kit",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "package.json",
+        "readme"
+      ],
+      "mtime": 1795810415.0703242,
+      "mtime_iso": "2026-11-27",
+      "birth_iso": "2026-11-27",
+      "children": 11,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/JAVIER_HUERTA",
+      "name": "JAVIER_HUERTA",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1795710010.9307668,
+      "mtime_iso": "2026-11-26",
+      "birth_iso": "2026-11-19",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AIRAM/airam/lexicon",
+      "name": "lexicon",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1795697208.9870946,
+      "mtime_iso": "2026-11-26",
+      "birth_iso": "2026-06-09",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/airam_micelio/airam/lexicon",
+      "name": "lexicon",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1795697208.9870946,
+      "mtime_iso": "2026-11-26",
+      "birth_iso": "2026-06-09",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AIRAM/airam/story",
+      "name": "story",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1795697207.745905,
+      "mtime_iso": "2026-11-26",
+      "birth_iso": "2026-06-17",
+      "children": 11,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/airam_micelio/airam/story",
+      "name": "story",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1795697207.745905,
+      "mtime_iso": "2026-11-26",
+      "birth_iso": "2026-06-17",
+      "children": 11,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AIRAM/airam/graph",
+      "name": "graph",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1795697207.7420661,
+      "mtime_iso": "2026-11-26",
+      "birth_iso": "2026-06-17",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/airam_micelio/airam/graph",
+      "name": "graph",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1795697207.7420661,
+      "mtime_iso": "2026-11-26",
+      "birth_iso": "2026-06-17",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/leximus_corpus/MONITOR",
+      "name": "MONITOR",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1795696947.4189687,
+      "mtime_iso": "2026-11-26",
+      "birth_iso": "2026-11-26",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/LEXIMUS_CORPUS/MONITOR",
+      "name": "MONITOR",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1795696947.4189687,
+      "mtime_iso": "2026-11-26",
+      "birth_iso": "2026-11-26",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AIRAM/airam",
+      "name": "airam",
+      "area": "Documents/2026",
+      "markers": [
+        "pyproject.toml"
+      ],
+      "mtime": 1795696144.8252895,
+      "mtime_iso": "2026-11-26",
+      "birth_iso": "2026-06-08",
+      "children": 35,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/airam_micelio/airam",
+      "name": "airam",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "pyproject.toml"
+      ],
+      "mtime": 1795696144.8252895,
+      "mtime_iso": "2026-11-26",
+      "birth_iso": "2026-06-08",
+      "children": 35,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/leximus_corpus/tools/mqtt_federico",
+      "name": "mqtt_federico",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "requirements.txt"
+      ],
+      "mtime": 1795622467.5398486,
+      "mtime_iso": "2026-11-25",
+      "birth_iso": "2026-11-25",
+      "children": 10,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/LEXIMUS_CORPUS/tools/mqtt_federico",
+      "name": "mqtt_federico",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "requirements.txt"
+      ],
+      "mtime": 1795622467.5398486,
+      "mtime_iso": "2026-11-25",
+      "birth_iso": "2026-11-25",
+      "children": 10,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/leximus_corpus/docs/inventario",
+      "name": "inventario",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1795603725.8543587,
+      "mtime_iso": "2026-11-25",
+      "birth_iso": "2026-11-16",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/LEXIMUS_CORPUS/docs/inventario",
+      "name": "inventario",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1795603725.8543587,
+      "mtime_iso": "2026-11-25",
+      "birth_iso": "2026-11-16",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/CHORDIA/PulseLAB",
+      "name": "PulseLAB",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1795524728.810862,
+      "mtime_iso": "2026-11-24",
+      "birth_iso": "2026-07-28",
+      "children": 15,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/chordia/PulseLAB",
+      "name": "PulseLAB",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1795524728.810862,
+      "mtime_iso": "2026-11-24",
+      "birth_iso": "2026-07-28",
+      "children": 15,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/CHORDIA/docs/knowledge",
+      "name": "knowledge",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1795520959.667965,
+      "mtime_iso": "2026-11-24",
+      "birth_iso": "2026-06-29",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/chordia/docs/knowledge",
+      "name": "knowledge",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1795520959.667965,
+      "mtime_iso": "2026-11-24",
+      "birth_iso": "2026-06-29",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CORPUS/MondoSonoro",
+      "name": "MondoSonoro",
+      "area": "Documents/CORPUS",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1795514788.022056,
+      "mtime_iso": "2026-11-24",
+      "birth_iso": "2026-11-15",
+      "children": 10,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CORPUS/MondoSonoro_preview/MondoSonoro",
+      "name": "MondoSonoro",
+      "area": "Documents/CORPUS",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1795439508.8408742,
+      "mtime_iso": "2026-11-23",
+      "birth_iso": "2026-11-23",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/AUTOMATIZACIONES/simotics",
+      "name": "simotics",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "git",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1795435627.17273,
+      "mtime_iso": "2026-11-23",
+      "birth_iso": "2026-10-05",
+      "children": 22,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/JAVIER_HUERTA/maravillas",
+      "name": "maravillas",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "manage.py",
+        "requirements.txt"
+      ],
+      "mtime": 1795277857.923807,
+      "mtime_iso": "2026-11-21",
+      "birth_iso": "2026-11-19",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Desktop/LexiMus_Gemini_OCR_MK16468_p1-5",
+      "name": "LexiMus_Gemini_OCR_MK16468_p1-5",
+      "area": "Desktop",
+      "markers": [],
+      "mtime": 1795000449.6082325,
+      "mtime_iso": "2026-11-18",
+      "birth_iso": "2026-11-18",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/LEXIMUS_CORPUS/MODELOS/v00_usal_leximus_beto_per/LexiMus-BETO-per-v1",
+      "name": "LexiMus-BETO-per-v1",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1794909555.642062,
+      "mtime_iso": "2026-11-17",
+      "birth_iso": "2026-11-17",
+      "children": 14,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/UCM/ICCMU/CORE",
+      "name": "CORE",
+      "area": "Documents/2025",
+      "markers": [
+        "Makefile",
+        "git",
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1794578461.3241487,
+      "mtime_iso": "2026-11-13",
+      "birth_iso": "2025-12-30",
+      "children": 82,
+      "in_studio_or_repos": true,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/leximus_corpus/DATASET_EXPLORER",
+      "name": "DATASET_EXPLORER",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1794577473.535712,
+      "mtime_iso": "2026-11-13",
+      "birth_iso": "2026-11-13",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/LEXIMUS_CORPUS/DATASET_EXPLORER",
+      "name": "DATASET_EXPLORER",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1794577473.535712,
+      "mtime_iso": "2026-11-13",
+      "birth_iso": "2026-11-13",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/COMEDIA_CORTESANA_PAGES/backups/20261112_095202",
+      "name": "20261112_095202",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1794477122.0717208,
+      "mtime_iso": "2026-11-12",
+      "birth_iso": "2026-11-12",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/RADIOMICELIO",
+      "name": "RADIOMICELIO",
+      "area": "Documents",
+      "markers": [],
+      "mtime": 1794323013.905765,
+      "mtime_iso": "2026-11-10",
+      "birth_iso": "2026-09-28",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/AUTOMATIZACIONES/LEXIMUS-CORPUS-API-AUDITORY/AUDITORIA_LEXIMUS_CORPUS/codigo",
+      "name": "codigo",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1793359505.248852,
+      "mtime_iso": "2026-10-30",
+      "birth_iso": "2026-10-30",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/COMEDIA26/comedia_cortesana",
+      "name": "comedia_cortesana",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1793359275.301424,
+      "mtime_iso": "2026-10-30",
+      "birth_iso": "2025-12-18",
+      "children": 78,
+      "in_studio_or_repos": true,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/leximus_corpus/data/TURNER",
+      "name": "TURNER",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1793268444.3742578,
+      "mtime_iso": "2026-10-29",
+      "birth_iso": "2026-09-09",
+      "children": 24,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/LEXIMUS_CORPUS/data/TURNER",
+      "name": "TURNER",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1793268444.3742578,
+      "mtime_iso": "2026-10-29",
+      "birth_iso": "2026-09-09",
+      "children": 24,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA",
+      "name": "UNED_CHORDIA",
+      "area": "Documents/CURSO_26_27",
+      "markers": [],
+      "mtime": 1792686268.3636053,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 10,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/ICCMU_ALL_WP",
+      "name": "ICCMU_ALL_WP",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792686044.837679,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-09-21",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/use-cases/when-in-rome",
+      "name": "when-in-rome",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.427475,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/use-cases",
+      "name": "use-cases",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.4273612,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 12,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/use-cases/time-aligned-positions",
+      "name": "time-aligned-positions",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.4273021,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/use-cases/roman-numeral-analysis",
+      "name": "roman-numeral-analysis",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.4271324,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/use-cases/notebooks",
+      "name": "notebooks",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.4269214,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/use-cases/key-modulation",
+      "name": "key-modulation",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.4259157,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/use-cases/jazzmus-berklee-dezrann",
+      "name": "jazzmus-berklee-dezrann",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.425626,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/use-cases/jazz-leadsheet",
+      "name": "jazz-leadsheet",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.4252717,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/use-cases/jazz-harmony-treebank",
+      "name": "jazz-harmony-treebank",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.425011,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/use-cases/interactive-melodic-analysis",
+      "name": "interactive-melodic-analysis",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.424248,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/use-cases/distant-listening-corpus",
+      "name": "distant-listening-corpus",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.4239364,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/use-cases/berklee-jazz",
+      "name": "berklee-jazz",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.4236813,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon",
+      "name": "hamon",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1792681478.4230647,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 17,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/publications",
+      "name": "publications",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.4229493,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/publications/ICCCM26",
+      "name": "ICCCM26",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.4225311,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/hamonpy",
+      "name": "hamonpy",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "pyproject.toml",
+        "readme"
+      ],
+      "mtime": 1792681478.4032743,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/grammar",
+      "name": "grammar",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.3957136,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/fixtures",
+      "name": "fixtures",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.388463,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 11,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/fixtures/analysis",
+      "name": "analysis",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.362104,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 28,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/examples",
+      "name": "examples",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.3600507,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/hamon/datasets",
+      "name": "datasets",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792681478.326897,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/chordia-visor",
+      "name": "chordia-visor",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1792679636.5467086,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/corpus",
+      "name": "corpus",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1792679636.5387144,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/corpus/wir",
+      "name": "wir",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792679635.3759847,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 1,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/corpus/chordia",
+      "name": "chordia",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792679635.3756125,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 1,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/Rule-Engine",
+      "name": "Rule-Engine",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1792679631.518233,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/demo-repository",
+      "name": "demo-repository",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "git",
+        "package.json",
+        "readme"
+      ],
+      "mtime": 1792679631.5151749,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/Rule-Engine/tests",
+      "name": "tests",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792679626.7191062,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/Rule-Engine/rule_engine/preprocessing",
+      "name": "preprocessing",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792679626.7176197,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/Rule-Engine/rule_engine/diachronic_analysis",
+      "name": "diachronic_analysis",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792679626.716664,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/Rule-Engine/corpus_preparation/wir",
+      "name": "wir",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792679626.7131982,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/Rule-Engine/corpus_preparation",
+      "name": "corpus_preparation",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792679626.7127404,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/functional-tonal-analyzer",
+      "name": "functional-tonal-analyzer",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "git",
+        "pyproject.toml",
+        "readme"
+      ],
+      "mtime": 1792679626.5124848,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/ADN-Musical",
+      "name": "ADN-Musical",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1792679626.5086381,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/Documentacion",
+      "name": "Documentacion",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1792679620.2177165,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/UNED_CHORDIA/HarmonyBERT",
+      "name": "HarmonyBERT",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1792679620.2021477,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/MUSIC_SHEETS/JOSQUIN_STANFORD_EDU",
+      "name": "JOSQUIN_STANFORD_EDU",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1792666925.0084226,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/MUSIC_SHEETS/JOSQUIN_STANFORD_EDU/jrp-original-scores",
+      "name": "jrp-original-scores",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "Makefile",
+        "git",
+        "readme"
+      ],
+      "mtime": 1792666351.5597653,
+      "mtime_iso": "2026-10-22",
+      "birth_iso": "2026-10-22",
+      "children": 29,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/AUTOMATIZACIONES/archivo-correo-iccmu",
+      "name": "archivo-correo-iccmu",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1791880043.7231278,
+      "mtime_iso": "2026-10-13",
+      "birth_iso": "2026-09-08",
+      "children": 34,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/teatrero_core/exports/constemad-demo",
+      "name": "constemad-demo",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1791418448.3236659,
+      "mtime_iso": "2026-10-08",
+      "birth_iso": "2026-07-31",
+      "children": 21,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/SCRAPPING_LEXIMUS/SCRAPPING_ritmo",
+      "name": "SCRAPPING_ritmo",
+      "area": "Documents/2026",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1790685328.7596374,
+      "mtime_iso": "2026-09-29",
+      "birth_iso": "2026-04-21",
+      "children": 25,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/SCRAPPING_LEXIMUS/SCRAPPING_SXVIII",
+      "name": "SCRAPPING_SXVIII",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1790685318.2795687,
+      "mtime_iso": "2026-09-29",
+      "birth_iso": "2026-09-23",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/SCRAPPING_LEXIMUS/SCRAPPING_scherzo",
+      "name": "SCRAPPING_scherzo",
+      "area": "Documents/2026",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1790685318.1067648,
+      "mtime_iso": "2026-09-29",
+      "birth_iso": "2026-05-19",
+      "children": 10,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/SCRAPPING_LEXIMUS/SCRAPPING_iberoamericana",
+      "name": "SCRAPPING_iberoamericana",
+      "area": "Documents/2026",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1790685317.8561316,
+      "mtime_iso": "2026-09-29",
+      "birth_iso": "2026-05-19",
+      "children": 10,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/SCRAPPING_LEXIMUS/SCRAPPING_LaMadruga_UMU",
+      "name": "SCRAPPING_LaMadruga_UMU",
+      "area": "Documents/2026",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1790685317.792289,
+      "mtime_iso": "2026-09-29",
+      "birth_iso": "2026-05-19",
+      "children": 10,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/SCRAPPING_LEXIMUS/SCRAPPING_caudernosJazz",
+      "name": "SCRAPPING_caudernosJazz",
+      "area": "Documents/2026",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1790685317.6911173,
+      "mtime_iso": "2026-09-29",
+      "birth_iso": "2026-05-04",
+      "children": 14,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/CHORDIA/PhraseLAB",
+      "name": "PhraseLAB",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1790594579.7805834,
+      "mtime_iso": "2026-09-28",
+      "birth_iso": "2026-07-28",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/chordia/PhraseLAB",
+      "name": "PhraseLAB",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1790594579.7805834,
+      "mtime_iso": "2026-09-28",
+      "birth_iso": "2026-07-28",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CORPUS/DIDONE",
+      "name": "DIDONE",
+      "area": "Documents/CORPUS",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1790588687.3493545,
+      "mtime_iso": "2026-09-28",
+      "birth_iso": "2026-09-28",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/RADIOMICELIO",
+      "name": "RADIOMICELIO",
+      "area": "Documents/2026",
+      "markers": [],
+      "mtime": 1790581821.4968133,
+      "mtime_iso": "2026-09-28",
+      "birth_iso": "2026-02-16",
+      "children": 7,
+      "in_studio_or_repos": true,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/teatrero_core/scripts/security",
+      "name": "security",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1790252797.7301977,
+      "mtime_iso": "2026-09-24",
+      "birth_iso": "2026-09-24",
+      "children": 10,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/teatrero_core/deploy/dinahosting",
+      "name": "dinahosting",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1790252771.1266682,
+      "mtime_iso": "2026-09-24",
+      "birth_iso": "2026-09-24",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/ICCMU_ALL_WP/sites/resoundproject",
+      "name": "resoundproject",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1790060476.0,
+      "mtime_iso": "2026-09-22",
+      "birth_iso": "2026-09-21",
+      "children": 23,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/ICCMU_ALL_WP/sites/mastergestioncultural",
+      "name": "mastergestioncultural",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1790034588.0,
+      "mtime_iso": "2026-09-22",
+      "birth_iso": "2026-09-21",
+      "children": 22,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/ICCMU_ALL_WP/sites/madmusic",
+      "name": "madmusic",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1789970182.0,
+      "mtime_iso": "2026-09-21",
+      "birth_iso": "2026-09-21",
+      "children": 23,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/ICCMU_ALL_WP/sites/iccmu",
+      "name": "iccmu",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1789943953.0,
+      "mtime_iso": "2026-09-21",
+      "birth_iso": "2026-09-21",
+      "children": 26,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/ICCMU_ALL_WP/sites/chordia",
+      "name": "chordia",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1789908530.0,
+      "mtime_iso": "2026-09-20",
+      "birth_iso": "2026-09-20",
+      "children": 21,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/ICCMU_ALL_WP/sites/leximus",
+      "name": "leximus",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1789907198.0,
+      "mtime_iso": "2026-09-20",
+      "birth_iso": "2026-09-20",
+      "children": 20,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/ICCMU_ALL_WP/sites/bethlehemorgan",
+      "name": "bethlehemorgan",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1789907160.0,
+      "mtime_iso": "2026-09-20",
+      "birth_iso": "2026-09-20",
+      "children": 21,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/ICCMU_ALL_WP/sites/didone",
+      "name": "didone",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1789899570.0,
+      "mtime_iso": "2026-09-20",
+      "birth_iso": "2026-09-20",
+      "children": 20,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/RADIO_MICELIO/MIDI",
+      "name": "MIDI",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1789898774.8299031,
+      "mtime_iso": "2026-09-20",
+      "birth_iso": "2026-09-18",
+      "children": 11,
+      "in_studio_or_repos": true,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/RADIO_MICELIO/MIDI/MIDI_app_logic_ui",
+      "name": "MIDI_app_logic_ui",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "requirements.txt"
+      ],
+      "mtime": 1789758655.495821,
+      "mtime_iso": "2026-09-18",
+      "birth_iso": "2026-09-18",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/COMEDIA26/comedia_cortesana/scripts",
+      "name": "scripts",
+      "area": "Documents/2025",
+      "markers": [
+        "requirements.txt"
+      ],
+      "mtime": 1789724568.8320436,
+      "mtime_iso": "2026-09-18",
+      "birth_iso": "2025-12-18",
+      "children": 39,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/ICCMU_ALL_WP/sites/farinellifestival",
+      "name": "farinellifestival",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1789682733.0,
+      "mtime_iso": "2026-09-18",
+      "birth_iso": "2026-09-18",
+      "children": 20,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/CHORDIA/CORPUS/michael_jackson",
+      "name": "michael_jackson",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1789657207.5730689,
+      "mtime_iso": "2026-09-17",
+      "birth_iso": "2026-09-17",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AIRAM_STUDIO/workspaces/chordia/CORPUS/michael_jackson",
+      "name": "michael_jackson",
+      "area": "Documents/AIRAM_STUDIO",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1789657207.5730689,
+      "mtime_iso": "2026-09-17",
+      "birth_iso": "2026-09-17",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/VIDEO_MICELIO/suit-fx",
+      "name": "suit-fx",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "git",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1789489269.6168952,
+      "mtime_iso": "2026-09-15",
+      "birth_iso": "2026-09-15",
+      "children": 7,
+      "in_studio_or_repos": true,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/VIDEO_MICELIO/suit-fx/docs/gallery",
+      "name": "gallery",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1789489229.7792678,
+      "mtime_iso": "2026-09-15",
+      "birth_iso": "2026-09-15",
+      "children": 11,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/MCI/MCI-harmony-stress-fixtures",
+      "name": "MCI-harmony-stress-fixtures",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1789040513.241206,
+      "mtime_iso": "2026-09-10",
+      "birth_iso": "2026-09-10",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/STUDIO Z",
+      "name": "STUDIO Z",
+      "area": "Documents/2026",
+      "markers": [],
+      "mtime": 1788992785.1598673,
+      "mtime_iso": "2026-09-10",
+      "birth_iso": "2026-08-20",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/OSAP_CRAWLING/IMI",
+      "name": "IMI",
+      "area": "Documents/2026",
+      "markers": [
+        "Dockerfile",
+        "compose",
+        "pyproject.toml",
+        "readme"
+      ],
+      "mtime": 1788344107.153366,
+      "mtime_iso": "2026-09-02",
+      "birth_iso": "2026-09-01",
+      "children": 17,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/OSAP_CRAWLING",
+      "name": "OSAP_CRAWLING",
+      "area": "Documents/2026",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1788332708.1136317,
+      "mtime_iso": "2026-09-02",
+      "birth_iso": "2026-08-31",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/OSAP_CRAWLING/entrega",
+      "name": "entrega",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1788263863.6851578,
+      "mtime_iso": "2026-09-01",
+      "birth_iso": "2026-09-01",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/ICCMU_MUSIC_INDEX",
+      "name": "ICCMU_MUSIC_INDEX",
+      "area": "Documents/2026",
+      "markers": [
+        "Dockerfile",
+        "compose",
+        "pyproject.toml",
+        "readme"
+      ],
+      "mtime": 1788263813.630701,
+      "mtime_iso": "2026-09-01",
+      "birth_iso": "2026-09-01",
+      "children": 16,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/FOTOS Y VIDEOS IVAN/fotolab",
+      "name": "fotolab",
+      "area": "Documents/FOTOS Y VIDEOS IVAN",
+      "markers": [
+        "git",
+        "pyproject.toml"
+      ],
+      "mtime": 1788171845.6643784,
+      "mtime_iso": "2026-08-31",
+      "birth_iso": "2026-08-31",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AUTO-WP/TeatreroDocker/site",
+      "name": "site",
+      "area": "Documents/AUTO-WP",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1785497162.5094037,
+      "mtime_iso": "2026-07-31",
+      "birth_iso": "2026-07-30",
+      "children": 29,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/teatrero_core/DEMO",
+      "name": "DEMO",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1785492438.7082274,
+      "mtime_iso": "2026-07-31",
+      "birth_iso": "2026-03-05",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AUTO-WP/TeatreroDocker",
+      "name": "TeatreroDocker",
+      "area": "Documents/AUTO-WP",
+      "markers": [],
+      "mtime": 1785411614.5868084,
+      "mtime_iso": "2026-07-30",
+      "birth_iso": "2026-07-30",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/ANTIINCENDIOS/ALERTAS",
+      "name": "ALERTAS",
+      "area": "Documents/ANTIINCENDIOS",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1784904011.1322916,
+      "mtime_iso": "2026-07-24",
+      "birth_iso": "2026-07-24",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/ANTIINCENDIOS",
+      "name": "ANTIINCENDIOS",
+      "area": "Documents",
+      "markers": [
+        "manage.py",
+        "requirements.txt"
+      ],
+      "mtime": 1784900692.4931092,
+      "mtime_iso": "2026-07-24",
+      "birth_iso": "2026-07-24",
+      "children": 11,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/ANTIINCENDIOS/ALERTAS/ejemplo",
+      "name": "ejemplo",
+      "area": "Documents/ANTIINCENDIOS",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1784900321.789098,
+      "mtime_iso": "2026-07-24",
+      "birth_iso": "2026-07-24",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/ANTIINCENDIOS/CORE",
+      "name": "CORE",
+      "area": "Documents/ANTIINCENDIOS",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1784899629.8089688,
+      "mtime_iso": "2026-07-24",
+      "birth_iso": "2026-07-24",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/ANTIINCENDIOS/CORE/ejemplo",
+      "name": "ejemplo",
+      "area": "Documents/ANTIINCENDIOS",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1784899617.118842,
+      "mtime_iso": "2026-07-24",
+      "birth_iso": "2026-07-24",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/UCM/ICCMU/CORE/leximus_app",
+      "name": "leximus_app",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1784715190.4956603,
+      "mtime_iso": "2026-07-22",
+      "birth_iso": "2026-06-15",
+      "children": 26,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/jazz21/site",
+      "name": "site",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1783938052.9118154,
+      "mtime_iso": "2026-07-13",
+      "birth_iso": "2026-06-24",
+      "children": 12,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CODE/jazz21/site",
+      "name": "site",
+      "area": "Documents/CODE",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1783938052.9118154,
+      "mtime_iso": "2026-07-13",
+      "birth_iso": "2026-06-24",
+      "children": 12,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/jazz21/web",
+      "name": "web",
+      "area": "Documents/2026",
+      "markers": [
+        "manage.py",
+        "requirements.txt"
+      ],
+      "mtime": 1783930646.1611826,
+      "mtime_iso": "2026-07-13",
+      "birth_iso": "2026-06-29",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CODE/jazz21/web",
+      "name": "web",
+      "area": "Documents/CODE",
+      "markers": [
+        "manage.py",
+        "requirements.txt"
+      ],
+      "mtime": 1783930646.1611826,
+      "mtime_iso": "2026-07-13",
+      "birth_iso": "2026-06-29",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/CORE_RadioMicelio",
+      "name": "CORE_RadioMicelio",
+      "area": "Documents/2026",
+      "markers": [
+        "Dockerfile",
+        "compose",
+        "git",
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1783858746.2433672,
+      "mtime_iso": "2026-07-12",
+      "birth_iso": "2026-06-22",
+      "children": 27,
+      "in_studio_or_repos": true,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/teatrero_core/1_TCE_SXXI",
+      "name": "1_TCE_SXXI",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1783596022.60008,
+      "mtime_iso": "2026-07-09",
+      "birth_iso": "2026-03-05",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/RM_APP/GAME/ik_lab",
+      "name": "ik_lab",
+      "area": "Documents/2026",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1783507462.0280473,
+      "mtime_iso": "2026-07-08",
+      "birth_iso": "2026-07-08",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/RM_APP",
+      "name": "RM_APP",
+      "area": "Documents/2026",
+      "markers": [
+        "git",
+        "manage.py",
+        "requirements.txt"
+      ],
+      "mtime": 1783506297.652155,
+      "mtime_iso": "2026-07-08",
+      "birth_iso": "2026-06-12",
+      "children": 22,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/RADIOMICELIO/FULL_STORY",
+      "name": "FULL_STORY",
+      "area": "Documents/2026",
+      "markers": [
+        "git",
+        "manage.py",
+        "requirements.txt"
+      ],
+      "mtime": 1783070829.899945,
+      "mtime_iso": "2026-07-03",
+      "birth_iso": "2026-05-18",
+      "children": 16,
+      "in_studio_or_repos": true,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/CORE_TEATRERO",
+      "name": "CORE_TEATRERO",
+      "area": "Documents/2026",
+      "markers": [
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1782995877.0750225,
+      "mtime_iso": "2026-07-02",
+      "birth_iso": "2026-03-05",
+      "children": 19,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/CORE_TEATRERO/3_TEATRERO_CONST",
+      "name": "3_TEATRERO_CONST",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1782989622.999912,
+      "mtime_iso": "2026-07-02",
+      "birth_iso": "2026-03-05",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/CORE_TEATRERO/3_TEATRERO_CONST/DATA",
+      "name": "DATA",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1782987916.3838303,
+      "mtime_iso": "2026-07-02",
+      "birth_iso": "2026-03-05",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/CORE_TEATRERO/5_MAPA_EDITORIALES",
+      "name": "5_MAPA_EDITORIALES",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1782982854.6338031,
+      "mtime_iso": "2026-07-02",
+      "birth_iso": "2026-03-05",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/teatrero_core/5_MAPA_EDITORIALES",
+      "name": "5_MAPA_EDITORIALES",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1782982854.6338031,
+      "mtime_iso": "2026-07-02",
+      "birth_iso": "2026-03-05",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/CORE_TEATRERO/5_MAPA_EDITORIALES/DATA",
+      "name": "DATA",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1782982837.8791995,
+      "mtime_iso": "2026-07-02",
+      "birth_iso": "2026-03-05",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/teatrero_core/5_MAPA_EDITORIALES/DATA",
+      "name": "DATA",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1782982837.8791995,
+      "mtime_iso": "2026-07-02",
+      "birth_iso": "2026-03-05",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/CORE_TEATRERO/4_MAPA_FESTIVALES",
+      "name": "4_MAPA_FESTIVALES",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1782982484.8541446,
+      "mtime_iso": "2026-07-02",
+      "birth_iso": "2026-03-05",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/teatrero_core/4_MAPA_FESTIVALES",
+      "name": "4_MAPA_FESTIVALES",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1782982484.8541443,
+      "mtime_iso": "2026-07-02",
+      "birth_iso": "2026-03-05",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/CORE_TEATRERO/4_MAPA_FESTIVALES/DATA",
+      "name": "DATA",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1782982468.7542505,
+      "mtime_iso": "2026-07-02",
+      "birth_iso": "2026-03-05",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/teatrero_core/4_MAPA_FESTIVALES/DATA",
+      "name": "DATA",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1782982468.7542505,
+      "mtime_iso": "2026-07-02",
+      "birth_iso": "2026-03-05",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/CORE_TEATRERO/2_TEATRO_MAP",
+      "name": "2_TEATRO_MAP",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1782981833.050042,
+      "mtime_iso": "2026-07-02",
+      "birth_iso": "2026-03-05",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/teatrero_core/2_TEATRO_MAP",
+      "name": "2_TEATRO_MAP",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1782981833.050042,
+      "mtime_iso": "2026-07-02",
+      "birth_iso": "2026-03-05",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/CORE_TEATRERO/2_TEATRO_MAP/DATA",
+      "name": "DATA",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1782981796.6331263,
+      "mtime_iso": "2026-07-02",
+      "birth_iso": "2026-03-05",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/teatrero_core/2_TEATRO_MAP/DATA",
+      "name": "DATA",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1782981796.6331263,
+      "mtime_iso": "2026-07-02",
+      "birth_iso": "2026-03-05",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/CORE_TEATRERO/1_TCE_SXXI",
+      "name": "1_TCE_SXXI",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1782981423.6295645,
+      "mtime_iso": "2026-07-02",
+      "birth_iso": "2026-03-05",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CODE",
+      "name": "CODE",
+      "area": "Documents",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1782300976.0440016,
+      "mtime_iso": "2026-06-24",
+      "birth_iso": "2026-06-24",
+      "children": 1,
+      "in_studio_or_repos": true,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/jazz21_bak",
+      "name": "jazz21_bak",
+      "area": "Documents/2026",
+      "markers": [
+        "git",
+        "pyproject.toml",
+        "readme"
+      ],
+      "mtime": 1782300554.5122619,
+      "mtime_iso": "2026-06-24",
+      "birth_iso": "2026-06-24",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/UCM/ICCMU/CORE/MAEZTU",
+      "name": "MAEZTU",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1782119834.304235,
+      "mtime_iso": "2026-06-22",
+      "birth_iso": "2026-05-27",
+      "children": 25,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/armoniaModal",
+      "name": "armoniaModal",
+      "area": "Documents/2026",
+      "markers": [
+        "git",
+        "manage.py",
+        "requirements.txt"
+      ],
+      "mtime": 1781000973.836951,
+      "mtime_iso": "2026-06-09",
+      "birth_iso": "2026-05-04",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/METRICS_ALL",
+      "name": "METRICS_ALL",
+      "area": "Documents/2026",
+      "markers": [
+        "git",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1780651890.3184202,
+      "mtime_iso": "2026-06-05",
+      "birth_iso": "2026-05-11",
+      "children": 21,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/UCM/ICCMU/CORE/canonical",
+      "name": "canonical",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1780574449.0941641,
+      "mtime_iso": "2026-06-04",
+      "birth_iso": "2026-06-04",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/METRICS_ALL/CONCIERTOS-TEATROS/canonical",
+      "name": "canonical",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1780574179.3887405,
+      "mtime_iso": "2026-06-04",
+      "birth_iso": "2026-06-02",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/METRICS_ALL/TEATROS/canonical",
+      "name": "canonical",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1780393812.684372,
+      "mtime_iso": "2026-06-02",
+      "birth_iso": "2026-06-02",
+      "children": 1,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/StudioRADIOMICELIO",
+      "name": "StudioRADIOMICELIO",
+      "area": "Documents/2026",
+      "markers": [],
+      "mtime": 1779648153.4713502,
+      "mtime_iso": "2026-05-24",
+      "birth_iso": "2026-01-30",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/MUSIC_TO_AIFF",
+      "name": "MUSIC_TO_AIFF",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1778236550.772572,
+      "mtime_iso": "2026-05-08",
+      "birth_iso": "2026-05-07",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/COMPONER",
+      "name": "COMPONER",
+      "area": "Documents/2026",
+      "markers": [
+        "manage.py",
+        "requirements.txt"
+      ],
+      "mtime": 1777889554.573379,
+      "mtime_iso": "2026-05-04",
+      "birth_iso": "2026-05-04",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/SONARE",
+      "name": "SONARE",
+      "area": "Documents/2026",
+      "markers": [
+        "git",
+        "manage.py",
+        "readme"
+      ],
+      "mtime": 1776766632.9499266,
+      "mtime_iso": "2026-04-21",
+      "birth_iso": "2026-03-09",
+      "children": 22,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/LEXIMUS",
+      "name": "LEXIMUS",
+      "area": "Documents/2026",
+      "markers": [],
+      "mtime": 1776255305.785281,
+      "mtime_iso": "2026-04-15",
+      "birth_iso": "2026-02-04",
+      "children": 8,
+      "in_studio_or_repos": true,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/LEXIMUS/AKAL/EXTRACCION_5.0",
+      "name": "EXTRACCION_5.0",
+      "area": "Documents/2026",
+      "markers": [
+        "requirements.txt"
+      ],
+      "mtime": 1776251318.436641,
+      "mtime_iso": "2026-04-15",
+      "birth_iso": "2026-03-17",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/LEXIMUS_APP/staticfiles/admin/img",
+      "name": "img",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1776176628.1603913,
+      "mtime_iso": "2026-04-14",
+      "birth_iso": "2026-04-14",
+      "children": 22,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/LEXIMUS/AKAL/SCRIPTS",
+      "name": "SCRIPTS",
+      "area": "Documents/2026",
+      "markers": [
+        "requirements.txt"
+      ],
+      "mtime": 1775842444.9729187,
+      "mtime_iso": "2026-04-10",
+      "birth_iso": "2026-02-04",
+      "children": 16,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/RADIOMICELIO/UNIVERSOII/ALTER_/gh_pages_mvp",
+      "name": "gh_pages_mvp",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1775564072.4519289,
+      "mtime_iso": "2026-04-07",
+      "birth_iso": "2026-04-07",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/RADIOMICELIO/UNIVERSOII/ALTER_/django_mvp",
+      "name": "django_mvp",
+      "area": "Documents/2026",
+      "markers": [
+        "manage.py",
+        "readme"
+      ],
+      "mtime": 1775563120.9026418,
+      "mtime_iso": "2026-04-07",
+      "birth_iso": "2026-04-07",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/LEXIMUS/AKAL/AKAL_T",
+      "name": "AKAL_T",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1774349290.4700093,
+      "mtime_iso": "2026-03-24",
+      "birth_iso": "2025-12-22",
+      "children": 35,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/LEXIMUS/AKAL/AKAL_API",
+      "name": "AKAL_API",
+      "area": "Documents/2026",
+      "markers": [
+        "requirements.txt"
+      ],
+      "mtime": 1773836513.613822,
+      "mtime_iso": "2026-03-18",
+      "birth_iso": "2026-03-18",
+      "children": 11,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/LEXIMUS/AKAL/EXTRACCION_5.0/GPT",
+      "name": "GPT",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1773742441.6751285,
+      "mtime_iso": "2026-03-17",
+      "birth_iso": "2026-03-17",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/LEXIMUS/AKAL/EXTRACCION_5.0/DOCX",
+      "name": "DOCX",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1773739049.7844946,
+      "mtime_iso": "2026-03-17",
+      "birth_iso": "2026-03-17",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/LEXIMUS/AKAL/EXTRACCION_3.0",
+      "name": "EXTRACCION_3.0",
+      "area": "Documents/2026",
+      "markers": [
+        "requirements.txt"
+      ],
+      "mtime": 1773664825.0427735,
+      "mtime_iso": "2026-03-16",
+      "birth_iso": "2026-03-16",
+      "children": 12,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/IVAN-RM",
+      "name": "IVAN-RM",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1773235129.3848798,
+      "mtime_iso": "2026-03-11",
+      "birth_iso": "2026-03-11",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/LEXIMUS/AKAL/AKAL_T/lemario_editor",
+      "name": "lemario_editor",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1773233576.8066976,
+      "mtime_iso": "2026-03-11",
+      "birth_iso": "2026-03-11",
+      "children": 14,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/RADIOMICELIO/ctr_cvlt",
+      "name": "ctr_cvlt",
+      "area": "Documents/2026",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1773151913.0888007,
+      "mtime_iso": "2026-03-10",
+      "birth_iso": "2026-03-09",
+      "children": 16,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/LEXIMUS/HARVARD/HARDVARD_T",
+      "name": "HARDVARD_T",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1773133857.8316534,
+      "mtime_iso": "2026-03-10",
+      "birth_iso": "2025-12-22",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/SONARE_BACK_SURE",
+      "name": "SONARE_BACK_SURE",
+      "area": "Documents/2026",
+      "markers": [
+        "git",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1773049724.8489716,
+      "mtime_iso": "2026-03-09",
+      "birth_iso": "2025-06-23",
+      "children": 12,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/UCM/ICCMU/ICCMULOGS",
+      "name": "ICCMULOGS",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1772714986.8298705,
+      "mtime_iso": "2026-03-05",
+      "birth_iso": "2026-03-05",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/CORE_TEATRERO/DEMO",
+      "name": "DEMO",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1772709600.0596137,
+      "mtime_iso": "2026-03-05",
+      "birth_iso": "2026-03-05",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/CORE_TEATRERO/1_TCE_SXXI/tcexxi",
+      "name": "tcexxi",
+      "area": "Documents/2026",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1772704397.3703568,
+      "mtime_iso": "2026-03-05",
+      "birth_iso": "2026-03-05",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/QUARK_OLIVA",
+      "name": "QUARK_OLIVA",
+      "area": "Documents/2026",
+      "markers": [
+        "requirements.txt"
+      ],
+      "mtime": 1772623368.5592823,
+      "mtime_iso": "2026-03-04",
+      "birth_iso": "2026-03-04",
+      "children": 21,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/RADIOMICELIO/UNIVERSOII/HARMONIC_LAB__",
+      "name": "HARMONIC_LAB__",
+      "area": "Documents/2026",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1772616606.2122145,
+      "mtime_iso": "2026-03-04",
+      "birth_iso": "2026-03-04",
+      "children": 11,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/RADIOMICELIO/UNIVERSOII/HARMONIC_LAB__/VIDEO_GLITCH",
+      "name": "VIDEO_GLITCH",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1772616606.204591,
+      "mtime_iso": "2026-03-04",
+      "birth_iso": "2026-03-04",
+      "children": 27,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/universo",
+      "name": "universo",
+      "area": "Documents/2026",
+      "markers": [
+        "git",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1772616456.6420622,
+      "mtime_iso": "2026-03-04",
+      "birth_iso": "2026-01-02",
+      "children": 35,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/LEXIMUS/HARVARD/SCRIPTS",
+      "name": "SCRIPTS",
+      "area": "Documents/2026",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1772026213.6361172,
+      "mtime_iso": "2026-02-25",
+      "birth_iso": "2026-02-11",
+      "children": 12,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/LEXIMUS_APP/categoria_system_docs/musical-classes-adapted",
+      "name": "musical-classes-adapted",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1771936183.5259154,
+      "mtime_iso": "2026-02-24",
+      "birth_iso": "2026-02-24",
+      "children": 14,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/RADIOMICELIO/harmonic-lab",
+      "name": "harmonic-lab",
+      "area": "Documents/2026",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1771934281.0028493,
+      "mtime_iso": "2026-02-24",
+      "birth_iso": "2026-02-24",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/RADIOMICELIO/UNIVERSOII/universoI",
+      "name": "universoI",
+      "area": "Documents/2026",
+      "markers": [
+        "git",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1771419249.555574,
+      "mtime_iso": "2026-02-18",
+      "birth_iso": "2026-02-18",
+      "children": 25,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/CHORDIA copia",
+      "name": "CHORDIA copia",
+      "area": "Documents/2026",
+      "markers": [
+        "requirements.txt"
+      ],
+      "mtime": 1770978201.28144,
+      "mtime_iso": "2026-02-13",
+      "birth_iso": "2026-02-04",
+      "children": 13,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/LEXIMUS/HARVARD",
+      "name": "HARVARD",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1770806464.5845122,
+      "mtime_iso": "2026-02-11",
+      "birth_iso": "2025-12-22",
+      "children": 11,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/DZ_DIDONE/correos",
+      "name": "correos",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1770631074.6815786,
+      "mtime_iso": "2026-02-09",
+      "birth_iso": "2026-02-09",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/ICCMULOGS",
+      "name": "ICCMULOGS",
+      "area": "Documents/2026",
+      "markers": [
+        "git",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1770371781.4739528,
+      "mtime_iso": "2026-02-06",
+      "birth_iso": "2026-02-06",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/AUTOMATIZACIONES/CSUC_LLUIS",
+      "name": "CSUC_LLUIS",
+      "area": "Documents/2026",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1770210478.795867,
+      "mtime_iso": "2026-02-04",
+      "birth_iso": "2026-02-04",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/TCE-XXI",
+      "name": "TCE-XXI",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1770125528.5090597,
+      "mtime_iso": "2026-02-03",
+      "birth_iso": "2026-01-15",
+      "children": 11,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/MONEY/etl",
+      "name": "etl",
+      "area": "Documents/2026",
+      "markers": [
+        "requirements.txt"
+      ],
+      "mtime": 1770116140.3239968,
+      "mtime_iso": "2026-02-03",
+      "birth_iso": "2026-02-03",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/TCE-XXI/_backup_scripts",
+      "name": "_backup_scripts",
+      "area": "Documents/2026",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1768482565.6733854,
+      "mtime_iso": "2026-01-15",
+      "birth_iso": "2026-01-15",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/TCE-XXI/scripts",
+      "name": "scripts",
+      "area": "Documents/2026",
+      "markers": [
+        "requirements.txt"
+      ],
+      "mtime": 1768479573.4270344,
+      "mtime_iso": "2026-01-15",
+      "birth_iso": "2026-01-15",
+      "children": 14,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/VELEZ/TCE-XXI/DATA",
+      "name": "DATA",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1768470834.8674278,
+      "mtime_iso": "2026-01-15",
+      "birth_iso": "2026-01-15",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2026/universo/data/tablaturas",
+      "name": "tablaturas",
+      "area": "Documents/2026",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1767877082.20176,
+      "mtime_iso": "2026-01-08",
+      "birth_iso": "2026-01-08",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/RM/universo",
+      "name": "universo",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1767315338.227774,
+      "mtime_iso": "2026-01-02",
+      "birth_iso": "2025-12-09",
+      "children": 22,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ICCMU_PROYECTOS",
+      "name": "ICCMU_PROYECTOS",
+      "area": "Documents/2025",
+      "markers": [
+        "Makefile",
+        "git",
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1767011709.6418393,
+      "mtime_iso": "2025-12-29",
+      "birth_iso": "2025-12-09",
+      "children": 36,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/JULIO VELEZ/CONSTEMAD/constemad",
+      "name": "constemad",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1766138465.866313,
+      "mtime_iso": "2025-12-19",
+      "birth_iso": "2025-12-19",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/JULIO VELEZ/CONSTEMAD/teatreroMAP",
+      "name": "teatreroMAP",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1766137458.9864392,
+      "mtime_iso": "2025-12-19",
+      "birth_iso": "2025-12-19",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/COMEDIA26/comedia_cortesana/filtro_basico",
+      "name": "filtro_basico",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1766056303.7973058,
+      "mtime_iso": "2025-12-18",
+      "birth_iso": "2025-12-18",
+      "children": 20,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/DELIA_DJANGO",
+      "name": "DELIA_DJANGO",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1766056016.783267,
+      "mtime_iso": "2025-12-18",
+      "birth_iso": "2025-10-02",
+      "children": 123,
+      "in_studio_or_repos": true,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/DELIA_DJANGO/scripts",
+      "name": "scripts",
+      "area": "Documents/2025",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1766055322.452615,
+      "mtime_iso": "2025-12-18",
+      "birth_iso": "2025-10-02",
+      "children": 44,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/comedia_cortesana_pr/scripts",
+      "name": "scripts",
+      "area": "Documents/2025",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1766054440.465318,
+      "mtime_iso": "2025-12-18",
+      "birth_iso": "2025-12-18",
+      "children": 23,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/comedia_cortesana_pr",
+      "name": "comedia_cortesana_pr",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1766054439.6113334,
+      "mtime_iso": "2025-12-18",
+      "birth_iso": "2025-12-18",
+      "children": 74,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/LEXIMUS/LEXIMUS_DJANGO",
+      "name": "LEXIMUS_DJANGO",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1766052472.0834994,
+      "mtime_iso": "2025-12-18",
+      "birth_iso": "2025-09-16",
+      "children": 95,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/Judith/SONARE",
+      "name": "SONARE",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1765793673.7781267,
+      "mtime_iso": "2025-12-15",
+      "birth_iso": "2025-12-15",
+      "children": 16,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ICCMU_PROYECTOS/staticfiles/admin/img",
+      "name": "img",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1765365831.0880613,
+      "mtime_iso": "2025-12-10",
+      "birth_iso": "2025-12-10",
+      "children": 22,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/FONDOS",
+      "name": "FONDOS",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1765275737.0264635,
+      "mtime_iso": "2025-12-09",
+      "birth_iso": "2025-03-03",
+      "children": 12,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/DELIA_DJANGO/filtro_basico",
+      "name": "filtro_basico",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1764945493.5025687,
+      "mtime_iso": "2025-12-05",
+      "birth_iso": "2025-10-30",
+      "children": 20,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/DELIA_DJANGO/data/fuentesix",
+      "name": "fuentesix",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1764944636.1874964,
+      "mtime_iso": "2025-12-05",
+      "birth_iso": "2025-10-02",
+      "children": 41,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/DELIA_DJANGO/comedia_cortesana/scripts",
+      "name": "scripts",
+      "area": "Documents/2025",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1764931530.3474138,
+      "mtime_iso": "2025-12-05",
+      "birth_iso": "2025-11-14",
+      "children": 23,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/comedia_cortesana_clean",
+      "name": "comedia_cortesana_clean",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1764860998.216467,
+      "mtime_iso": "2025-12-04",
+      "birth_iso": "2025-12-04",
+      "children": 75,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/comedia_cortesana_clean/scripts",
+      "name": "scripts",
+      "area": "Documents/2025",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1764839561.0453749,
+      "mtime_iso": "2025-12-04",
+      "birth_iso": "2025-12-04",
+      "children": 26,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/RM/RADIOMICELIO.ES/PDF_TO_IMP",
+      "name": "PDF_TO_IMP",
+      "area": "Documents/2025",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1764252842.4398086,
+      "mtime_iso": "2025-11-27",
+      "birth_iso": "2025-11-26",
+      "children": 12,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/MARIA VILLAMIL",
+      "name": "MARIA VILLAMIL",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1764075463.927787,
+      "mtime_iso": "2025-11-25",
+      "birth_iso": "2025-11-21",
+      "children": 21,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/JULIO VELEZ",
+      "name": "JULIO VELEZ",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1762507376.233963,
+      "mtime_iso": "2025-11-07",
+      "birth_iso": "2025-02-20",
+      "children": 10,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/DELIA_DJANGO/Sin título/comedia_cortesana",
+      "name": "comedia_cortesana",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1761905997.2201018,
+      "mtime_iso": "2025-10-31",
+      "birth_iso": "2025-10-31",
+      "children": 10,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/RM/RADIOMICELIO.ES/radiomicelio_project",
+      "name": "radiomicelio_project",
+      "area": "Documents/2025",
+      "markers": [
+        "compose",
+        "git",
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1761747387.1891835,
+      "mtime_iso": "2025-10-29",
+      "birth_iso": "2025-09-18",
+      "children": 33,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/YO",
+      "name": "YO",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1760355269.940465,
+      "mtime_iso": "2025-10-13",
+      "birth_iso": "2025-10-07",
+      "children": 17,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/YO/categoria_system_docs/musical-classes-adapted",
+      "name": "musical-classes-adapted",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1760355197.1095843,
+      "mtime_iso": "2025-10-13",
+      "birth_iso": "2025-10-13",
+      "children": 14,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/LEXIMUS/LEXIMUS_DJANGO/categoria_system_docs/musical-classes-adapted",
+      "name": "musical-classes-adapted",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1760355197.0,
+      "mtime_iso": "2025-10-13",
+      "birth_iso": "2025-10-13",
+      "children": 14,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/YO/categoria_system_docs",
+      "name": "categoria_system_docs",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1760352790.8482616,
+      "mtime_iso": "2025-10-13",
+      "birth_iso": "2025-10-13",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/SONARE_DJANGO",
+      "name": "SONARE_DJANGO",
+      "area": "Documents/2025",
+      "markers": [
+        "manage.py"
+      ],
+      "mtime": 1759748719.694537,
+      "mtime_iso": "2025-10-06",
+      "birth_iso": "2025-10-06",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/SONARE",
+      "name": "SONARE",
+      "area": "Documents/2025",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1759748422.246514,
+      "mtime_iso": "2025-10-06",
+      "birth_iso": "2025-06-23",
+      "children": 12,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/FINANCIACION_SEARCH",
+      "name": "FINANCIACION_SEARCH",
+      "area": "Documents/2025",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1759741613.8864565,
+      "mtime_iso": "2025-10-06",
+      "birth_iso": "2025-10-06",
+      "children": 66,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/DELIA_DJANGO/docs/backup",
+      "name": "backup",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1759411780.6631622,
+      "mtime_iso": "2025-10-02",
+      "birth_iso": "2025-10-02",
+      "children": 1,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/DELIA_DJANGO/FUENTESXI_backup",
+      "name": "FUENTESXI_backup",
+      "area": "Documents/2025",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1759397177.435822,
+      "mtime_iso": "2025-10-02",
+      "birth_iso": "2025-10-02",
+      "children": 23,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/DELIA_DJANGO/CATCOM_backup/E",
+      "name": "E",
+      "area": "Documents/2025",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1759396816.3685164,
+      "mtime_iso": "2025-10-02",
+      "birth_iso": "2025-10-02",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/DELIA/ETL/E",
+      "name": "E",
+      "area": "Documents/2025",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1759395831.110364,
+      "mtime_iso": "2025-10-02",
+      "birth_iso": "2025-05-22",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/RESOUND",
+      "name": "RESOUND",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1759306476.9610493,
+      "mtime_iso": "2025-10-01",
+      "birth_iso": "2025-09-24",
+      "children": 40,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/DELIA",
+      "name": "DELIA",
+      "area": "Documents/2025",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1758872707.8231597,
+      "mtime_iso": "2025-09-26",
+      "birth_iso": "2025-05-22",
+      "children": 75,
+      "in_studio_or_repos": true,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/LEXIMUS/LEXIMUS_V1",
+      "name": "LEXIMUS_V1",
+      "area": "Documents/2025",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1758232826.042671,
+      "mtime_iso": "2025-09-19",
+      "birth_iso": "2025-07-08",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/LEXIMUS/LEXIMUS_V1/leximus_django_new",
+      "name": "leximus_django_new",
+      "area": "Documents/2025",
+      "markers": [
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1758013937.9266253,
+      "mtime_iso": "2025-09-16",
+      "birth_iso": "2025-09-16",
+      "children": 15,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/RM/RADIOMICELIO.ES/capitulo1/backend",
+      "name": "backend",
+      "area": "Documents/2025",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1757551680.486078,
+      "mtime_iso": "2025-09-11",
+      "birth_iso": "2025-09-11",
+      "children": 11,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/RM/RADIOMICELIO.ES/capitulo1",
+      "name": "capitulo1",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1757551422.4981284,
+      "mtime_iso": "2025-09-11",
+      "birth_iso": "2025-09-11",
+      "children": 14,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/RM/WEB",
+      "name": "WEB",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1757066291.1514702,
+      "mtime_iso": "2025-09-05",
+      "birth_iso": "2025-01-26",
+      "children": 14,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/CLARIAH-SIMO",
+      "name": "CLARIAH-SIMO",
+      "area": "Documents/2025",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1756978202.1124446,
+      "mtime_iso": "2025-09-04",
+      "birth_iso": "2025-09-04",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Desktop/testUnityWeb",
+      "name": "testUnityWeb",
+      "area": "Desktop",
+      "markers": [],
+      "mtime": 1756721984.9388258,
+      "mtime_iso": "2025-09-01",
+      "birth_iso": "2023-06-15",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/LEXIMUS/LEXIMUS_V1/WP",
+      "name": "WP",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1753256696.02709,
+      "mtime_iso": "2025-07-23",
+      "birth_iso": "2025-07-23",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/DELIA/FROM LEXIMUS",
+      "name": "FROM LEXIMUS",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1752133655.0309618,
+      "mtime_iso": "2025-07-10",
+      "birth_iso": "2025-07-10",
+      "children": 1,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ICCMU_LOGS/ICCMULOGS",
+      "name": "ICCMULOGS",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1751886474.3643227,
+      "mtime_iso": "2025-07-07",
+      "birth_iso": "2025-06-16",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ITEM/item_pub",
+      "name": "item_pub",
+      "area": "Documents/2025",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1751365867.0569115,
+      "mtime_iso": "2025-07-01",
+      "birth_iso": "2025-07-01",
+      "children": 16,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ICCMU_LOGS/ETL",
+      "name": "ETL",
+      "area": "Documents/2025",
+      "markers": [
+        "requirements.txt"
+      ],
+      "mtime": 1751272811.9668472,
+      "mtime_iso": "2025-06-30",
+      "birth_iso": "2025-06-09",
+      "children": 17,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ENERO/ICCMU/LEXIMUS/LexiMus_V1",
+      "name": "LexiMus_V1",
+      "area": "Documents/2025",
+      "markers": [
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1750841009.3042061,
+      "mtime_iso": "2025-06-25",
+      "birth_iso": "2025-05-26",
+      "children": 24,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ICCMU_LOGS",
+      "name": "ICCMU_LOGS",
+      "area": "Documents/2025",
+      "markers": [
+        "requirements.txt"
+      ],
+      "mtime": 1750160984.3224864,
+      "mtime_iso": "2025-06-17",
+      "birth_iso": "2025-06-09",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/LEXIMUS DEMO",
+      "name": "LEXIMUS DEMO",
+      "area": "Documents",
+      "markers": [],
+      "mtime": 1749036043.3914933,
+      "mtime_iso": "2025-06-04",
+      "birth_iso": "2025-06-04",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ENERO/ICCMU/LEXIMUS",
+      "name": "LEXIMUS",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1748244180.1356993,
+      "mtime_iso": "2025-05-26",
+      "birth_iso": "2025-01-13",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ENERO/ICCMU/LEXIMUS/SEMINARIO",
+      "name": "SEMINARIO",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1747648158.1248035,
+      "mtime_iso": "2025-05-19",
+      "birth_iso": "2025-01-20",
+      "children": 18,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/JULIO VELEZ/CATALOGO/APP",
+      "name": "APP",
+      "area": "Documents/2025",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1744200101.7905493,
+      "mtime_iso": "2025-04-09",
+      "birth_iso": "2025-02-20",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/RM/WEB/Radio-Micelio",
+      "name": "Radio-Micelio",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1743594131.6694233,
+      "mtime_iso": "2025-04-02",
+      "birth_iso": "2025-01-29",
+      "children": 14,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/JULIO VELEZ/SXVI/XVI_catalogo",
+      "name": "XVI_catalogo",
+      "area": "Documents/2025",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1743081977.2490675,
+      "mtime_iso": "2025-03-27",
+      "birth_iso": "2025-02-27",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/RM/WEB/Radio-Micelio/VIDEO_GLITCH",
+      "name": "VIDEO_GLITCH",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1741475100.0518584,
+      "mtime_iso": "2025-03-09",
+      "birth_iso": "2025-03-08",
+      "children": 27,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/FONDOS/staticfiles/admin/img",
+      "name": "img",
+      "area": "Documents/2025",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1740991836.2366536,
+      "mtime_iso": "2025-03-03",
+      "birth_iso": "2025-03-03",
+      "children": 21,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/PRUEBAS/MusicLM/DDSP/ddsp-vst",
+      "name": "ddsp-vst",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1738667183.8165808,
+      "mtime_iso": "2025-02-04",
+      "birth_iso": "2025-02-04",
+      "children": 14,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ENERO/ICCMU/LEXIMUS/ETL_leximus_item",
+      "name": "ETL_leximus_item",
+      "area": "Documents/2025",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1737364807.7402565,
+      "mtime_iso": "2025-01-20",
+      "birth_iso": "2025-01-13",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ENERO/ICCMU/FONDOS/fondos_v1",
+      "name": "fondos_v1",
+      "area": "Documents/2025",
+      "markers": [
+        "git",
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1736935565.8773296,
+      "mtime_iso": "2025-01-15",
+      "birth_iso": "2025-01-15",
+      "children": 12,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/2025/ENERO/UCM/ETL_LLM",
+      "name": "ETL_LLM",
+      "area": "Documents/2025",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1736856245.7440996,
+      "mtime_iso": "2025-01-14",
+      "birth_iso": "2025-01-14",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 4
+    },
+    {
+      "path": "/Users/ivansimo/Documents/DICIEMBRE 2024/ITEM/item_pub",
+      "name": "item_pub",
+      "area": "Documents/DICIEMBRE 2024",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1736809118.9579291,
+      "mtime_iso": "2025-01-13",
+      "birth_iso": "2025-01-09",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/DICIEMBRE 2024/LEXIMUS/ETL_leximus_item",
+      "name": "ETL_leximus_item",
+      "area": "Documents/DICIEMBRE 2024",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1734349021.372522,
+      "mtime_iso": "2024-12-16",
+      "birth_iso": "2024-12-16",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/DICIEMBRE 2024/LEXIMUS",
+      "name": "LEXIMUS",
+      "area": "Documents/DICIEMBRE 2024",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1734349021.370833,
+      "mtime_iso": "2024-12-16",
+      "birth_iso": "2024-12-16",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/NOVIEMBRE 2024/LEXIMUS",
+      "name": "LEXIMUS",
+      "area": "Documents/NOVIEMBRE 2024",
+      "markers": [],
+      "mtime": 1734349016.357644,
+      "mtime_iso": "2024-12-16",
+      "birth_iso": "2024-11-12",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/NOVIEMBRE 2024/item_pub",
+      "name": "item_pub",
+      "area": "Documents/NOVIEMBRE 2024",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1734001888.2189956,
+      "mtime_iso": "2024-12-12",
+      "birth_iso": "2024-11-19",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/NOVIEMBRE 2024/RM",
+      "name": "RM",
+      "area": "Documents/NOVIEMBRE 2024",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1733306348.8399024,
+      "mtime_iso": "2024-12-04",
+      "birth_iso": "2024-11-11",
+      "children": 10,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/NOVIEMBRE 2024/SCRAPPING DIDONE",
+      "name": "SCRAPPING DIDONE",
+      "area": "Documents/NOVIEMBRE 2024",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1733225046.8842928,
+      "mtime_iso": "2024-12-03",
+      "birth_iso": "2024-11-20",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/NOVIEMBRE 2024/OMA",
+      "name": "OMA",
+      "area": "Documents/NOVIEMBRE 2024",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1731933329.7627707,
+      "mtime_iso": "2024-11-18",
+      "birth_iso": "2024-11-18",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/NOVIEMBRE 2024/LEXIMUS/SIMOGRAPHS",
+      "name": "SIMOGRAPHS",
+      "area": "Documents/NOVIEMBRE 2024",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1731412733.4092546,
+      "mtime_iso": "2024-11-12",
+      "birth_iso": "2024-11-12",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/TEATRERO_SXXI",
+      "name": "TEATRERO_SXXI",
+      "area": "Documents",
+      "markers": [],
+      "mtime": 1731316154.8399959,
+      "mtime_iso": "2024-11-11",
+      "birth_iso": "2024-10-10",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/TEATRERO_SXXI/RM_COMIC",
+      "name": "RM_COMIC",
+      "area": "Documents/TEATRERO_SXXI",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1730120803.762364,
+      "mtime_iso": "2024-10-28",
+      "birth_iso": "2024-10-28",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/TEATRERO_SXXI/DO",
+      "name": "DO",
+      "area": "Documents/TEATRERO_SXXI",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1730110449.849166,
+      "mtime_iso": "2024-10-28",
+      "birth_iso": "2024-10-28",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/TEATRERO_SXXI/PRUEBAS",
+      "name": "PRUEBAS",
+      "area": "Documents/TEATRERO_SXXI",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1730109736.6373057,
+      "mtime_iso": "2024-10-28",
+      "birth_iso": "2024-10-28",
+      "children": 11,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/STUDIO SIM/RADIO MICELIO",
+      "name": "RADIO MICELIO",
+      "area": "Documents/STUDIO SIM",
+      "markers": [],
+      "mtime": 1729154302.1253374,
+      "mtime_iso": "2024-10-17",
+      "birth_iso": "2024-04-14",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/JULIO 2024/ITEM_WEB/ITEM_SIM",
+      "name": "ITEM_SIM",
+      "area": "Documents/JULIO 2024",
+      "markers": [
+        "manage.py"
+      ],
+      "mtime": 1728985306.577419,
+      "mtime_iso": "2024-10-15",
+      "birth_iso": "2024-07-04",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/OCT_IA",
+      "name": "OCT_IA",
+      "area": "Documents",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1728985210.7185247,
+      "mtime_iso": "2024-10-15",
+      "birth_iso": "2024-10-15",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/TEST_MUSIF_15_OCT/data/AnatomyComposerAttributionMIDIFilesAndFeatureData_1_0",
+      "name": "AnatomyComposerAttributionMIDIFilesAndFeatureData_1_0",
+      "area": "Documents/TEST_MUSIF_15_OCT",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1728981448.264876,
+      "mtime_iso": "2024-10-15",
+      "birth_iso": "2024-10-15",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/STUDIO S",
+      "name": "STUDIO S",
+      "area": "Documents",
+      "markers": [],
+      "mtime": 1728817004.333251,
+      "mtime_iso": "2024-10-13",
+      "birth_iso": "2023-09-16",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/TEST_MUSIF_OCT_2024/musif",
+      "name": "musif",
+      "area": "Documents/TEST_MUSIF_OCT_2024",
+      "markers": [
+        "git",
+        "pyproject.toml",
+        "readme"
+      ],
+      "mtime": 1728383385.2224681,
+      "mtime_iso": "2024-10-08",
+      "birth_iso": "2024-10-08",
+      "children": 10,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/TEST_MUSIF_OCT_2024/musif/docs",
+      "name": "docs",
+      "area": "Documents/TEST_MUSIF_OCT_2024",
+      "markers": [
+        "Makefile",
+        "readme"
+      ],
+      "mtime": 1728383385.1783655,
+      "mtime_iso": "2024-10-08",
+      "birth_iso": "2024-10-08",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/TEST_MUSIF_OCT_2024/data/AnatomyComposerAttributionMIDIFilesAndFeatureData_1_0",
+      "name": "AnatomyComposerAttributionMIDIFilesAndFeatureData_1_0",
+      "area": "Documents/TEST_MUSIF_OCT_2024",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1728373772.2160788,
+      "mtime_iso": "2024-10-08",
+      "birth_iso": "2024-10-08",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/OCTUBRE_2024",
+      "name": "OCTUBRE_2024",
+      "area": "Documents",
+      "markers": [
+        "git",
+        "pyproject.toml",
+        "readme"
+      ],
+      "mtime": 1728035154.5916202,
+      "mtime_iso": "2024-10-04",
+      "birth_iso": "2024-10-04",
+      "children": 11,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/OCTUBRE_2024/docs",
+      "name": "docs",
+      "area": "Documents/OCTUBRE_2024",
+      "markers": [
+        "Makefile",
+        "readme"
+      ],
+      "mtime": 1728035154.526767,
+      "mtime_iso": "2024-10-04",
+      "birth_iso": "2024-10-04",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/SEPT_2024/PRUEBAS_WEB/ANTICOPY",
+      "name": "ANTICOPY",
+      "area": "Documents/SEPT_2024",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1727857536.8984075,
+      "mtime_iso": "2024-10-02",
+      "birth_iso": "2024-09-24",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/SEPT_2024/PRUEBAS_WEB/ONTOLOGY_SCRAPPING",
+      "name": "ONTOLOGY_SCRAPPING",
+      "area": "Documents/SEPT_2024",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1727264933.3551705,
+      "mtime_iso": "2024-09-25",
+      "birth_iso": "2024-09-25",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/SEPT_2024/PRUEBAS_WEB",
+      "name": "PRUEBAS_WEB",
+      "area": "Documents/SEPT_2024",
+      "markers": [],
+      "mtime": 1727254056.564134,
+      "mtime_iso": "2024-09-25",
+      "birth_iso": "2024-09-24",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/SEPT_2024",
+      "name": "SEPT_2024",
+      "area": "Documents",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1727163051.541605,
+      "mtime_iso": "2024-09-24",
+      "birth_iso": "2024-08-27",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/SEPT_2024/SIMO_APP/react-simo",
+      "name": "react-simo",
+      "area": "Documents/SEPT_2024",
+      "markers": [
+        "package.json",
+        "readme"
+      ],
+      "mtime": 1726657280.6561906,
+      "mtime_iso": "2024-09-18",
+      "birth_iso": "2024-09-18",
+      "children": 12,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/MUSIF_rep/musif",
+      "name": "musif",
+      "area": "Documents/MUSIF_rep",
+      "markers": [
+        "git",
+        "pyproject.toml",
+        "readme"
+      ],
+      "mtime": 1726559763.4892864,
+      "mtime_iso": "2024-09-17",
+      "birth_iso": "2024-09-11",
+      "children": 25,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/TEST_MUSIFV2/musif_rep",
+      "name": "musif_rep",
+      "area": "Documents/TEST_MUSIFV2",
+      "markers": [
+        "git",
+        "pyproject.toml",
+        "readme"
+      ],
+      "mtime": 1726473027.2210565,
+      "mtime_iso": "2024-09-16",
+      "birth_iso": "2024-09-16",
+      "children": 21,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/TEST_MUSIFV2/musif_rep/docs",
+      "name": "docs",
+      "area": "Documents/TEST_MUSIFV2",
+      "markers": [
+        "Makefile",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1726472983.901951,
+      "mtime_iso": "2024-09-16",
+      "birth_iso": "2024-09-16",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/MUSIF_rep",
+      "name": "MUSIF_rep",
+      "area": "Documents",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1726471718.85216,
+      "mtime_iso": "2024-09-16",
+      "birth_iso": "2024-09-10",
+      "children": 1,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/SEPT_2024/MUSIF_V2/musif",
+      "name": "musif",
+      "area": "Documents/SEPT_2024",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1726049062.3182888,
+      "mtime_iso": "2024-09-11",
+      "birth_iso": "2024-09-11",
+      "children": 0,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/SEPT_2024/MUSIF_V2",
+      "name": "MUSIF_V2",
+      "area": "Documents/SEPT_2024",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1726043060.8641708,
+      "mtime_iso": "2024-09-11",
+      "birth_iso": "2024-09-11",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/MUSIF_rep/musif/docs",
+      "name": "docs",
+      "area": "Documents/MUSIF_rep",
+      "markers": [
+        "Makefile",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1726042740.960801,
+      "mtime_iso": "2024-09-11",
+      "birth_iso": "2024-09-11",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Desktop/ICCMU/MUSIF",
+      "name": "MUSIF",
+      "area": "Desktop/ICCMU",
+      "markers": [
+        "requirements.txt"
+      ],
+      "mtime": 1725954173.7039444,
+      "mtime_iso": "2024-09-10",
+      "birth_iso": "2023-06-16",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/JULIO 2024/webprotege-master",
+      "name": "webprotege-master",
+      "area": "Documents/JULIO 2024",
+      "markers": [
+        "Dockerfile",
+        "compose",
+        "readme"
+      ],
+      "mtime": 1722250386.5019279,
+      "mtime_iso": "2024-07-29",
+      "birth_iso": "2023-10-30",
+      "children": 16,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/STUDIO SIM",
+      "name": "STUDIO SIM",
+      "area": "Documents",
+      "markers": [],
+      "mtime": 1721595030.9145632,
+      "mtime_iso": "2024-07-21",
+      "birth_iso": "2024-03-24",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/JULIO 2024/ITEM_WEB",
+      "name": "ITEM_WEB",
+      "area": "Documents/JULIO 2024",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1721116310.4997158,
+      "mtime_iso": "2024-07-16",
+      "birth_iso": "2024-07-04",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/MUSIF_v2",
+      "name": "MUSIF_v2",
+      "area": "Documents",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1720521113.1054366,
+      "mtime_iso": "2024-07-09",
+      "birth_iso": "2023-12-11",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/ABRIL_2024/ITEM/CatalogoXVI",
+      "name": "CatalogoXVI",
+      "area": "Documents/ABRIL_2024",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1718104790.853947,
+      "mtime_iso": "2024-06-11",
+      "birth_iso": "2024-04-04",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/ABRIL_2024/ICCMU/RAG",
+      "name": "RAG",
+      "area": "Documents/ABRIL_2024",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1713774392.2472706,
+      "mtime_iso": "2024-04-22",
+      "birth_iso": "2024-04-08",
+      "children": 3,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/REACT/TEST_UNO",
+      "name": "TEST_UNO",
+      "area": "Documents/REACT",
+      "markers": [
+        "git",
+        "package.json",
+        "readme"
+      ],
+      "mtime": 1712042644.3493307,
+      "mtime_iso": "2024-04-02",
+      "birth_iso": "2024-01-30",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/DIDONE/ivan_gonzalez",
+      "name": "ivan_gonzalez",
+      "area": "Documents/DIDONE",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1710935180.2962837,
+      "mtime_iso": "2024-03-20",
+      "birth_iso": "2024-03-20",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/ITEM",
+      "name": "ITEM",
+      "area": "Documents",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1709210971.033042,
+      "mtime_iso": "2024-02-29",
+      "birth_iso": "2024-02-15",
+      "children": 13,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/REACT/TEST_UNO/digitalize",
+      "name": "digitalize",
+      "area": "Documents/REACT",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1709200811.250033,
+      "mtime_iso": "2024-02-29",
+      "birth_iso": "2024-02-08",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/UCM/REACT",
+      "name": "REACT",
+      "area": "Documents/UCM",
+      "markers": [
+        "package.json",
+        "readme"
+      ],
+      "mtime": 1706614113.7451308,
+      "mtime_iso": "2024-01-30",
+      "birth_iso": "2024-01-23",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/UCM/REACT/mi-aplicacion",
+      "name": "mi-aplicacion",
+      "area": "Documents/UCM",
+      "markers": [
+        "git",
+        "package.json",
+        "readme"
+      ],
+      "mtime": 1706011085.8704495,
+      "mtime_iso": "2024-01-23",
+      "birth_iso": "2024-01-23",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/MUSIF/MIDIXMLFILES",
+      "name": "MIDIXMLFILES",
+      "area": "Documents/MUSIF",
+      "markers": [],
+      "mtime": 1705927352.6469185,
+      "mtime_iso": "2024-01-22",
+      "birth_iso": "2023-06-20",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/HOUZE_2024/Vivo con tu madre en un castillo",
+      "name": "Vivo con tu madre en un castillo",
+      "area": "Documents/HOUZE_2024",
+      "markers": [
+        "unity"
+      ],
+      "mtime": 1703528015.7062411,
+      "mtime_iso": "2023-12-25",
+      "birth_iso": "2023-12-25",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/MUSIF_v2/DASH",
+      "name": "DASH",
+      "area": "Documents/MUSIF_v2",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1703157936.8651,
+      "mtime_iso": "2023-12-21",
+      "birth_iso": "2023-12-12",
+      "children": 15,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/MUSIF_2024/musif_tests",
+      "name": "musif_tests",
+      "area": "Documents/MUSIF_2024",
+      "markers": [
+        "git",
+        "pyproject.toml"
+      ],
+      "mtime": 1702380845.505798,
+      "mtime_iso": "2023-12-12",
+      "birth_iso": "2023-12-12",
+      "children": 29,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/MUSIF_2024",
+      "name": "MUSIF_2024",
+      "area": "Documents",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1702380480.7452452,
+      "mtime_iso": "2023-12-12",
+      "birth_iso": "2023-12-12",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/MUSIF_v2/musifv2",
+      "name": "musifv2",
+      "area": "Documents/MUSIF_v2",
+      "markers": [
+        "package.json",
+        "readme"
+      ],
+      "mtime": 1702373518.5052812,
+      "mtime_iso": "2023-12-12",
+      "birth_iso": "2023-12-11",
+      "children": 16,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/sim_v1/JS_frameworks",
+      "name": "JS_frameworks",
+      "area": "Documents/sim_v1",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1701692692.8992674,
+      "mtime_iso": "2023-12-04",
+      "birth_iso": "2023-12-04",
+      "children": 2,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/sim_v1",
+      "name": "sim_v1",
+      "area": "Documents",
+      "markers": [
+        "git",
+        "manage.py",
+        "readme"
+      ],
+      "mtime": 1701692435.3013403,
+      "mtime_iso": "2023-12-04",
+      "birth_iso": "2023-11-22",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/sim_v1/musif",
+      "name": "musif",
+      "area": "Documents/sim_v1",
+      "markers": [
+        "git",
+        "pyproject.toml",
+        "readme"
+      ],
+      "mtime": 1700734785.941866,
+      "mtime_iso": "2023-11-23",
+      "birth_iso": "2023-11-23",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/sim_v1/musif/docs",
+      "name": "docs",
+      "area": "Documents/sim_v1",
+      "markers": [
+        "Makefile",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1700734785.926806,
+      "mtime_iso": "2023-11-23",
+      "birth_iso": "2023-11-23",
+      "children": 5,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/AZURE_GPT/GPT_pdfs",
+      "name": "GPT_pdfs",
+      "area": "Documents/AZURE_GPT",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1700037024.6646423,
+      "mtime_iso": "2023-11-15",
+      "birth_iso": "2023-11-13",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/FONDOS_ICCMU/ETL/prueba1",
+      "name": "prueba1",
+      "area": "Documents/FONDOS_ICCMU",
+      "markers": [
+        "package.json"
+      ],
+      "mtime": 1698146216.8828197,
+      "mtime_iso": "2023-10-24",
+      "birth_iso": "2023-10-24",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/STUDIO S/iccmu x",
+      "name": "iccmu x",
+      "area": "Documents/STUDIO S",
+      "markers": [
+        "git",
+        "readme"
+      ],
+      "mtime": 1697458784.989071,
+      "mtime_iso": "2023-10-16",
+      "birth_iso": "2023-10-16",
+      "children": 1,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/FONDOS_ICCMU/fondos_v1",
+      "name": "fondos_v1",
+      "area": "Documents/FONDOS_ICCMU",
+      "markers": [
+        "git",
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1694606789.0281317,
+      "mtime_iso": "2023-09-13",
+      "birth_iso": "2023-08-29",
+      "children": 12,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/FONDOS_ICCMU/django_fondos",
+      "name": "django_fondos",
+      "area": "Documents/FONDOS_ICCMU",
+      "markers": [
+        "git",
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1692702034.9082005,
+      "mtime_iso": "2023-08-22",
+      "birth_iso": "2023-08-17",
+      "children": 9,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/DIZO",
+      "name": "DIZO",
+      "area": "Documents",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1692281759.9717333,
+      "mtime_iso": "2023-08-17",
+      "birth_iso": "2023-08-10",
+      "children": 14,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/FONDOS_ICCMU/tutorial_django/msdocs-django-postgresql-sample-app",
+      "name": "msdocs-django-postgresql-sample-app",
+      "area": "Documents/FONDOS_ICCMU",
+      "markers": [
+        "git",
+        "manage.py",
+        "readme",
+        "requirements.txt"
+      ],
+      "mtime": 1692277103.7176235,
+      "mtime_iso": "2023-08-17",
+      "birth_iso": "2023-08-17",
+      "children": 13,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Documents/DIZO/dizo",
+      "name": "dizo",
+      "area": "Documents/DIZO",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1692182500.0145986,
+      "mtime_iso": "2023-08-16",
+      "birth_iso": "2023-08-16",
+      "children": 0,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Desktop/Qtapps/frameworkTry",
+      "name": "frameworkTry",
+      "area": "Desktop/Qtapps",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1689194223.4316983,
+      "mtime_iso": "2023-07-12",
+      "birth_iso": "2023-07-12",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Desktop/Qtapps",
+      "name": "Qtapps",
+      "area": "Desktop",
+      "markers": [],
+      "mtime": 1689193179.6512196,
+      "mtime_iso": "2023-07-12",
+      "birth_iso": "2023-07-06",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Desktop/Qtapps/uno",
+      "name": "uno",
+      "area": "Desktop/Qtapps",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1689117484.4026546,
+      "mtime_iso": "2023-07-12",
+      "birth_iso": "2023-07-12",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Desktop/ICCMU/Bibliotecas",
+      "name": "Bibliotecas",
+      "area": "Desktop/ICCMU",
+      "markers": [],
+      "mtime": 1688645500.3244045,
+      "mtime_iso": "2023-07-06",
+      "birth_iso": "2023-07-06",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/MuseScore3",
+      "name": "MuseScore3",
+      "area": "Documents",
+      "markers": [],
+      "mtime": 1688373093.3162286,
+      "mtime_iso": "2023-07-03",
+      "birth_iso": "2023-07-03",
+      "children": 7,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/MuseScore4",
+      "name": "MuseScore4",
+      "area": "Documents",
+      "markers": [],
+      "mtime": 1686921139.1061735,
+      "mtime_iso": "2023-06-16",
+      "birth_iso": "2023-06-16",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Documents/MUSIF/MIDIXMLFILES/AnatomyComposerAttributionMIDIFilesAndFeatureData_1_0",
+      "name": "AnatomyComposerAttributionMIDIFilesAndFeatureData_1_0",
+      "area": "Documents/MUSIF",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1686916784.037327,
+      "mtime_iso": "2023-06-16",
+      "birth_iso": "2023-06-16",
+      "children": 4,
+      "in_studio_or_repos": false,
+      "depth": 3
+    },
+    {
+      "path": "/Users/ivansimo/Desktop/ICCMAP",
+      "name": "ICCMAP",
+      "area": "Desktop",
+      "markers": [
+        "git",
+        "unity"
+      ],
+      "mtime": 1686841522.8103888,
+      "mtime_iso": "2023-06-15",
+      "birth_iso": "2023-06-14",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Desktop/ICCMAP/ProjectSettings",
+      "name": "ProjectSettings",
+      "area": "Desktop/ICCMAP",
+      "markers": [],
+      "mtime": 1686841522.5605621,
+      "mtime_iso": "2023-06-15",
+      "birth_iso": "2023-06-14",
+      "children": 27,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Desktop/REPOS/ICCMAP",
+      "name": "ICCMAP",
+      "area": "Desktop/REPOS",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1686838089.2357256,
+      "mtime_iso": "2023-06-15",
+      "birth_iso": "2023-06-15",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Desktop/PYTHON",
+      "name": "PYTHON",
+      "area": "Desktop",
+      "markers": [
+        "git"
+      ],
+      "mtime": 1686830099.18537,
+      "mtime_iso": "2023-06-15",
+      "birth_iso": "2023-06-15",
+      "children": 8,
+      "in_studio_or_repos": false,
+      "depth": 1
+    },
+    {
+      "path": "/Users/ivansimo/Desktop/ICCMAP/Assets",
+      "name": "Assets",
+      "area": "Desktop/ICCMAP",
+      "markers": [
+        "readme"
+      ],
+      "mtime": 1686821022.0439157,
+      "mtime_iso": "2023-06-15",
+      "birth_iso": "2023-06-14",
+      "children": 16,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Desktop/ICCMU/chat",
+      "name": "chat",
+      "area": "Desktop/ICCMU",
+      "markers": [
+        "compose"
+      ],
+      "mtime": 1684752375.5799637,
+      "mtime_iso": "2023-05-22",
+      "birth_iso": "2023-04-17",
+      "children": 6,
+      "in_studio_or_repos": false,
+      "depth": 2
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/ICCMU_ALL_WP/sites/iccmu/phpma",
+      "name": "phpma",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "composer.json",
+        "package.json",
+        "readme"
+      ],
+      "mtime": 1604600137.0,
+      "mtime_iso": "2020-11-05",
+      "birth_iso": "2020-11-05",
+      "children": 112,
+      "in_studio_or_repos": false,
+      "depth": 5
+    },
+    {
+      "path": "/Users/ivansimo/Documents/CURSO_26_27/ICCMU_ALL_WP/sites/iccmu/phpma_",
+      "name": "phpma_",
+      "area": "Documents/CURSO_26_27",
+      "markers": [
+        "composer.json",
+        "package.json",
+        "readme"
+      ],
+      "mtime": 1585815565.0,
+      "mtime_iso": "2020-04-02",
+      "birth_iso": "2020-04-02",
+      "children": 112,
+      "in_studio_or_repos": false,
+      "depth": 5
+    }
+  ]
+}

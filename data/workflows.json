@@ -32,6 +32,116 @@
   ],
   "workflows": [
     {
+      "id": "wf:leximus",
+      "type": "Workflow",
+      "label": "LEXIMUS · caso científico",
+      "level": "flagship",
+      "problem": "Convertir diccionarios y corpus musicales en conocimiento estructurado, revisable e interoperable.",
+      "cycleFocus": ["cap:capture", "cap:structure", "cap:relate", "cap:interpret", "cap:experience"],
+      "implementationStatus": "mixed",
+      "summary": "Flujo monográfico Leximus: OCR → importación DLE → taxonomía → revisión → FAIR / AIRAM. Fuente: audit/LEXIMUS_MONOGRAPH.md.",
+      "steps": [
+        {
+          "id": "step:lx-acquire",
+          "label": "Adquisición",
+          "order": 1,
+          "cycleStep": "cap:capture",
+          "inputs": ["art:digitized-doc", "art:source-tables"],
+          "outputs": ["art:digitized-doc"],
+          "transforms": ["ingest"],
+          "implementedBy": ["proj:leximus_app"],
+          "status": "implemented",
+          "evidence": ["2026/LEXIMUS extracciones", "DATOS_DEFINITIVOS DLE"]
+        },
+        {
+          "id": "step:lx-ocr",
+          "label": "OCR / extracción",
+          "order": 2,
+          "cycleStep": "cap:structure",
+          "inputs": ["art:digitized-doc"],
+          "outputs": ["art:ocr-text", "art:lexical-entry"],
+          "transforms": ["ocr", "structure_json"],
+          "implementedBy": ["proj:leximus_app"],
+          "status": "implemented",
+          "evidence": ["AKAL EXTRACCION_3.0 · 6360 entradas"]
+        },
+        {
+          "id": "step:lx-import",
+          "label": "Importación DLE",
+          "order": 3,
+          "cycleStep": "cap:structure",
+          "inputs": ["art:source-tables"],
+          "outputs": ["art:canonical-records", "art:lexical-entry"],
+          "transforms": ["csv_xlsx_import", "normalize_lemmas"],
+          "implementedBy": ["proj:leximus_app"],
+          "usesModule": ["mod:leximus_dict", "mod:etl_corpus"],
+          "status": "implemented",
+          "evidence": ["importar_dle_investigacion · 2338 lemas / 3088 acepciones Hoja1"]
+        },
+        {
+          "id": "step:lx-taxonomy",
+          "label": "Taxonomía",
+          "order": 4,
+          "cycleStep": "cap:relate",
+          "inputs": ["art:lexical-entry"],
+          "outputs": ["art:canonical-records"],
+          "transforms": ["mptt_assign", "similarity_map"],
+          "implementedBy": ["proj:leximus_app", "proj:iccmu_core"],
+          "usesModule": ["mod:leximus_taxonomy", "mod:taxonomy_mptt"],
+          "status": "implemented",
+          "evidence": ["RESUMEN_MAPEO_NODOS 99,35 % · taxonomía 126+ROOT"]
+        },
+        {
+          "id": "step:lx-review",
+          "label": "Revisión",
+          "order": 5,
+          "cycleStep": "cap:interpret",
+          "inputs": ["art:canonical-records"],
+          "outputs": ["art:canonical-records"],
+          "transforms": ["collaborative_review", "propose_class"],
+          "implementedBy": ["proj:leximus_app"],
+          "status": "implemented",
+          "evidence": ["modelos Revision* / PropuestaClasificacion"]
+        },
+        {
+          "id": "step:lx-airam",
+          "label": "AIRAM",
+          "order": 6,
+          "cycleStep": "cap:interpret",
+          "inputs": ["art:lexical-entry"],
+          "outputs": ["art:parse-result"],
+          "transforms": ["parse_es", "verbalize"],
+          "implementedBy": ["proj:airam"],
+          "usesModule": ["mod:airam_parse", "mod:verbalizer"],
+          "status": "compatible",
+          "evidence": ["puente semántico compatible; no pipeline único online acreditado"]
+        },
+        {
+          "id": "step:lx-publish",
+          "label": "FAIR / publicación",
+          "order": 7,
+          "cycleStep": "cap:experience",
+          "inputs": ["art:canonical-records", "art:parse-result"],
+          "outputs": ["art:jsonld-site"],
+          "transforms": ["export_jsonld", "content_negotiation"],
+          "implementedBy": ["proj:leximus_app", "proj:iccmu_core"],
+          "status": "mixed",
+          "evidence": ["DATOS_DEFINITIVOS_API diseño IDs; exports Turtle"]
+        }
+      ],
+      "edges": [
+        {"source": "step:lx-acquire", "target": "step:lx-ocr", "predicate": "precedes", "status": "implemented", "artifact": "art:digitized-doc"},
+        {"source": "step:lx-ocr", "target": "step:lx-import", "predicate": "canFeed", "status": "compatible", "artifact": "art:lexical-entry"},
+        {"source": "step:lx-acquire", "target": "step:lx-import", "predicate": "precedes", "status": "implemented", "artifact": "art:source-tables"},
+        {"source": "step:lx-import", "target": "step:lx-taxonomy", "predicate": "precedes", "status": "implemented", "artifact": "art:lexical-entry"},
+        {"source": "step:lx-taxonomy", "target": "step:lx-review", "predicate": "precedes", "status": "implemented"},
+        {"source": "step:lx-review", "target": "step:lx-airam", "predicate": "canFeed", "status": "compatible", "artifact": "art:lexical-entry"},
+        {"source": "step:lx-taxonomy", "target": "step:lx-airam", "predicate": "canFeed", "status": "compatible"},
+        {"source": "step:lx-review", "target": "step:lx-publish", "predicate": "precedes", "status": "mixed"},
+        {"source": "step:lx-airam", "target": "step:lx-publish", "predicate": "canFeed", "status": "proposed", "artifact": "art:parse-result"}
+      ]
+    },
+    {
       "id": "wf:documentary",
       "type": "Workflow",
       "label": "Procesamiento documental",

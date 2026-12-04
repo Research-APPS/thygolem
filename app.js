@@ -52,18 +52,24 @@ function cardHTML(repo, index) {
     .slice(0, 4)
     .map((t) => `<span class="tag">${escapeHTML(t)}</span>`)
     .join("");
-  const demo = repo.demoUrl
-    ? `<a class="demo-link" href="${escapeAttr(repo.demoUrl)}" target="_blank" rel="noopener noreferrer">Demo</a>`
+  const demoHref = repo.demoUrl || repo.portfolioDemoUrl || "";
+  const demo = demoHref
+    ? `<a class="demo-link" href="${escapeAttr(demoHref)}">Demo</a>`
     : "";
   const lang = repo.language
     ? `<span class="lang">${escapeHTML(repo.language)}</span>`
     : "";
 
+  const visibility = String(repo.visibility || "PRIVATE").toUpperCase();
+  const isPublic = visibility === "PUBLIC";
+  const badgeClass = isPublic ? "badge public" : "badge private";
+  const badgeLabel = isPublic ? "Público" : "Privado";
+
   return `
     <article class="card" style="animation-delay:${Math.min(index, 12) * 40}ms">
       <div class="card-top">
         <h4>${escapeHTML(repo.title || repo.name)}</h4>
-        <span class="badge private">Private</span>
+        <span class="${badgeClass}">${badgeLabel}</span>
       </div>
       <p>${escapeHTML(repo.summary || repo.githubDescription || "Proyecto ICCMU.")}</p>
       <div class="meta">${tags}${lang}<span class="updated">${formatDate(repo.updatedAt)}</span>${demo}</div>
@@ -131,10 +137,45 @@ function render() {
   els.empty.hidden = filtered.length > 0;
 }
 
+const DEMO_BY_NAME = {
+  CHORDIA: "./demo.html?id=proj:chordia",
+  jazz21: "./demo.html?id=proj:jazz21",
+  LEXIMUS_APP: "./demo.html?id=proj:leximus_app",
+  LEXIMUS: "./leximus.html",
+  ICCMU_CORE: "./demo.html?id=proj:iccmu_core",
+  CORE: "./demo.html?id=proj:iccmu_core",
+};
+
 async function init() {
-  const response = await fetch("./data/repos.json");
-  if (!response.ok) throw new Error("No se pudo cargar data/repos.json");
-  state.repos = await response.json();
+  const [reposRes, ontologyRes] = await Promise.all([
+    fetch("./data/repos.json"),
+    fetch("./data/ontology.json").catch(() => null),
+  ]);
+  if (!reposRes.ok) throw new Error("No se pudo cargar data/repos.json");
+  state.repos = await reposRes.json();
+
+  let demoByLabel = { ...DEMO_BY_NAME };
+  if (ontologyRes?.ok) {
+    try {
+      const ontology = await ontologyRes.json();
+      for (const ent of ontology.entities || []) {
+        if (ent.type === "Project" && ent.demoUrl) {
+          demoByLabel[ent.label] = ent.demoUrl;
+          if (ent.id) demoByLabel[ent.id] = ent.demoUrl;
+        }
+      }
+    } catch {
+      /* optional */
+    }
+  }
+
+  for (const repo of state.repos) {
+    if (!repo.demoUrl) {
+      repo.portfolioDemoUrl =
+        demoByLabel[repo.name] || demoByLabel[repo.title] || "";
+    }
+  }
+
   state.repos.sort((a, b) => {
     if (a.featured !== b.featured) return a.featured ? -1 : 1;
     return String(b.updatedAt).localeCompare(String(a.updatedAt));

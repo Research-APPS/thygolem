@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aportaciones científicas — ThyGolem</title>
+  <meta name="description" content="Ficha estandarizada de aportación científica: IMRaD + narrativa CNEAI + CRediT. No es un TFG." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="aportacion-page">
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="./index.html">ThyGolem</a>
+    <nav class="nav">
+      <a href="./index.html#cv">CV</a>
+      <a href="./index.html#labs">Labs</a>
+      <a href="./leximus.html">LEXIMUS</a>
+      <a href="./aportacion.html" aria-current="page">Aportaciones</a>
+    </nav>
+  </header>
+
+  <main class="ap-main">
+    <section class="ap-hero">
+      <p class="hero-kicker">Registro científico · no TFG / no tesis</p>
+      <h1>Ficha de aportación</h1>
+      <p class="hero-lead">
+        Plantilla híbrida: pregunta–método–resultados (estilo trabajo académico) + indicios de impacto CNEAI + roles CRediT.
+        Sirve para convertir LexiMus, AIRAM, jazz21… en piezas exportables a Markdown/JSON/CVN — sin fingir elegibilidad a sexenio.
+      </p>
+      <div class="chip-row">
+        <button type="button" class="btn primary" id="ap-new">Nueva aportación</button>
+        <button type="button" class="btn ghost" id="ap-seed">Clonar semilla LexiMus</button>
+        <button type="button" class="btn ghost" id="ap-export-md">Exportar Markdown</button>
+        <button type="button" class="btn ghost" id="ap-export-json">Exportar JSON</button>
+        <button type="button" class="btn ghost" id="ap-export-all">Exportar todas</button>
+        <button type="button" class="btn ghost" id="ap-delete">Eliminar</button>
+      </div>
+      <p class="wf-disclaimer">Prototipo Pages (localStorage). Versión persistente FastAPI en AIRAM Studio: <code>http://127.0.0.1:8012/</code> · Play <code>cv_studio</code>.</p>
+    </section>
+
+    <div class="ap-layout">
+      <aside class="ap-side">
+        <h2 class="subhead">Tus fichas</h2>
+        <div id="ap-list" class="ap-list"></div>
+      </aside>
+
+      <section class="ap-editor demo-card">
+        <div class="ap-editor-top">
+          <div id="ap-section-nav" class="ap-sec-nav" role="tablist" aria-label="Apartados"></div>
+          <div id="ap-progress"></div>
+        </div>
+        <form id="ap-form" class="ap-form" onsubmit="return false;"></form>
+      </section>
+
+      <section class="ap-preview-wrap">
+        <h2 class="subhead">Vista previa Markdown</h2>
+        <pre class="demo-pre ap-preview" id="ap-preview"></pre>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>ThyGolem · aportación científica estandarizada · Pages</p>
+  </footer>
+
+  <script src="aportacion.js" type="module"></script>
+</body>
+</html>

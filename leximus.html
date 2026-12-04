@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LEXIMUS — caso de estudio · ThyGolem</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="leximus-page">
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="./index.html">ThyGolem</a>
+    <nav class="nav">
+      <a href="./index.html#constellation">Constelación</a>
+      <a href="./index.html#atlas">Workflows</a>
+      <a href="./index.html#repos">Repos</a>
+      <a href="./index.html#cv">CV</a>
+      <a href="./demo.html?id=proj:leximus_app">Demo</a>
+    </nav>
+  </header>
+
+  <main class="leximus-main">
+    <section class="leximus-hero">
+      <p class="hero-kicker">Proyecto insignia · caso científico-tecnológico</p>
+      <h1 id="lx-title">LEXIMUS</h1>
+      <p id="lx-tagline" class="hero-lead"></p>
+      <p id="lx-summary" class="lx-summary"></p>
+      <div class="hero-cta">
+        <a class="btn primary" href="./demo.html?id=proj:leximus_app">Abrir demo léxica</a>
+        <a class="btn ghost" href="./index.html#atlas">Ver workflows</a>
+      </div>
+    </section>
+
+    <section class="lx-section">
+      <div class="section-head">
+        <h2>Resultados cuantificables</h2>
+        <p>Cifras tomadas de reportes y git locales. Cada valor enlaza su fuente de auditoría.</p>
+      </div>
+      <div class="lx-metrics" id="lx-metrics"></div>
+    </section>
+
+    <section class="lx-section">
+      <div class="section-head">
+        <h2>Ecosistema tecnológico</h2>
+        <p>Líneas de desarrollo del portfolio — no son necesariamente nombres de módulos en el código.</p>
+      </div>
+      <div class="lx-lines" id="lx-lines"></div>
+    </section>
+
+    <section class="lx-section">
+      <div class="section-head">
+        <h2>Flujo de trabajo</h2>
+        <p>Selecciona una fase: AIRAM explica la transformación sin LLM.</p>
+      </div>
+      <div class="lx-workflow">
+        <div class="lx-steps" id="lx-steps" role="tablist" aria-label="Fases Leximus"></div>
+        <aside id="lx-airam" class="airam-panel" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <section class="lx-section">
+      <div class="section-head">
+        <h2>Cronología</h2>
+        <p>De las primeras extracciones a Leximus-2 / corpus e interoperabilidad.</p>
+      </div>
+      <ol class="lx-timeline" id="lx-timeline"></ol>
+    </section>
+
+    <section class="lx-section">
+      <div class="section-head">
+        <h2>Jerarquía del portfolio</h2>
+        <p>LEXIMUS como caso principal; AIRAM como hilo transversal; el resto como especialización o transferencia.</p>
+      </div>
+      <div class="lx-hierarchy" id="lx-hierarchy"></div>
+      <p id="lx-congress" class="lx-congress"></p>
+    </section>
+
+    <section class="lx-section" id="lx-yaml-authoring">
+      <div class="section-head">
+        <h2>Autorado YAML → nodos</h2>
+        <p>Recuperado de CORE / YAML_BASE: escribir la taxonomía en YAML y materializar el grafo. El pipeline productivo importa JSON; aquí se demuestra la escritura legible.</p>
+      </div>
+      <div class="demo-card authoring-card">
+        <div class="chip-row">
+          <button type="button" class="btn ghost" id="lx-yaml-tax">Taxonomía</button>
+          <button type="button" class="btn ghost" id="lx-yaml-ont">Ontología Flamenco</button>
+          <a class="btn ghost" href="./demo.html?id=proj:leximus_app">Abrir lab completo</a>
+        </div>
+        <label class="demo-label">YAML
+          <textarea id="lx-yaml-input" class="authoring-input" rows="12" spellcheck="false"></textarea>
+        </label>
+        <button type="button" class="btn primary" id="lx-yaml-run">Compilar nodos</button>
+        <p id="lx-yaml-error" class="yaml-error" hidden></p>
+        <div class="yaml-split">
+          <div id="lx-yaml-tree" class="demo-out"></div>
+          <pre class="demo-pre" id="lx-yaml-graph"></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>ThyGolem · evidencia local · GitHub Pages · sin servicios de pago.</p>
+  </footer>
+
+  <script src="leximus.js" type="module"></script>
+</body>
+</html>

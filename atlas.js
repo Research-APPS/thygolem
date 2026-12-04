@@ -15,7 +15,7 @@ const els = {
 };
 
 const state = {
-  workflowId: "wf:documentary",
+  workflowId: "wf:leximus",
   stepId: null,
   ontology: null,
   workflows: null,
@@ -23,8 +23,19 @@ const state = {
   guide: null,
 };
 
+const STATUS_ES = {
+  implemented: "implementado",
+  compatible: "compatible",
+  proposed: "propuesto",
+  mixed: "mixto",
+};
+
 function statusClass(status) {
   return `status status-${status || "unknown"}`;
+}
+
+function statusLabel(status) {
+  return STATUS_ES[status] || status || "sin clasificar";
 }
 
 function renderWorkflowList() {
@@ -34,7 +45,7 @@ function renderWorkflowList() {
       return `
         <button type="button" class="wf-tab ${active}" data-workflow="${wf.id}">
           <span class="wf-tab-label">${wf.label}</span>
-          <span class="${statusClass(wf.implementationStatus)}">${wf.implementationStatus}</span>
+          <span class="${statusClass(wf.implementationStatus)}">${statusLabel(wf.implementationStatus)}</span>
         </button>`;
     })
     .join("");
@@ -90,7 +101,7 @@ function renderStage(wf) {
   els.status.textContent = `Los recorridos combinan enlaces implementados, compatibles y propuestos. No asumas un pipeline único si el estado no lo confirma.`;
 
   els.stage.innerHTML = `
-    <p class="wf-phase">Fase ${step.order} de ${total} · <span class="${statusClass(step.status)}">${step.status}</span></p>
+    <p class="wf-phase">Fase ${step.order} de ${total} · <span class="${statusClass(step.status)}">${statusLabel(step.status)}</span></p>
     <h3 class="wf-stage-title">${step.label}</h3>
     <div class="wf-io">
       <div>

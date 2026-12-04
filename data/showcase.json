@@ -1,0 +1,1513 @@
+{
+  "meta": {
+    "id": "showcase:thygolem",
+    "updated": "2026-03-04",
+    "order": "yearEnd desc (más reciente → más antiguo)",
+    "note": "Ámbitos × etapas × muestras. Currículos FP en curricula.json. Árboles AIRAM interactivos.",
+    "domainOrder": "Humanidades Digitales primero; dentro de cada ámbito yearEnd desc"
+  },
+  "domains": [
+    {
+      "id": "domain:hhdd",
+      "label": "Humanidades Digitales",
+      "kicker": "Ámbito de aplicación",
+      "summary": "Tres ramas: ICCMU (investigación UCM), ITEM (Raposo, Vélez/TCE, Huerta, comedia/DELIA) y Radio Micelio (proyecto personal / laboratorio, no institucional ITEM).",
+      "color": "#1f6f5b",
+      "stages": [
+        {
+          "id": "stage:iccmu-now",
+          "label": "ICCMU · LEXIMUS · AIRAM",
+          "period": "2024 – actualidad",
+          "yearStart": 2024,
+          "yearEnd": 2026,
+          "summary": "Software científico: diccionario, taxonomía, verbalización, fondos.",
+          "samples": [
+            {
+              "id": "sample:leximus-dict",
+              "label": "Diccionario colaborativo",
+              "kind": "software",
+              "blurb": "Lemas/acepciones, revisión, UUID, export JSON-LD.",
+              "stack": [
+                "Django",
+                "MPTT",
+                "PostgreSQL"
+              ],
+              "cap": "cap:leximus-dict",
+              "tree": [
+                {
+                  "id": "lx:funcs",
+                  "label": "Funciones",
+                  "kind": "bloque",
+                  "children": [
+                    {
+                      "id": "lx:ficha",
+                      "label": "Ficha de palabra (UUID)",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "lx:search",
+                      "label": "Búsqueda / listados",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "lx:rev",
+                      "label": "Revisión editorial",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "lx:jsonld",
+                      "label": "Export JSON-LD",
+                      "kind": "función"
+                    }
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "label": "Caso LEXIMUS (Pages)",
+                  "href": "./leximus.html"
+                },
+                {
+                  "label": "Ficha aportación",
+                  "href": "./aportacion.html"
+                }
+              ]
+            },
+            {
+              "id": "sample:leximus-tax",
+              "label": "Taxonomía MPTT + DLE",
+              "kind": "método",
+              "blurb": "JSON→árbol, verificación, importación por investigación.",
+              "stack": [
+                "MPTT",
+                "XLSX",
+                "commands"
+              ],
+              "cap": "cap:leximus-taxonomy",
+              "tree": [
+                {
+                  "id": "lxt:pipe",
+                  "label": "Pipeline",
+                  "kind": "bloque",
+                  "children": [
+                    {
+                      "id": "lxt:dle",
+                      "label": "Importar DLE investigación",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "lxt:ver",
+                      "label": "Verificar taxonomía JSON",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "lxt:asig",
+                      "label": "Asignar definiciones a categorías",
+                      "kind": "función"
+                    }
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "label": "Lab YAML→nodos",
+                  "href": "#labs"
+                }
+              ]
+            },
+            {
+              "id": "sample:airam-parse",
+              "label": "AIRAM parseo / verbalización",
+              "kind": "software",
+              "blurb": "Archilexema, patrones, guías — sin LLM como núcleo.",
+              "stack": [
+                "spaCy",
+                "Django",
+                "reglas"
+              ],
+              "cap": "cap:airam-parse",
+              "tree": [
+                {
+                  "id": "air:layers",
+                  "label": "Capas",
+                  "kind": "bloque",
+                  "children": [
+                    {
+                      "id": "air:def",
+                      "label": "Definition → análisis",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "air:pat",
+                      "label": "Patrones léxicos",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "air:verb",
+                      "label": "Verbalización guiada",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "air:kg",
+                      "label": "Grafo Entity–Relation–Context",
+                      "kind": "función"
+                    }
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "label": "Workflows",
+                  "href": "#atlas"
+                }
+              ]
+            },
+            {
+              "id": "sample:fondos",
+              "label": "Fondos FAIR / CORE",
+              "kind": "infra",
+              "blurb": "Plataforma multi-app, export CMS, APIs.",
+              "stack": [
+                "Django",
+                "Wagtail",
+                "OpenAPI"
+              ],
+              "cap": "cap:iccmu-fondos",
+              "tree": [
+                {
+                  "id": "ff:parts",
+                  "label": "Piezas",
+                  "kind": "bloque",
+                  "children": [
+                    {
+                      "id": "ff:fondos",
+                      "label": "fondos_app",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "ff:export",
+                      "label": "Export estático Wagtail",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "ff:lex",
+                      "label": "Leximus embebido en CORE",
+                      "kind": "función"
+                    }
+                  ]
+                }
+              ],
+              "links": []
+            }
+          ],
+          "branch": "iccmu"
+        },
+        {
+          "id": "stage:music-hhdd",
+          "label": "Computación musical",
+          "period": "2023 – actualidad",
+          "yearStart": 2023,
+          "yearEnd": 2026,
+          "summary": "jazz21 + CHORDIA + MCI como laboratorio simbólico dentro de HHDD.",
+          "samples": [
+            {
+              "id": "sample:jazz21",
+              "label": "jazz21 lead-sheet / grados",
+              "kind": "librería",
+              "blurb": "Capa sobre music21: cifrado, modos, MusicXML.",
+              "stack": [
+                "Python",
+                "music21",
+                "MusicXML"
+              ],
+              "cap": "cap:jazz21-analysis",
+              "tree": [
+                {
+                  "id": "j21:api",
+                  "label": "API de muestra",
+                  "kind": "bloque",
+                  "children": [
+                    {
+                      "id": "j21:prog",
+                      "label": "analizar_progresion",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "j21:ton",
+                      "label": "analizar_en_tonalidad",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "j21:xml",
+                      "label": "compose_engine → MusicXML",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "j21:caged",
+                      "label": "Formas CAGED",
+                      "kind": "función"
+                    }
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "label": "Lab grados",
+                  "href": "#labs"
+                },
+                {
+                  "label": "Sitio jazz21",
+                  "href": "https://research-apps.github.io/jazz21"
+                }
+              ]
+            },
+            {
+              "id": "sample:chordia-mci",
+              "label": "CHORDIA + MCI",
+              "kind": "producto",
+              "blurb": "Labs Phrase/Pulse, API compose, MIDI live.",
+              "stack": [
+                "Django",
+                "MIDI",
+                "jazz21"
+              ],
+              "cap": "cap:chordia-compose-api",
+              "tree": [
+                {
+                  "id": "ch:samp",
+                  "label": "Muestras",
+                  "kind": "bloque",
+                  "children": [
+                    {
+                      "id": "ch:api",
+                      "label": "API compose / análisis",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "ch:labs",
+                      "label": "PhraseLAB / PulseLAB",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "ch:mci",
+                      "label": "MCI training UI → :8001",
+                      "kind": "función"
+                    }
+                  ]
+                }
+              ],
+              "links": []
+            }
+          ],
+          "branch": "iccmu"
+        },
+        {
+          "id": "stage:especializacion-2022",
+          "label": "Especializaciones FP 2022",
+          "period": "2022",
+          "yearStart": 2022,
+          "yearEnd": 2022,
+          "summary": "IA/Big Data y Videojuegos/RV — currículos BOE navegables en AIRAM.",
+          "samples": [
+            {
+              "id": "sample:fp-bigdata",
+              "label": "Currículo IA y Big Data",
+              "kind": "formación",
+              "blurb": "360 h · IES Clara del Rey. Módulos 5071–5075.",
+              "stack": [
+                "IA",
+                "Big Data",
+                "ETL"
+              ],
+              "curriculumId": "edu:bigdata",
+              "links": [
+                {
+                  "label": "RD 279/2021 (BOE)",
+                  "href": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-7686"
+                }
+              ]
+            },
+            {
+              "id": "sample:fp-unity",
+              "label": "Currículo Videojuegos y RV",
+              "kind": "formación",
+              "blurb": "230 h · Red.es. Unity, redes, VR/AR, producción.",
+              "stack": [
+                "Unity",
+                "C#",
+                "VR/AR"
+              ],
+              "curriculumId": "edu:videojuegos-rv",
+              "links": [
+                {
+                  "label": "RD 261/2021 (BOE)",
+                  "href": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-7555"
+                }
+              ]
+            }
+          ],
+          "branch": "iccmu"
+        },
+        {
+          "id": "stage:item-raposo",
+          "label": "Paco Raposo · OCR teatral",
+          "period": "2026",
+          "yearStart": 2026,
+          "yearEnd": 2026,
+          "branch": "item",
+          "summary": "Línea ITEM: OCR / edición paralela / reviewer (Faetón, Quijote…).",
+          "samples": [
+            {
+              "id": "sample:item-raposo",
+              "label": "PACO_RAPOSO_OCR",
+              "kind": "método",
+              "blurb": "Kit OCR + reviewer Django; materiales teatrales (Faetón, etc.).",
+              "stack": [
+                "OCR",
+                "Django",
+                "PDF"
+              ],
+              "tree": [
+                {
+                  "id": "rp:parts",
+                  "label": "Piezas",
+                  "kind": "bloque",
+                  "children": [
+                    {
+                      "id": "rp:lab",
+                      "label": "lab / models",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "rp:rev",
+                      "label": "reviewer Django",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "rp:ed",
+                      "label": "ediciones paralelas / guiones",
+                      "kind": "función"
+                    }
+                  ]
+                }
+              ],
+              "links": []
+            }
+          ]
+        },
+        {
+          "id": "stage:item-huerta",
+          "label": "Javier Huerta · Maravillas",
+          "period": "2026",
+          "yearStart": 2026,
+          "yearEnd": 2026,
+          "branch": "item",
+          "summary": "Línea ITEM con Javier Huerta (proyecto Maravillas).",
+          "samples": [
+            {
+              "id": "sample:item-huerta",
+              "label": "Maravillas",
+              "kind": "software",
+              "blurb": "App Django en CURSO_26_27/JAVIER_HUERTA/maravillas.",
+              "stack": [
+                "Django"
+              ],
+              "tree": [
+                {
+                  "id": "jh:parts",
+                  "label": "Piezas",
+                  "kind": "bloque",
+                  "children": [
+                    {
+                      "id": "jh:app",
+                      "label": "maravillas (manage.py)",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "jh:docs",
+                      "label": "guion / materiales",
+                      "kind": "función"
+                    }
+                  ]
+                }
+              ],
+              "links": []
+            }
+          ]
+        },
+        {
+          "id": "stage:item-velez",
+          "label": "Julio Vélez · TCE / teatrero",
+          "period": "2024 – 2026",
+          "yearStart": 2024,
+          "yearEnd": 2026,
+          "branch": "item",
+          "summary": "Línea ITEM: TCE-XXI, mapas/constelaciones y CORE_TEATRERO. teatrero_core agrupa varias apps; TCE-XXI tiene árbol propio — no confundir con Radio Micelio.",
+          "samples": [
+            {
+              "id": "sample:item-tce",
+              "label": "TCE-XXI",
+              "kind": "dataset+UI",
+              "blurb": "Teatro contemporáneo español S. XXI — catálogo / visualización (VELEZ/TCE-XXI). También vive como app 1_TCE_SXXI dentro de teatrero_core.",
+              "stack": [
+                "Django",
+                "datos",
+                "mapas"
+              ],
+              "tree": [
+                {
+                  "id": "tce:parts",
+                  "label": "Ubicaciones",
+                  "kind": "bloque",
+                  "children": [
+                    {
+                      "id": "tce:path",
+                      "label": "Documents/2026/VELEZ/TCE-XXI",
+                      "kind": "evidencia"
+                    },
+                    {
+                      "id": "tce:core",
+                      "label": "teatrero_core/1_TCE_SXXI",
+                      "kind": "evidencia"
+                    },
+                    {
+                      "id": "tce:core2",
+                      "label": "CORE_TEATRERO (variante)",
+                      "kind": "evidencia"
+                    }
+                  ]
+                }
+              ],
+              "links": []
+            },
+            {
+              "id": "sample:item-teatrero",
+              "label": "teatrero_core (mapa / constelaciones)",
+              "kind": "software",
+              "blurb": "Plataforma multi-app: teatro_map, Constemad, festivales, editoriales, Teatro XVI… Contexto Julio Vélez / ITEM.",
+              "stack": [
+                "Django",
+                "GIS",
+                "grafos"
+              ],
+              "tree": [
+                {
+                  "id": "tr:apps",
+                  "label": "Apps en el monorepo",
+                  "kind": "bloque",
+                  "children": [
+                    {
+                      "id": "tr:1",
+                      "label": "1_TCE_SXXI",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "tr:2",
+                      "label": "2_TEATRO_MAP",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "tr:3",
+                      "label": "3_TEATRERO_CONST",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "tr:4",
+                      "label": "festivales / editoriales / XVI",
+                      "kind": "función"
+                    }
+                  ]
+                }
+              ],
+              "links": []
+            }
+          ]
+        },
+        {
+          "id": "stage:item-comedia",
+          "label": "Comedia cortesana · DELIA",
+          "period": "2023 – 2025",
+          "yearStart": 2023,
+          "yearEnd": 2025,
+          "summary": "Catálogo ITEM: editor Django, wiki Pages, ETL DELIA — no Radio Micelio.",
+          "samples": [
+            {
+              "id": "sample:comedia",
+              "label": "Comedia cortesana",
+              "kind": "dataset+UI",
+              "blurb": "Editor Django + wiki estática JSON-LD.",
+              "stack": [
+                "Django",
+                "DRF",
+                "JSON-LD"
+              ],
+              "cap": "cap:comedia-pages",
+              "tree": [
+                {
+                  "id": "co:capas",
+                  "label": "Capas",
+                  "kind": "bloque",
+                  "children": [
+                    {
+                      "id": "co:ed",
+                      "label": "Editor catálogo (comedia26)",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "co:pages",
+                      "label": "Pages / lectura",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "co:etl",
+                      "label": "ETL DELIA",
+                      "kind": "función"
+                    }
+                  ]
+                }
+              ],
+              "links": []
+            }
+          ],
+          "branch": "item"
+        },
+        {
+          "id": "stage:radio-micelio",
+          "label": "Radio Micelio",
+          "period": "2023 – actualidad",
+          "yearStart": 2023,
+          "yearEnd": 2026,
+          "branch": "radiomicelio",
+          "summary": "Proyecto personal / campo de pruebas (narrativa, labs, FX, MIDI). No es ITEM.",
+          "samples": [
+            {
+              "id": "sample:rm",
+              "label": "Radio Micelio",
+              "kind": "línea",
+              "blurb": "Labs, comic-stage, FULL_STORY, publicación.",
+              "stack": [
+                "JS",
+                "Django",
+                "OpenCV"
+              ],
+              "tree": [
+                {
+                  "id": "rm:samp",
+                  "label": "Muestras",
+                  "kind": "bloque",
+                  "children": [
+                    {
+                      "id": "rm:web",
+                      "label": "Sitio / labs MIDI WEB",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "rm:comic",
+                      "label": "comic-stage → export",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "rm:fx",
+                      "label": "suit-fx pipeline",
+                      "kind": "función"
+                    }
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "label": "radiomicelio.es",
+                  "href": "https://www.radiomicelio.es/"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "id": "branch:iccmu",
+          "label": "ICCMU",
+          "kicker": "UCM · investigación",
+          "summary": "LEXIMUS, AIRAM, fondos FAIR, computación musical y formación de datos.",
+          "color": "#1f6f5b",
+          "stages": [
+            {
+              "id": "stage:iccmu-now",
+              "label": "ICCMU · LEXIMUS · AIRAM",
+              "period": "2024 – actualidad",
+              "yearStart": 2024,
+              "yearEnd": 2026,
+              "summary": "Software científico: diccionario, taxonomía, verbalización, fondos.",
+              "samples": [
+                {
+                  "id": "sample:leximus-dict",
+                  "label": "Diccionario colaborativo",
+                  "kind": "software",
+                  "blurb": "Lemas/acepciones, revisión, UUID, export JSON-LD.",
+                  "stack": [
+                    "Django",
+                    "MPTT",
+                    "PostgreSQL"
+                  ],
+                  "cap": "cap:leximus-dict",
+                  "tree": [
+                    {
+                      "id": "lx:funcs",
+                      "label": "Funciones",
+                      "kind": "bloque",
+                      "children": [
+                        {
+                          "id": "lx:ficha",
+                          "label": "Ficha de palabra (UUID)",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "lx:search",
+                          "label": "Búsqueda / listados",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "lx:rev",
+                          "label": "Revisión editorial",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "lx:jsonld",
+                          "label": "Export JSON-LD",
+                          "kind": "función"
+                        }
+                      ]
+                    }
+                  ],
+                  "links": [
+                    {
+                      "label": "Caso LEXIMUS (Pages)",
+                      "href": "./leximus.html"
+                    },
+                    {
+                      "label": "Ficha aportación",
+                      "href": "./aportacion.html"
+                    }
+                  ]
+                },
+                {
+                  "id": "sample:leximus-tax",
+                  "label": "Taxonomía MPTT + DLE",
+                  "kind": "método",
+                  "blurb": "JSON→árbol, verificación, importación por investigación.",
+                  "stack": [
+                    "MPTT",
+                    "XLSX",
+                    "commands"
+                  ],
+                  "cap": "cap:leximus-taxonomy",
+                  "tree": [
+                    {
+                      "id": "lxt:pipe",
+                      "label": "Pipeline",
+                      "kind": "bloque",
+                      "children": [
+                        {
+                          "id": "lxt:dle",
+                          "label": "Importar DLE investigación",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "lxt:ver",
+                          "label": "Verificar taxonomía JSON",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "lxt:asig",
+                          "label": "Asignar definiciones a categorías",
+                          "kind": "función"
+                        }
+                      ]
+                    }
+                  ],
+                  "links": [
+                    {
+                      "label": "Lab YAML→nodos",
+                      "href": "#labs"
+                    }
+                  ]
+                },
+                {
+                  "id": "sample:airam-parse",
+                  "label": "AIRAM parseo / verbalización",
+                  "kind": "software",
+                  "blurb": "Archilexema, patrones, guías — sin LLM como núcleo.",
+                  "stack": [
+                    "spaCy",
+                    "Django",
+                    "reglas"
+                  ],
+                  "cap": "cap:airam-parse",
+                  "tree": [
+                    {
+                      "id": "air:layers",
+                      "label": "Capas",
+                      "kind": "bloque",
+                      "children": [
+                        {
+                          "id": "air:def",
+                          "label": "Definition → análisis",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "air:pat",
+                          "label": "Patrones léxicos",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "air:verb",
+                          "label": "Verbalización guiada",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "air:kg",
+                          "label": "Grafo Entity–Relation–Context",
+                          "kind": "función"
+                        }
+                      ]
+                    }
+                  ],
+                  "links": [
+                    {
+                      "label": "Workflows",
+                      "href": "#atlas"
+                    }
+                  ]
+                },
+                {
+                  "id": "sample:fondos",
+                  "label": "Fondos FAIR / CORE",
+                  "kind": "infra",
+                  "blurb": "Plataforma multi-app, export CMS, APIs.",
+                  "stack": [
+                    "Django",
+                    "Wagtail",
+                    "OpenAPI"
+                  ],
+                  "cap": "cap:iccmu-fondos",
+                  "tree": [
+                    {
+                      "id": "ff:parts",
+                      "label": "Piezas",
+                      "kind": "bloque",
+                      "children": [
+                        {
+                          "id": "ff:fondos",
+                          "label": "fondos_app",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "ff:export",
+                          "label": "Export estático Wagtail",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "ff:lex",
+                          "label": "Leximus embebido en CORE",
+                          "kind": "función"
+                        }
+                      ]
+                    }
+                  ],
+                  "links": []
+                }
+              ],
+              "branch": "iccmu"
+            },
+            {
+              "id": "stage:music-hhdd",
+              "label": "Computación musical",
+              "period": "2023 – actualidad",
+              "yearStart": 2023,
+              "yearEnd": 2026,
+              "summary": "jazz21 + CHORDIA + MCI como laboratorio simbólico dentro de HHDD.",
+              "samples": [
+                {
+                  "id": "sample:jazz21",
+                  "label": "jazz21 lead-sheet / grados",
+                  "kind": "librería",
+                  "blurb": "Capa sobre music21: cifrado, modos, MusicXML.",
+                  "stack": [
+                    "Python",
+                    "music21",
+                    "MusicXML"
+                  ],
+                  "cap": "cap:jazz21-analysis",
+                  "tree": [
+                    {
+                      "id": "j21:api",
+                      "label": "API de muestra",
+                      "kind": "bloque",
+                      "children": [
+                        {
+                          "id": "j21:prog",
+                          "label": "analizar_progresion",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "j21:ton",
+                          "label": "analizar_en_tonalidad",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "j21:xml",
+                          "label": "compose_engine → MusicXML",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "j21:caged",
+                          "label": "Formas CAGED",
+                          "kind": "función"
+                        }
+                      ]
+                    }
+                  ],
+                  "links": [
+                    {
+                      "label": "Lab grados",
+                      "href": "#labs"
+                    },
+                    {
+                      "label": "Sitio jazz21",
+                      "href": "https://research-apps.github.io/jazz21"
+                    }
+                  ]
+                },
+                {
+                  "id": "sample:chordia-mci",
+                  "label": "CHORDIA + MCI",
+                  "kind": "producto",
+                  "blurb": "Labs Phrase/Pulse, API compose, MIDI live.",
+                  "stack": [
+                    "Django",
+                    "MIDI",
+                    "jazz21"
+                  ],
+                  "cap": "cap:chordia-compose-api",
+                  "tree": [
+                    {
+                      "id": "ch:samp",
+                      "label": "Muestras",
+                      "kind": "bloque",
+                      "children": [
+                        {
+                          "id": "ch:api",
+                          "label": "API compose / análisis",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "ch:labs",
+                          "label": "PhraseLAB / PulseLAB",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "ch:mci",
+                          "label": "MCI training UI → :8001",
+                          "kind": "función"
+                        }
+                      ]
+                    }
+                  ],
+                  "links": []
+                }
+              ],
+              "branch": "iccmu"
+            },
+            {
+              "id": "stage:especializacion-2022",
+              "label": "Especializaciones FP 2022",
+              "period": "2022",
+              "yearStart": 2022,
+              "yearEnd": 2022,
+              "summary": "IA/Big Data y Videojuegos/RV — currículos BOE navegables en AIRAM.",
+              "samples": [
+                {
+                  "id": "sample:fp-bigdata",
+                  "label": "Currículo IA y Big Data",
+                  "kind": "formación",
+                  "blurb": "360 h · IES Clara del Rey. Módulos 5071–5075.",
+                  "stack": [
+                    "IA",
+                    "Big Data",
+                    "ETL"
+                  ],
+                  "curriculumId": "edu:bigdata",
+                  "links": [
+                    {
+                      "label": "RD 279/2021 (BOE)",
+                      "href": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-7686"
+                    }
+                  ]
+                },
+                {
+                  "id": "sample:fp-unity",
+                  "label": "Currículo Videojuegos y RV",
+                  "kind": "formación",
+                  "blurb": "230 h · Red.es. Unity, redes, VR/AR, producción.",
+                  "stack": [
+                    "Unity",
+                    "C#",
+                    "VR/AR"
+                  ],
+                  "curriculumId": "edu:videojuegos-rv",
+                  "links": [
+                    {
+                      "label": "RD 261/2021 (BOE)",
+                      "href": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-7555"
+                    }
+                  ]
+                }
+              ],
+              "branch": "iccmu"
+            }
+          ]
+        },
+        {
+          "id": "branch:item",
+          "label": "ITEM",
+          "kicker": "Raposo · Vélez · Huerta",
+          "summary": "Trabajo ITEM: OCR Raposo, Julio Vélez (TCE-XXI / teatrero), Javier Huerta (Maravillas), comedia cortesana/DELIA. No incluye Radio Micelio.",
+          "color": "#5c6b4a",
+          "stages": [
+            {
+              "id": "stage:item-raposo",
+              "label": "Paco Raposo · OCR teatral",
+              "period": "2026",
+              "yearStart": 2026,
+              "yearEnd": 2026,
+              "branch": "item",
+              "summary": "Línea ITEM: OCR / edición paralela / reviewer (Faetón, Quijote…).",
+              "samples": [
+                {
+                  "id": "sample:item-raposo",
+                  "label": "PACO_RAPOSO_OCR",
+                  "kind": "método",
+                  "blurb": "Kit OCR + reviewer Django; materiales teatrales (Faetón, etc.).",
+                  "stack": [
+                    "OCR",
+                    "Django",
+                    "PDF"
+                  ],
+                  "tree": [
+                    {
+                      "id": "rp:parts",
+                      "label": "Piezas",
+                      "kind": "bloque",
+                      "children": [
+                        {
+                          "id": "rp:lab",
+                          "label": "lab / models",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "rp:rev",
+                          "label": "reviewer Django",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "rp:ed",
+                          "label": "ediciones paralelas / guiones",
+                          "kind": "función"
+                        }
+                      ]
+                    }
+                  ],
+                  "links": []
+                }
+              ]
+            },
+            {
+              "id": "stage:item-huerta",
+              "label": "Javier Huerta · Maravillas",
+              "period": "2026",
+              "yearStart": 2026,
+              "yearEnd": 2026,
+              "branch": "item",
+              "summary": "Línea ITEM con Javier Huerta (proyecto Maravillas).",
+              "samples": [
+                {
+                  "id": "sample:item-huerta",
+                  "label": "Maravillas",
+                  "kind": "software",
+                  "blurb": "App Django en CURSO_26_27/JAVIER_HUERTA/maravillas.",
+                  "stack": [
+                    "Django"
+                  ],
+                  "tree": [
+                    {
+                      "id": "jh:parts",
+                      "label": "Piezas",
+                      "kind": "bloque",
+                      "children": [
+                        {
+                          "id": "jh:app",
+                          "label": "maravillas (manage.py)",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "jh:docs",
+                          "label": "guion / materiales",
+                          "kind": "función"
+                        }
+                      ]
+                    }
+                  ],
+                  "links": []
+                }
+              ]
+            },
+            {
+              "id": "stage:item-velez",
+              "label": "Julio Vélez · TCE / teatrero",
+              "period": "2024 – 2026",
+              "yearStart": 2024,
+              "yearEnd": 2026,
+              "branch": "item",
+              "summary": "Línea ITEM: TCE-XXI, mapas/constelaciones y CORE_TEATRERO. teatrero_core agrupa varias apps; TCE-XXI tiene árbol propio — no confundir con Radio Micelio.",
+              "samples": [
+                {
+                  "id": "sample:item-tce",
+                  "label": "TCE-XXI",
+                  "kind": "dataset+UI",
+                  "blurb": "Teatro contemporáneo español S. XXI — catálogo / visualización (VELEZ/TCE-XXI). También vive como app 1_TCE_SXXI dentro de teatrero_core.",
+                  "stack": [
+                    "Django",
+                    "datos",
+                    "mapas"
+                  ],
+                  "tree": [
+                    {
+                      "id": "tce:parts",
+                      "label": "Ubicaciones",
+                      "kind": "bloque",
+                      "children": [
+                        {
+                          "id": "tce:path",
+                          "label": "Documents/2026/VELEZ/TCE-XXI",
+                          "kind": "evidencia"
+                        },
+                        {
+                          "id": "tce:core",
+                          "label": "teatrero_core/1_TCE_SXXI",
+                          "kind": "evidencia"
+                        },
+                        {
+                          "id": "tce:core2",
+                          "label": "CORE_TEATRERO (variante)",
+                          "kind": "evidencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "links": []
+                },
+                {
+                  "id": "sample:item-teatrero",
+                  "label": "teatrero_core (mapa / constelaciones)",
+                  "kind": "software",
+                  "blurb": "Plataforma multi-app: teatro_map, Constemad, festivales, editoriales, Teatro XVI… Contexto Julio Vélez / ITEM.",
+                  "stack": [
+                    "Django",
+                    "GIS",
+                    "grafos"
+                  ],
+                  "tree": [
+                    {
+                      "id": "tr:apps",
+                      "label": "Apps en el monorepo",
+                      "kind": "bloque",
+                      "children": [
+                        {
+                          "id": "tr:1",
+                          "label": "1_TCE_SXXI",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "tr:2",
+                          "label": "2_TEATRO_MAP",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "tr:3",
+                          "label": "3_TEATRERO_CONST",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "tr:4",
+                          "label": "festivales / editoriales / XVI",
+                          "kind": "función"
+                        }
+                      ]
+                    }
+                  ],
+                  "links": []
+                }
+              ]
+            },
+            {
+              "id": "stage:item-comedia",
+              "label": "Comedia cortesana · DELIA",
+              "period": "2023 – 2025",
+              "yearStart": 2023,
+              "yearEnd": 2025,
+              "summary": "Catálogo ITEM: editor Django, wiki Pages, ETL DELIA — no Radio Micelio.",
+              "samples": [
+                {
+                  "id": "sample:comedia",
+                  "label": "Comedia cortesana",
+                  "kind": "dataset+UI",
+                  "blurb": "Editor Django + wiki estática JSON-LD.",
+                  "stack": [
+                    "Django",
+                    "DRF",
+                    "JSON-LD"
+                  ],
+                  "cap": "cap:comedia-pages",
+                  "tree": [
+                    {
+                      "id": "co:capas",
+                      "label": "Capas",
+                      "kind": "bloque",
+                      "children": [
+                        {
+                          "id": "co:ed",
+                          "label": "Editor catálogo (comedia26)",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "co:pages",
+                          "label": "Pages / lectura",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "co:etl",
+                          "label": "ETL DELIA",
+                          "kind": "función"
+                        }
+                      ]
+                    }
+                  ],
+                  "links": []
+                }
+              ],
+              "branch": "item"
+            }
+          ]
+        },
+        {
+          "id": "branch:radiomicelio",
+          "label": "Radio Micelio",
+          "kicker": "Proyecto personal",
+          "summary": "Campo de pruebas propio (narrativa, cómic, MIDI, FX). Independiente de ITEM e ICCMU.",
+          "color": "#8a5a3a",
+          "stages": [
+            {
+              "id": "stage:radio-micelio",
+              "label": "Radio Micelio",
+              "period": "2023 – actualidad",
+              "yearStart": 2023,
+              "yearEnd": 2026,
+              "branch": "radiomicelio",
+              "summary": "Proyecto personal / campo de pruebas (narrativa, labs, FX, MIDI). No es ITEM.",
+              "samples": [
+                {
+                  "id": "sample:rm",
+                  "label": "Radio Micelio",
+                  "kind": "línea",
+                  "blurb": "Labs, comic-stage, FULL_STORY, publicación.",
+                  "stack": [
+                    "JS",
+                    "Django",
+                    "OpenCV"
+                  ],
+                  "tree": [
+                    {
+                      "id": "rm:samp",
+                      "label": "Muestras",
+                      "kind": "bloque",
+                      "children": [
+                        {
+                          "id": "rm:web",
+                          "label": "Sitio / labs MIDI WEB",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "rm:comic",
+                          "label": "comic-stage → export",
+                          "kind": "función"
+                        },
+                        {
+                          "id": "rm:fx",
+                          "label": "suit-fx pipeline",
+                          "kind": "función"
+                        }
+                      ]
+                    }
+                  ],
+                  "links": [
+                    {
+                      "label": "radiomicelio.es",
+                      "href": "https://www.radiomicelio.es/"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "layout": "branches-horizontal"
+    },
+    {
+      "id": "domain:iot",
+      "label": "IoT e Industria 4.0",
+      "kicker": "Ámbito de aplicación",
+      "summary": "Sensores, posicionamiento, prototipos de seguridad laboral y automatización — de la FP industrial al producto IoT y al edge.",
+      "color": "#c45c26",
+      "stages": [
+        {
+          "id": "stage:alter-edge",
+          "label": "Alter Sim · edge / datos",
+          "period": "2022 – actualidad",
+          "yearStart": 2022,
+          "yearEnd": 2026,
+          "summary": "Digital twin, sync edge, stacks distribuidos — puente industria↔datos.",
+          "samples": [
+            {
+              "id": "sample:alter-twin",
+              "label": "Digital twin / mapas temporales",
+              "kind": "producto",
+              "blurb": "Red social con proximidad geográfica, chats temporales y gobierno de datos.",
+              "stack": [
+                "Unity",
+                "MongoDB",
+                "Redis",
+                "HDFS",
+                "Python"
+              ],
+              "tree": [
+                {
+                  "id": "alt:funcs",
+                  "label": "Funciones de muestra",
+                  "kind": "bloque",
+                  "children": [
+                    {
+                      "id": "alt:map",
+                      "label": "Mapas y proximidad",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "alt:chat",
+                      "label": "Chats temporales por zona",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "alt:edge",
+                      "label": "Sync edge / gobierno de datos",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "alt:unity",
+                      "label": "Cliente multiplataforma (Unity)",
+                      "kind": "función"
+                    }
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "label": "GitHub thygolem",
+                  "href": "https://github.com/thygolem"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stage:3r",
+          "label": "3R Industria 4.0",
+          "period": "2018 – 2021",
+          "yearStart": 2018,
+          "yearEnd": 2021,
+          "summary": "Programación IoT y backend en entorno industrial real.",
+          "samples": [
+            {
+              "id": "sample:iot-security",
+              "label": "IoT seguridad de trabajadores",
+              "kind": "prototipo",
+              "blurb": "Prototipado de dispositivos/conectividad para seguridad laboral en planta.",
+              "stack": [
+                "IoT",
+                "Sensores",
+                "Backend"
+              ],
+              "tree": [
+                {
+                  "id": "iot:layers",
+                  "label": "Capas",
+                  "kind": "bloque",
+                  "children": [
+                    {
+                      "id": "iot:cap",
+                      "label": "Captura sensorial / eventos",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "iot:be",
+                      "label": "Backend de telemetría",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "iot:alert",
+                      "label": "Reglas de alerta / seguridad",
+                      "kind": "función"
+                    }
+                  ]
+                }
+              ],
+              "links": []
+            },
+            {
+              "id": "sample:indoor-pos",
+              "label": "Posicionamiento indoor",
+              "kind": "prototipo",
+              "blurb": "Localización en interiores para robótica y asignación de tareas.",
+              "stack": [
+                "Indoor positioning",
+                "Robótica",
+                "SPA"
+              ],
+              "tree": [
+                {
+                  "id": "ind:parts",
+                  "label": "Piezas",
+                  "kind": "bloque",
+                  "children": [
+                    {
+                      "id": "ind:est",
+                      "label": "Estimación de posición",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "ind:map",
+                      "label": "Mapa / zonas de trabajo",
+                      "kind": "función"
+                    },
+                    {
+                      "id": "ind:spa",
+                      "label": "UI outdoor / SPA (Agile + Git)",
+                      "kind": "función"
+                    }
+                  ]
+                }
+              ],
+              "links": []
+            }
+          ]
+        },
+        {
+          "id": "stage:ari",
+          "label": "FP · Automatización y Robótica",
+          "period": "2016 – 2018",
+          "yearStart": 2016,
+          "yearEnd": 2018,
+          "summary": "Título de Técnico Superior. Árbol = currículo BOE completo (módulos).",
+          "samples": [
+            {
+              "id": "sample:fp-ari",
+              "label": "Currículo ARI (BOE)",
+              "kind": "formación",
+              "blurb": "Explora el temario oficial módulo a módulo; el panel AIRAM navega el árbol como en terminología.",
+              "stack": [
+                "PLC",
+                "Robótica",
+                "Comunicaciones",
+                "Integración"
+              ],
+              "curriculumId": "edu:ari",
+              "links": [
+                {
+                  "label": "RD 1581/2011 (BOE)",
+                  "href": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19530"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stage:renfe",
+          "label": "Renfe · electromecánica",
+          "period": "2016",
+          "yearStart": 2016,
+          "yearEnd": 2016,
+          "summary": "Prácticas / experiencia en entorno ferroviario.",
+          "samples": [
+            {
+              "id": "sample:renfe",
+              "label": "Electromecánica ferroviaria",
+              "kind": "experiencia",
+              "blurb": "Mantenimiento y diagnóstico en contexto Renfe.",
+              "stack": [
+                "Electromecánica"
+              ],
+              "tree": [
+                {
+                  "id": "renfe:ev",
+                  "label": "Contexto",
+                  "kind": "bloque",
+                  "children": [
+                    {
+                      "id": "renfe:plant",
+                      "label": "Entorno de mantenimiento",
+                      "kind": "evidencia"
+                    },
+                    {
+                      "id": "renfe:bridge",
+                      "label": "Puente Automoción → industria",
+                      "kind": "evidencia"
+                    }
+                  ]
+                }
+              ],
+              "links": []
+            }
+          ]
+        },
+        {
+          "id": "stage:automocion",
+          "label": "FP · Automoción",
+          "period": "2014 – 2016",
+          "yearStart": 2014,
+          "yearEnd": 2016,
+          "summary": "Título de Técnico Superior. Currículo oficial en el panel AIRAM.",
+          "samples": [
+            {
+              "id": "sample:fp-auto",
+              "label": "Currículo Automoción (BOE)",
+              "kind": "formación",
+              "blurb": "Sistemas del vehículo, diagnóstico, estructuras — base electromecánica.",
+              "stack": [
+                "Sistemas eléctricos",
+                "Diagnóstico",
+                "Mantenimiento"
+              ],
+              "curriculumId": "edu:automocion",
+              "links": [
+                {
+                  "label": "RD 1796/2008 (BOE)",
+                  "href": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-18991"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

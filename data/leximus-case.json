@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "id": "case:leximus",
+    "generatedAt": "2026-12-03",
+    "source": "audit/LEXIMUS_MONOGRAPH.md",
+    "note": "Solo hechos verificados en auditoría local. Sin métricas inventadas."
+  },
+  "project": {
+    "id": "proj:leximus_app",
+    "label": "LEXIMUS",
+    "role": "proyecto_insignia",
+    "tagline": "Desarrollo tecnológico aplicado a la investigación lexicográfica musical",
+    "summary": "Ecosistema de corpus, OCR, NLP, taxonomías, importación DLE/RAE, revisión colaborativa e interoperabilidad FAIR. AIRAM actúa como hilo semántico transversal, no como sustituto del caso de estudio.",
+    "domains": [
+      "Lingüística computacional",
+      "Ingeniería de datos",
+      "Humanidades digitales",
+      "Ontologías"
+    ]
+  },
+  "metrics": [
+    {
+      "label": "Lemas únicos DLE (Hoja1)",
+      "value": "2.338",
+      "source": "voces_musicales_dle_23_8_1.mapping_report.json",
+      "status": "verified"
+    },
+    {
+      "label": "Acepciones Hoja1",
+      "value": "3.088",
+      "source": "mismo informe · TOTAL_ESPERADO en importador",
+      "status": "verified"
+    },
+    {
+      "label": "Mapeo taxonomía Hoja1",
+      "value": "99,19 %",
+      "source": "3.063 / 3.088 sentidos mapeados",
+      "status": "verified"
+    },
+    {
+      "label": "Nodos CSV «Último nodo»",
+      "value": "177 · 3.066 occ.",
+      "source": "RESUMEN_MAPEO_NODOS.md · 99,35 % exactas",
+      "status": "verified"
+    },
+    {
+      "label": "Taxonomía JC",
+      "value": "126 + ROOT",
+      "source": "taxonomia_con_definiciones.json",
+      "status": "verified"
+    },
+    {
+      "label": "Entradas AKAL extraídas",
+      "value": "6.360",
+      "source": "AKAL EXTRACCION_3.0 structured/VALIDATED",
+      "status": "verified"
+    },
+    {
+      "label": "Commits LEXIMUS_APP",
+      "value": "100 (70 sept. 2025 – ene. 2026)",
+      "source": "git Research-APPS/LEXIMUS_APP",
+      "status": "verified"
+    }
+  ],
+  "lines": [
+    {"id": "ocr", "label": "Leximus OCR", "competencies": "Visión artificial, extracción documental", "status": "implemented"},
+    {"id": "corpus", "label": "Leximus Corpus", "competencies": "Adquisición masiva y búsqueda KWIC", "status": "in_progress"},
+    {"id": "nlp", "label": "Leximus NLP", "competencies": "Análisis sintáctico / CoNLL-U", "status": "in_progress"},
+    {"id": "rae", "label": "Leximus RAE/DLE", "competencies": "Importación, normalización, comparación", "status": "implemented"},
+    {"id": "taxonomy", "label": "Leximus Taxonomy", "competencies": "Clasificación jerárquica MPTT", "status": "implemented"},
+    {"id": "semantic", "label": "Leximus Semantic", "competencies": "Representación semántica + AIRAM", "status": "compatible"},
+    {"id": "app", "label": "Leximus App", "competencies": "Aplicación científica Django/Azure", "status": "implemented"},
+    {"id": "api", "label": "Leximus API/FAIR", "competencies": "JSON-LD, Turtle, IDs persistentes", "status": "mixed"},
+    {"id": "review", "label": "Leximus Review", "competencies": "Validación colaborativa", "status": "implemented"},
+    {"id": "infra", "label": "Leximus Infrastructure", "competencies": "PostgreSQL, Azure, ops", "status": "implemented"},
+    {"id": "federation", "label": "Leximus Federation", "competencies": "Interop corpus / instituciones", "status": "proposed"}
+  ],
+  "timeline": [
+    {"when": "2025-Q3", "label": "Arranque Django Leximus / importaciones", "status": "implemented"},
+    {"when": "2025-Q4", "label": "Taxonomía MPTT, Azure, revisión colaborativa", "status": "implemented"},
+    {"when": "2026-Q1–Q2", "label": "Mapeo DLE 99 %, embeddings, congreso", "status": "implemented"},
+    {"when": "2026-Q3–Q4", "label": "Corpus KWIC / OMR / federación", "status": "in_progress"}
+  ],
+  "workflowSteps": [
+    {"id": "acquire", "label": "Adquisición documental", "status": "implemented"},
+    {"id": "ocr", "label": "OCR y segmentación", "status": "implemented"},
+    {"id": "import", "label": "Importación CSV/XLSX", "status": "implemented"},
+    {"id": "normalize", "label": "Normalización lemas/acepciones", "status": "implemented"},
+    {"id": "taxonomy", "label": "Asignación taxonómica", "status": "implemented"},
+    {"id": "review", "label": "Validación por investigadores", "status": "implemented"},
+    {"id": "semantic", "label": "Capa semántica / AIRAM", "status": "compatible"},
+    {"id": "corpus", "label": "Corpus KWIC / cadenas", "status": "in_progress"},
+    {"id": "publish", "label": "Publicación FAIR", "status": "mixed"}
+  ],
+  "hierarchy": {
+    "flagship": "proj:leximus_app",
+    "transversal": "proj:airam",
+    "infrastructure": "proj:iccmu_core",
+    "specialization": ["proj:chordia", "proj:jazz21", "proj:mci"],
+    "transfer": ["proj:comedia_product", "proj:teatrero_core"],
+    "experimentation": ["proj:rm_web", "proj:comic_stage", "proj:suit_fx"]
+  },
+  "congress": {
+    "label": "Congreso Salamanca · abr. 2026",
+    "title": "Estructuración semántica del léxico musical",
+    "contribution": "App colaborativa, taxonomía, clasificación asistida y demo de flujo editorial",
+    "evidence": ["CONGRESO/GUION_PRESENTACION.md", "LEXIMUS_CONGRESO.pptx"]
+  },
+  "airamRole": "Navega capas Leximus y verbaliza transformaciones (entrada → taxonomía → relación → explicación) sin LLM."
+}

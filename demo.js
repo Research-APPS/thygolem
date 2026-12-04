@@ -1,21 +1,48 @@
+import {
+  compileYamlAuthoring,
+  DEFAULT_ONTOLOGY_YAML,
+  DEFAULT_TAXONOMY_YAML,
+  renderTreeHtml,
+} from "./authoring/yaml-nodes.js";
+import {
+  EXAMPLE_PROGRESSIONS,
+  MODE_LABELS_ES,
+  analizarProgresion,
+  parseLeadSheet,
+  progresionParaUi,
+} from "./authoring/jazz21-degrees.js";
+
 const root = document.getElementById("demo-root");
 const params = new URLSearchParams(location.search);
 const projectId = params.get("id") || "proj:airam";
 
+const MODALITY_ES = {
+  real: "Ejecución real",
+  replay: "Reproducción de resultados reales precalculados",
+  simulation: "Simulación",
+  conceptual: "Descripción conceptual",
+};
+
 function shell(demo, project, body) {
   const live = demo.liveUrl
-    ? `<a class="btn primary" href="${demo.liveUrl}" target="_blank" rel="noopener noreferrer">Abrir demo viva</a>`
+    ? `<a class="btn primary" href="${demo.liveUrl}">${demo.caseStudyUrl ? "Caso de estudio" : "Abrir enlace"}</a>`
     : "";
   const axes = (demo.axes || []).map((a) => `<span class="tag">${a}</span>`).join("");
+  const modality =
+    demo.modalityLabel ||
+    MODALITY_ES[demo.modality] ||
+    (demo.kind === "process" ? MODALITY_ES.conceptual : MODALITY_ES.simulation);
   return `
     <section class="demo-hero">
-      <p class="hero-kicker">${demo.kind} · ${project?.status || "demo"}</p>
+      <p class="hero-kicker"><span class="status status-compatible">${modality}</span></p>
       <h1 class="demo-title">${demo.title}</h1>
       <p class="demo-sub">${demo.subtitle}</p>
+      ${demo.note ? `<p class="wf-disclaimer">${demo.note}</p>` : ""}
       <div class="meta">${axes}</div>
       <div class="hero-cta">
         ${live}
-        <a class="btn ghost" href="./index.html#inventory">Volver a proyectos</a>
+        <a class="btn ghost" href="./index.html#repos">Volver a proyectos</a>
+        <a class="btn ghost" href="./index.html#atlas">Workflows</a>
       </div>
     </section>
     <section class="demo-io">
@@ -32,7 +59,7 @@ function shell(demo, project, body) {
       ${body}
     </section>
     ${demo.attribution ? `<p class="cv-norm">Atribución: ${demo.attribution}</p>` : ""}
-    <p class="wf-disclaimer">Demo estática de portfolio. No sustituye el sistema completo ni implica pipelines no marcados como implementados.</p>
+    <p class="wf-disclaimer">Modalidad explícita arriba. No sustituye el sistema completo ni implica ejecución real si no está marcada como tal.</p>
   `;
 }
 
@@ -51,13 +78,52 @@ function widgetAiram(demo) {
 }
 
 function widgetChord(demo) {
-  const buttons = (demo.progressions || [])
+  const presets = demo.progressions?.length
+    ? demo.progressions
+    : EXAMPLE_PROGRESSIONS;
+  const buttons = presets
     .map((p, i) => `<button type="button" class="btn ghost" data-prog="${i}">${p.label}</button>`)
     .join("");
+  const modes = Object.entries(MODE_LABELS_ES)
+    .map(([id, label]) => `<option value="${id}">${label}</option>`)
+    .join("");
   return `
-    <div class="demo-card">
+    <div class="demo-card authoring-card">
+      <p class="cv-norm">Escritura lead-sheet (filosofía jazz21) → análisis de grados por pitch-class. Subconjunto navegable; no sustituye music21.</p>
       <div class="chip-row">${buttons}</div>
+      <div class="authoring-controls">
+        <label class="demo-label">Tonalidad
+          <input id="chord-key" type="text" value="C" maxlength="3" />
+        </label>
+        <label class="demo-label">Modo
+          <select id="chord-mode">${modes}</select>
+        </label>
+      </div>
+      <label class="demo-label">Progresión
+        <textarea id="chord-input" class="authoring-input" rows="2" spellcheck="false">| Dm7 | G7 | Cmaj7 |</textarea>
+      </label>
+      <button type="button" class="btn primary" id="chord-run">Analizar grados</button>
       <div id="chord-out" class="demo-out"></div>
+    </div>`;
+}
+
+function widgetYaml() {
+  return `
+    <div class="demo-card authoring-card">
+      <p class="cv-norm">Escritura YAML → nodos (filosofía YAML_BASE / taxonomía CORE). El import productivo de Leximus usa JSON; aquí se recupera el autorado legible.</p>
+      <div class="chip-row">
+        <button type="button" class="btn ghost" data-yaml="ontology">Ontología (Flamenco)</button>
+        <button type="button" class="btn ghost" data-yaml="taxonomy">Taxonomía Leximus</button>
+      </div>
+      <label class="demo-label">YAML
+        <textarea id="yaml-input" class="authoring-input" rows="14" spellcheck="false"></textarea>
+      </label>
+      <button type="button" class="btn primary" id="yaml-run">Compilar nodos</button>
+      <p id="yaml-error" class="yaml-error" hidden></p>
+      <div class="yaml-split">
+        <div id="yaml-tree" class="demo-out"></div>
+        <pre class="demo-pre" id="yaml-graph"></pre>
+      </div>
     </div>`;
 }
 
@@ -156,6 +222,8 @@ function renderWidget(demo) {
       return widgetAiram(demo);
     case "chord-lab":
       return widgetChord(demo);
+    case "yaml-nodes":
+      return widgetYaml();
     case "midi-sim":
       return widgetMidi(demo);
     case "lexicon-search":
@@ -192,16 +260,105 @@ function bindAiram(demo) {
 
 function bindChord(demo) {
   const out = document.getElementById("chord-out");
-  const paint = (p) => {
+  const input = document.getElementById("chord-input");
+  const keyEl = document.getElementById("chord-key");
+  const modeEl = document.getElementById("chord-mode");
+  const presets = demo.progressions?.length ? demo.progressions : EXAMPLE_PROGRESSIONS;
+
+  const paint = () => {
+    const tonalidad = (keyEl.value || "C").trim();
+    const modo = modeEl.value || "ionian";
+    const simbolos = parseLeadSheet(input.value);
+    const ui = progresionParaUi(tonalidad, simbolos, modo);
+    const analysis = analizarProgresion(tonalidad, simbolos, modo);
     out.innerHTML = `
-      <p class="demo-chords">${p.chords.map((c) => `<span class="chord">${c}</span>`).join(" → ")}</p>
-      <p>${p.analysis.map((a) => `<span class="tag">${a}</span>`).join(" ")}</p>
-      <p class="cv-norm">${p.note}</p>`;
+      <p class="demo-chords">${ui.acordes.map((c) => `<span class="chord">${c.simbolo}</span>`).join(" → ") || "—"}</p>
+      <p class="degree-row">${ui.acordes.map((c) => `<span class="tag${c.diatonico ? "" : " tag-muted"}">${c.grado || "?"}</span>`).join(" ")}</p>
+      <p class="cv-norm">${ui.acordes
+        .map((c) => {
+          const bits = [c.simbolo];
+          if (c.funcion) bits.push(c.funcion);
+          if (c.confianza) bits.push(`(${c.confianza})`);
+          return bits.join(" · ");
+        })
+        .join(" → ")}</p>
+      <pre class="demo-pre">${JSON.stringify(
+        {
+          source: "authoring/jazz21-degrees.js ← jazz21.manifest / scales_catalog",
+          tonalidad,
+          modo,
+          grados: analysis.grados,
+          acordes: ui.acordes,
+        },
+        null,
+        2
+      )}</pre>`;
   };
+
   document.querySelectorAll("[data-prog]").forEach((btn) => {
-    btn.addEventListener("click", () => paint(demo.progressions[Number(btn.dataset.prog)]));
+    btn.addEventListener("click", () => {
+      const p = presets[Number(btn.dataset.prog)];
+      if (!p) return;
+      if (p.leadsheet) {
+        input.value = p.leadsheet;
+        keyEl.value = p.tonalidad || "C";
+        modeEl.value = p.modo || "ionian";
+      } else if (p.chords) {
+        input.value = `| ${p.chords.join(" | ")} |`;
+        keyEl.value = p.tonalidad || keyEl.value;
+        modeEl.value = p.modo || modeEl.value;
+      }
+      paint();
+    });
   });
-  paint(demo.progressions[0]);
+  document.getElementById("chord-run")?.addEventListener("click", paint);
+  input?.addEventListener("keydown", (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key === "Enter") paint();
+  });
+  paint();
+}
+
+function bindYaml(demo) {
+  const input = document.getElementById("yaml-input");
+  const tree = document.getElementById("yaml-tree");
+  const graph = document.getElementById("yaml-graph");
+  const err = document.getElementById("yaml-error");
+
+  const paint = () => {
+    try {
+      const compiled = compileYamlAuthoring(input.value);
+      err.hidden = true;
+      tree.innerHTML = `
+        <p class="cv-norm">${compiled.stats.nodes} nodos · ${compiled.stats.edges} aristas</p>
+        ${renderTreeHtml(compiled.taxonomy)}`;
+      graph.textContent = JSON.stringify(
+        {
+          source: "authoring/yaml-nodes.js ← YAML_BASE / taxonomía CORE",
+          graph: compiled.graph,
+          jsonLd_context: compiled.jsonLd["@context"],
+        },
+        null,
+        2
+      );
+    } catch (e) {
+      err.hidden = false;
+      err.textContent = e.message || String(e);
+      tree.innerHTML = "";
+      graph.textContent = "";
+    }
+  };
+
+  document.querySelectorAll("[data-yaml]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      input.value =
+        btn.dataset.yaml === "taxonomy" ? DEFAULT_TAXONOMY_YAML : DEFAULT_ONTOLOGY_YAML;
+      paint();
+    });
+  });
+  document.getElementById("yaml-run")?.addEventListener("click", paint);
+  input.value =
+    demo.yamlPreset === "ontology" ? DEFAULT_ONTOLOGY_YAML : DEFAULT_TAXONOMY_YAML;
+  paint();
 }
 
 function bindMidi() {
@@ -302,7 +459,7 @@ async function init() {
   const demo = demosDoc.demos[projectId];
   const project = (ontology.entities || []).find((e) => e.id === projectId);
   if (!demo) {
-    root.innerHTML = `<p>No hay demo para <code>${projectId}</code>. <a href="./index.html#inventory">Volver</a></p>`;
+    root.innerHTML = `<p>No hay demo para <code>${projectId}</code>. <a href="./index.html#repos">Volver</a></p>`;
     return;
   }
   document.title = `${demo.title} — ThyGolem`;
@@ -310,6 +467,7 @@ async function init() {
 
   if (demo.widget === "airam-parse") bindAiram(demo);
   if (demo.widget === "chord-lab") bindChord(demo);
+  if (demo.widget === "yaml-nodes") bindYaml(demo);
   if (demo.widget === "midi-sim") bindMidi(demo);
   if (demo.widget === "lexicon-search") bindLexicon(demo);
   if (demo.widget === "comedia-filter") bindComedia(demo);
