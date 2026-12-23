@@ -8,7 +8,11 @@
   },
   "person": {
     "name": "Iván Simó",
-    "brands": ["ThyGolem", "Sísmico", "Alter Sim"],
+    "brands": [
+      "ThyGolem",
+      "Sísmico",
+      "Alter Sim"
+    ],
     "headline": "Humanidades Digitales · IoT e Industria 4.0",
     "tagline": "Dos ámbitos de aplicación; un ciclo capturar → estructurar → relacionar → interpretar → interactuar.",
     "summary": "Ámbito actual: Humanidades Digitales (LEXIMUS, AIRAM, fondos FAIR, teatro, computación musical). Base previa: IoT e Industria 4.0 (3R, edge/Alter Sim, FP industrial). ICCMU/UCM/ITEM son contexto institucional, no la etiqueta del portfolio.",
@@ -32,8 +36,23 @@
       "organization": "ICCMU · UCM",
       "period": "2024 – actualidad",
       "summary": "Proyecto insignia LEXIMUS: diccionario colaborativo, taxonomía «Los nombres de la música», importación y mapeo DLE (2.338 lemas / 3.088 acepciones Hoja1, 99,19 % mapeadas), OCR/extracción y revisión editorial. Plataforma ICCMU CORE multi-app. AIRAM como capa semántica transversal. Stack musical CHORDIA/MCI/jazz21.",
-      "technologies": ["Django", "PostgreSQL", "MPTT", "OCR", "JSON-LD", "Docker", "Linux", "Python"],
-      "projects": ["Leximus", "ICCMU CORE", "AIRAM", "CHORDIA", "MCI"],
+      "technologies": [
+        "Django",
+        "PostgreSQL",
+        "MPTT",
+        "OCR",
+        "JSON-LD",
+        "Docker",
+        "Linux",
+        "Python"
+      ],
+      "projects": [
+        "Leximus",
+        "ICCMU CORE",
+        "AIRAM",
+        "CHORDIA",
+        "MCI"
+      ],
       "results": "Mapeo DLE↔taxonomía acreditado; 100 commits en LEXIMUS_APP; app Azure; corpus/KWIC en curso; congreso Salamanca 2026."
     },
     {
@@ -42,8 +61,16 @@
       "organization": "Alter Sim, Madrid",
       "period": "May 2022 – actualidad",
       "summary": "Diseño y desarrollo de una red social con mapas y chats temporales por proximidad geográfica. UI/UX, app y despliegue multiplataforma con Unity; datos con Python, HDFS, MongoDB y Redis. Enfoque digital twin, edge sync y estudio experimental artístico.",
-      "technologies": ["Unity", "Python", "HDFS", "MongoDB", "Redis"],
-      "projects": ["Alter Sim"],
+      "technologies": [
+        "Unity",
+        "Python",
+        "HDFS",
+        "MongoDB",
+        "Redis"
+      ],
+      "projects": [
+        "Alter Sim"
+      ],
       "results": "Producto propio en curso: app + gobierno de datos + edge."
     },
     {
@@ -52,8 +79,17 @@
       "organization": "3R Industria 4.0, Madrid",
       "period": "Abr 2018 – Nov 2021",
       "summary": "Prototipado IoT para seguridad de trabajadores; posicionamiento indoor para robótica y tareas; SPA outdoor (UI/UX) y Agile con Git. Tutor de compañero en prácticas (programa Ametic).",
-      "technologies": ["IoT", "Indoor positioning", "SPA", "Git", "Agile"],
-      "projects": ["Worker security IoT", "Indoor positioning"],
+      "technologies": [
+        "IoT",
+        "Indoor positioning",
+        "SPA",
+        "Git",
+        "Agile"
+      ],
+      "projects": [
+        "Worker security IoT",
+        "Indoor positioning"
+      ],
       "results": "Prototipos IoT y mentoría Ametic."
     },
     {
@@ -86,7 +122,14 @@
         "Sistemas 3D en tiempo real",
         "Experiencias inmersivas y despliegue"
       ],
-      "portfolioEvidence": ["thygolem:Unity3D_2022", "thygolem:UNITY_MQTT", "thygolem:unityScripting", "proj:comic_stage", "proj:suit_fx", "proj:rm_web"]
+      "portfolioEvidence": [
+        "thygolem:Unity3D_2022",
+        "thygolem:UNITY_MQTT",
+        "thygolem:unityScripting",
+        "proj:comic_stage",
+        "proj:suit_fx",
+        "proj:rm_web"
+      ]
     },
     {
       "id": "edu:bigdata",
@@ -106,7 +149,13 @@
         "ETL y explotación de datos",
         "Stack Big Data / Apache"
       ],
-      "portfolioEvidence": ["thygolem:big_data_project", "thygolem:GIS_H3_system", "thygolem:fastAPI", "proj:leximus_app", "proj:iccmu_core"]
+      "portfolioEvidence": [
+        "thygolem:big_data_project",
+        "thygolem:GIS_H3_system",
+        "thygolem:fastAPI",
+        "proj:leximus_app",
+        "proj:iccmu_core"
+      ]
     },
     {
       "id": "edu:ari",
@@ -126,7 +175,12 @@
         "Integración de sensores / actuadores",
         "Programación de sistemas industriales / IoT"
       ],
-      "portfolioEvidence": ["thygolem:UNITY_MQTT", "thygolem:indoorQt", "thygolem:full-taskS", "thygolem:MIDI"]
+      "portfolioEvidence": [
+        "thygolem:UNITY_MQTT",
+        "thygolem:indoorQt",
+        "thygolem:full-taskS",
+        "thygolem:MIDI"
+      ]
     },
     {
       "id": "edu:automocion",
@@ -148,7 +202,12 @@
         "Diagnóstico y mantenimiento",
         "Electrónica aplicada"
       ],
-      "portfolioEvidence": ["thygolem:ESP_Listener", "thygolem:ESP_transmitter", "thygolem:BLE", "thygolem:IoT"]
+      "portfolioEvidence": [
+        "thygolem:ESP_Listener",
+        "thygolem:ESP_transmitter",
+        "thygolem:BLE",
+        "thygolem:IoT"
+      ]
     }
   ],
   "skills": {
@@ -196,25 +255,39 @@
     {
       "id": "axis:hhdd",
       "label": "Humanidades Digitales",
-      "from": ["exp:iccmu", "line:radio-micelio"],
+      "from": [
+        "exp:iccmu",
+        "line:radio-micelio"
+      ],
       "shows": "LEXIMUS, AIRAM, fondos FAIR, teatro/comedia, computación musical, publicación y labs."
     },
     {
       "id": "axis:iot",
       "label": "IoT e Industria 4.0",
-      "from": ["edu:automocion", "edu:ari", "exp:3r", "exp:alter-sim"],
+      "from": [
+        "edu:automocion",
+        "edu:ari",
+        "exp:3r",
+        "exp:alter-sim"
+      ],
       "shows": "Sensores, posicionamiento indoor, prototipos de seguridad, digital twin / edge, stacks de datos."
     },
     {
       "id": "axis:scientific",
       "label": "Software científico (dentro de HHDD)",
-      "from": ["exp:iccmu"],
+      "from": [
+        "exp:iccmu"
+      ],
       "shows": "Django, ontologías, OCR/OMR, APIs, Docker — especialización técnica, no ámbito aparte."
     },
     {
       "id": "axis:data",
       "label": "Datos e integración",
-      "from": ["edu:bigdata", "exp:alter-sim", "exp:iccmu"],
+      "from": [
+        "edu:bigdata",
+        "exp:alter-sim",
+        "exp:iccmu"
+      ],
       "shows": "ETL, gobierno de datos, HDFS/Mongo/Redis — transversal a ambos ámbitos."
     }
   ],
@@ -224,5 +297,8 @@
     "artisticBlockTitle": "Línea artístico-técnica",
     "formPath": "cv-form.md",
     "style": "Lenguaje claro en formación y experiencia; tono narrativo breve para Radio Micelio."
+  },
+  "identity": {
+    "name": "Iván"
   }
 }

@@ -1,0 +1,32 @@
+{
+  "general": {
+    "id": "general",
+    "label": "Perfil completo",
+    "radar": "https://research-apps.github.io/thygolem/",
+    "nota": ""
+  },
+  "bne-tecnologia": {
+    "id": "bne-tecnologia",
+    "label": "BNE · tecnología del patrimonio",
+    "radar": "/radar/bne/",
+    "headline": "Digitalización del patrimonio · OCR · ontologías · software científico",
+    "summary": "En el ICCMU desarrollo LEXIMUS y la plataforma CORE: diccionario, taxonomía musical, OCR y revisión de fondos. AIRAM es la capa semántica. La base industrial (sensores, datos, automatización) queda detrás de esa línea.",
+    "experience": ["exp:iccmu", "exp:3r", "exp:alter-sim"],
+    "formation": ["edu:bigdata", "edu:videojuegos-rv", "edu:ari"],
+    "axes": ["axis:scientific", "axis:hhdd", "axis:data"],
+    "micelio": false,
+    "nota": "Lente para la Unidad de Coordinación Informática y para las empresas que digitalizan fondos de la BNE. No añade méritos: reordena el mismo perfil."
+  },
+  "bne-bibliotecas": {
+    "id": "bne-bibliotecas",
+    "label": "BNE · auxiliares de bibliotecas",
+    "radar": "/radar/bne/",
+    "headline": "Fondos bibliográficos y musicales · patrimonio documental",
+    "summary": "La oposición de auxiliar es un examen de archivos, bibliotecas o museos, sin fase de méritos. Esta lente adelanta el trabajo con fondos, taxonomía y OCR del ICCMU. No convierte ese trabajo en plaza de la BNE ni en destino asegurado.",
+    "experience": ["exp:iccmu"],
+    "formation": ["edu:bigdata", "edu:ari", "edu:videojuegos-rv"],
+    "axes": ["axis:hhdd", "axis:scientific"],
+    "micelio": false,
+    "nota": "Lente para la sección de Bibliotecas de la convocatoria que cierra el 23 de diciembre de 2026. El título que el BOE pide es Bachiller o Técnico."
+  }
+}

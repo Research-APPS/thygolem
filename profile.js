@@ -15,6 +15,7 @@ function formationCard(item) {
       <p class="airam-kicker">${item.level}${item.familyLabel ? ` · ${item.familyLabel}` : ""}</p>
       <h3>${item.officialName}</h3>
       ${place ? `<p class="cv-norm">${place}</p>` : ""}
+      ${item.url ? `<p class="cv-norm"><a href="${item.url}">${item.boeId || "BOE"}</a>${item.norm ? ` · ${item.norm}` : ""}</p>` : ""}
       <ul class="cv-focus">${focus}</ul>
     </article>`;
 }
@@ -45,23 +46,64 @@ function axisCard(axis) {
     </article>`;
 }
 
+function byIds(items, ids) {
+  if (!ids) return [...items];
+  const index = new Map(ids.map((id, i) => [id, i]));
+  return items
+    .filter((item) => index.has(item.id))
+    .sort((a, b) => index.get(a.id) - index.get(b.id));
+}
+
+function chosenLens(lentes) {
+  const id = new URLSearchParams(location.search).get("oferta") || "general";
+  return lentes[id] && lentes[id].id ? lentes[id] : lentes.general;
+}
+
 async function initProfile() {
   if (!els.formation) return;
   const profile = await fetch("./data/profile.json").then((r) => r.json());
+  const lentes = await fetch("./data/lentes.json").then((r) => r.json());
+  const lente = chosenLens(lentes);
+  const nav = document.getElementById("cv-lente");
+  if (nav) {
+    const here = new URL(location.href);
+    nav.innerHTML = Object.values(lentes).map((item) => {
+      const url = new URL(here);
+      if (item.id === "general") url.searchParams.delete("oferta");
+      else url.searchParams.set("oferta", item.id);
+      const on = item.id === lente.id ? " activa" : "";
+      return `<a class="${on.trim()}" href="${url.pathname}${url.search}${url.hash}">${item.label}</a>`;
+    }).join("");
+  }
+  const nota = document.getElementById("cv-lente-nota");
+  if (nota) {
+    nota.hidden = !lente.nota;
+    nota.textContent = lente.nota || "";
+  }
+  const micelioTitulo = document.getElementById("cv-micelio-titulo");
+  const muestraMicelio = lente.micelio !== false;
+  if (micelioTitulo) micelioTitulo.hidden = !muestraMicelio;
+  if (els.micelio) els.micelio.hidden = !muestraMicelio;
 
-  const formationNewestFirst = [...(profile.formation || [])].sort((a, b) => {
-    const ya = Number(String(a.years || "").match(/20\d{2}/g)?.slice(-1)?.[0] || 0);
-    const yb = Number(String(b.years || "").match(/20\d{2}/g)?.slice(-1)?.[0] || 0);
-    return yb - ya;
-  });
+  const formationNewestFirst = byIds(profile.formation || [], lente.formation);
+  if (!lente.formation) {
+    formationNewestFirst.sort((a, b) => {
+      const ya = Number(String(a.years || "").match(/20\d{2}/g)?.slice(-1)?.[0] || 0);
+      const yb = Number(String(b.years || "").match(/20\d{2}/g)?.slice(-1)?.[0] || 0);
+      return yb - ya;
+    });
+  }
   els.formation.innerHTML = formationNewestFirst.map(formationCard).join("");
 
   if (els.experience) {
-    const jobs = [...(profile.experience || [])].sort((a, b) => {
-      const ya = Number(String(a.period || "").match(/20\d{2}/g)?.slice(-1)?.[0] || 0);
-      const yb = Number(String(b.period || "").match(/20\d{2}/g)?.slice(-1)?.[0] || 0);
-      return yb - ya;
-    });
+    const jobs = byIds(profile.experience || [], lente.experience);
+    if (!lente.experience) {
+      jobs.sort((a, b) => {
+        const ya = Number(String(a.period || "").match(/20\d{2}/g)?.slice(-1)?.[0] || 0);
+        const yb = Number(String(b.period || "").match(/20\d{2}/g)?.slice(-1)?.[0] || 0);
+        return yb - ya;
+      });
+    }
     if (!jobs.length) {
       els.experience.innerHTML = `<p class="cv-empty">Aún sin fichas de experiencia. Rellena <code>cv-form.md</code> y lo cargamos aquí.</p>`;
     } else {
@@ -70,9 +112,9 @@ async function initProfile() {
   }
 
   if (els.axes) {
-    els.axes.innerHTML = (profile.professionalAxes || []).map(axisCard).join("");
+    els.axes.innerHTML = byIds(profile.professionalAxes || [], lente.axes).map(axisCard).join("");
   }
-  if (els.micelio && profile.artisticTechnicalLine) {
+  if (muestraMicelio && els.micelio && profile.artisticTechnicalLine) {
     const line = profile.artisticTechnicalLine;
     const comps = (line.competencies || []).map((c) => `<li>${c}</li>`).join("");
     els.micelio.innerHTML = `
@@ -90,9 +132,9 @@ async function initProfile() {
   const headlineEl = document.getElementById("cv-headline");
   const summaryEl = document.getElementById("cv-summary");
   if (nameEl) nameEl.textContent = person.name;
-  if (headlineEl) headlineEl.textContent = person.headline;
+  if (headlineEl) headlineEl.textContent = lente.headline || person.headline;
   if (summaryEl) {
-    const bits = [person.summary];
+    const bits = [lente.summary || person.summary];
     if (person.email) bits.push(person.email);
     if (person.links?.github) bits.push(person.links.github.replace(/^https?:\/\//, ""));
     if (person.location) bits.push(person.location);

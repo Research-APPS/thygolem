@@ -4,3 +4,6 @@ __pycache__/
 .venv/
 node_modules/
 data/repos.raw.json
+
+# Datos locales de RADAR (RTVE, MITECO, copias): no se publican
+radar/
